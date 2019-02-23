@@ -10,21 +10,19 @@ News items are simply blog posts on the [main Library site](https://www.library.
 
 ## Steps for writing a news post
 
-[[my internal link|Internal Ref]]
+[Simplify your editing space](#simplify-your-editing-space)
 
-Simplify your editing space
+[Preparing Images](#preparing-images)
 
-Preparing Images
+[Info about the post](#info-about-the-post)
 
-Writing your post: info about the post
+[Main content](#main-content)
 
-Writing your post: main content
+[Images in the main content](#images-in-the-main-content)
 
-Images in the main content
+[Preview the post](#preview-the-post)
 
-Preview the post
-
-Save the final draft and publish
+[Save the final draft and publish](#save-the-final-draft-and-publish)
 
 ## Simplify your editing space
 
@@ -37,6 +35,17 @@ When finished, click the **x** to hide the options
 
 ![simplify](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/master/images/simplify.png)
 
+## Preparing Images
 
-## Internal Ref
+## Info about the post
+
+## Main content
+
+## Images in the main content
+
+## Preview the post
+
+## Save the final draft and publish
+
+
       
