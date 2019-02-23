@@ -23,3 +23,12 @@ Images in the main content
 Preview the post
 
 Save the final draft and publish
+
+## Simplify your editing space
+
+This only needs to be **done once**, but it will streamline your interface for all post writing
+Log into the Library website using your WordPress credentials and the [editing URL](https://www.library.ucsf.edu/wp-login.php)
+Go to **Posts > Add New**
+Click the three dot menu in the upper left then the **Options** tab 
+Check only the necessary boxes (see image below) sparing you from clutter
+When finished, click the **x** to hide the options
