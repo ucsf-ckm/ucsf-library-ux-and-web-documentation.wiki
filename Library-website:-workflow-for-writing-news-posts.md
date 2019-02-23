@@ -33,4 +33,8 @@ Click the three dot menu in the upper left then the **Options** tab 
 Check only the necessary boxes (see image below) sparing you from clutter
 When finished, click the **x** to hide the options
 
+![simplify](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/master/images/simplify.png)
+![My Unicorn](https://github.com/unicorn.png)
 
+
+      
