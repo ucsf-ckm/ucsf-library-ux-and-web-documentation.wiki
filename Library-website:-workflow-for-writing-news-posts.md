@@ -8,7 +8,7 @@ News items are simply blog posts on the [main Library site](https://www.library.
 * A call to action telling people how to subscribe to newsletters will appear
 * Comments are not turned on, due to high maintenance and relatively low value
 
-## Steps for writing a news post:
+## Steps for writing a news post
 
 Simplify your editing space
 
@@ -32,3 +32,5 @@ Go to **Posts > Add New**
 Click the three dot menu in the upper left then the **Options** tab 
 Check only the necessary boxes (see image below) sparing you from clutter
 When finished, click the **x** to hide the options
+
+
