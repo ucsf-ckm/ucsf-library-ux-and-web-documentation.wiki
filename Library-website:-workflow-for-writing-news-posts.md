@@ -10,6 +10,8 @@ News items are simply blog posts on the [main Library site](https://www.library.
 
 ## Steps for writing a news post
 
+[[my internal link|Internal Ref]]
+
 Simplify your editing space
 
 Preparing Images
@@ -34,7 +36,7 @@ Check only the necessary boxes (see image below) sparing you from clutter
 When finished, click the **x** to hide the options
 
 ![simplify](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/master/images/simplify.png)
-![My Unicorn](https://github.com/unicorn.png)
 
 
+## Internal Ref
       
