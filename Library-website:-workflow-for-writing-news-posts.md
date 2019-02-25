@@ -64,6 +64,8 @@ This is an important step, but on the main library site, it will be done **autom
 
 ## Info about the post
 
+Now that you have your images ready, it's **time to write** the actual news post
+
 1. Create a **new post** and give it a title
 1. Add a primary **category** from those in the list populated by Kemi. 
 1. Add optional **tags** if you want to include some really specific keywords
@@ -73,8 +75,34 @@ This is an important step, but on the main library site, it will be done **autom
 ![info](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/info.png)
 
 ## Main content
+* Once all information about the post is complete, it's time to add the main content
+* Type right into the WordPress editor -- do NOT click the Edit with Elementor button
+
+![no-elementor](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/elementor-no.png)
+
+**Best practices**
+
+For trouble-free formatting, add **links** and **headings** once your text is actually in the WordPress post editing area
+
+### Blocks
+* Instead of one big bucket, WordPress now edits content in blocks.
+* Each block displays a toolbar when you click into it
+* You can add more text by just hitting return, but the + gives you other block options like list or images
+* Blocks can be easily moved up and down to rearrange
+
+![no-elementor](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/search-block.png)
+
+![no-elementor](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/move.png)
 
 ## Images in the main content
+
+### Guidelines
+* Images in your post must still be cropped and named descriptively, but they do not have to be 16:9 ratio  like the Featured Image
+* All images must have alt text for screen reader accessibility (a few words that would explain the meaning of the image to a blind user.)
+
+### Image blocks
+Start by inserting a block for an image or a gallery
+
 
 ## Preview the post
 
