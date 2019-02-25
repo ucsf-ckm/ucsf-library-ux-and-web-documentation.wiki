@@ -90,9 +90,9 @@ For trouble-free formatting, add **links** and **headings** once your text is ac
 * You can add more text by just hitting return, but the + gives you other block options like list or images
 * Blocks can be easily moved up and down to rearrange
 
-![no-elementor](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/search-block.png)
+![search-block](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/search-block.png)
 
-![no-elementor](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/move.png)
+![move](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/move.png)
 
 ## Images in the main content
 
@@ -102,6 +102,25 @@ For trouble-free formatting, add **links** and **headings** once your text is ac
 
 ### Image blocks
 Start by inserting a block for an image or a gallery
+
+![gallery-block](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/gallery-block.png)
+
+* Set alignment and link to: **None**
+* Set size to: **Full**
+
+![image-align](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/image-align.png)
+
+**Best practice for image alignment**
+
+* Set the image alignment to none. While it's possible to set it right or left to allow text wrap, it often doesn't reflow very well and is not worth the headache. 
+* To set images 2 or 3 across, Create Gallery works well.
+
+### Galleries
+Use to show a series of images in columns
+
+![gallery](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/gallery.png)
+
+
 
 
 ## Preview the post
