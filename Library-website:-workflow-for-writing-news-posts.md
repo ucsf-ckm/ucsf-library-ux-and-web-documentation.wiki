@@ -120,12 +120,25 @@ Use to show a series of images in columns
 
 ![gallery](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/gallery.png)
 
-
-
-
 ## Preview the post
+At any point after saving a draft, you can preview what the post will look like. Here's a preview of this finished post. The layout and addition of category, tags, author, etc. is all automatic. If you view a live post and resize your window, you can see how the featured image changes to fit the screen size. 
+
+![preview](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/preview.png)
 
 ## Save the final draft and publish
+
+### Save the final draft
+
+Finally, Save Draft again and alert **Kemi** or your **designated editor** who can publish it.
+
+![draft](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/draft.png)
+
+### Publishing
+A few selected Editors can publish your post after a quick review. 
+
+If you are an Editor:
+1. Review the information about the post (i.e. category, tags, title, featured image) one more time.
+1. Publish the post in the upper right area of Wordpress
 
 
       
