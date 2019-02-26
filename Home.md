@@ -1,4 +1,4 @@
-This wiki provides a place for the UX and Wen Team to store all public documentation including:
+This wiki provides a place for the UX and Web Team to store all public documentation including:
 
 * things we need internally for the UX and Web Team
 * things we want to share with other staff members and content experts
