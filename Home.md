@@ -4,3 +4,6 @@ This wiki provides a place for the UX and Web Team to store all public documenta
 * Guidelines we want to share with other staff members and content experts (e.g. News Posts Workflow)
 
 Anything sensitive or password-related should **not** be documented here.
+
+**Edit using [markdown syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)**
+
