@@ -1,9 +1,16 @@
 ## Where
 To make an alert appear at the top of the page, add a snippet lives to Appearance > GP Hooks > After Header
 
+![alert](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/master/images/alert.png)
+
+
 ## What
 * The snippet can be very basic and just html, or it can be conditional using PHP and the WordPress Conditional Tags. This requires that Execute PHP be checked.
 * More than one hook can be in a section, but they must all be enabled or disabled at the same time. 
+
+
+![hooks](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/master/images/hooks.png)
+
 
 ## Examples
 **Appears on every page of the site**
