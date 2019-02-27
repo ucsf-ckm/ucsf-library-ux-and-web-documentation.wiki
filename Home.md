@@ -1,5 +1,7 @@
 ## User Experience Team Documentation 
 
+Articles listed alphabetically on the right --->
+
 This wiki provides a place for the UX Team to store all public documentation including:
 
 * Processes or guidelines about websites and services that the team might need to reference internally
