@@ -128,7 +128,7 @@ Leave five carriage returns between each TOC section. With that white space and 
 ### Indentation
 Use an indent of one tab (no spaces)
 
-## Names & Capitalization
+## Names and Capitalization
 Class names should be in lowercase, with words separated by hyphens.
 
 `.my-class-name {`
