@@ -125,7 +125,7 @@ If needed, also make sub-sections clear using this format:
 ### Space
 Leave five carriage returns between each TOC section. With that white space and the horizontal lines from headers, sections stand out easily when scanning the code.
 
-## Indentation
+### Indentation
 Use an indent of one tab (no spaces)
 
 ## Names & Capitalization
@@ -166,3 +166,63 @@ selector4 {
 ```
 ### Selector Intent
 Be a CSS sniper, not a CSS carpet bomber. Are you being specific enough? Are your selectors matching things for the right reasons, and are they future proof of you add another <ul> or <h2>? Are you using descriptive names when creating classes? Examples [unpacked](https://csswizardry.com/2012/07/shoot-to-kill-css-selector-intent/) by Harry Roberts. Also, [shorter selectors](https://csswizardry.com/2012/05/keep-your-css-selectors-short/) reduce location dependency and increase portability.
+
+## Property-Value Pairs
+Property-value pairs should be listed starting on the line after the opening curly brace. Each pair should:
+
+* be on its own line
+* be indented one level
+* have a single space after the colon that separates the property name from the property value
+* end in a semicolon.
+```
+selector {
+  name: value;
+  name: value;
+}
+```
+
+Multiple property-value pairs should be listed in alphabetical order by property. Easier than by importance which can be subjective and hard to keep consistent.
+```
+body {
+  background: #fdfdfd;
+  color: #333;
+  font-size: 1em;
+  line-height: 1.4;
+  margin: 0;
+  padding: 0;
+}
+```
+
+For properties with multiple values, separate each value with a single space following the comma(s).
+
+`font-family: Helvetica, sans-serif;`
+
+If a single value contains any spaces, that value must be enclosed within double quotation marks.
+
+`font-family: "Lucida Grande", Helvetica, sans-serif;`
+
+### Shorthand
+Use [shorthand properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) whenever possible, but keeping each on a separate line, for example:
+```
+.box {
+border: 1px solid #000;
+font: italic bold .8em/1.2 Arial, sans-serif;
+padding: 10px 5px 10px 5px;
+}
+```
+
+## Colors
+Use hex code for colors, or [rgba()](https://css-tricks.com/the-power-of-rgba/) if opacity is needed. No uppercase, and shorten values when possible: #fff instead of #FFFFFF.
+
+## Dimensions
+When denoting the dimensions – that is, the width or height – of an element or its margins, borders, or padding, specify the units in either em, px, or %. If the value of the width or height is 0, do not specify units.
+```
+  width: 12px;  /* Okay */
+  width: 12%;   /* Okay */
+  width: 12em;  /* Okay */
+  width: 12rem; /* Okay */
+  width: 0;     /* Okay */
+  width: 12;    /* Not okay */
+  width: 0px;   /* Not okay */
+```
+
