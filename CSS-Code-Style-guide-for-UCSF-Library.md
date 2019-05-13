@@ -140,3 +140,29 @@ HTML elements should be in lowercase.
 Avoid using ID names in CSS. Fine for JavaScript usage.
 
 `#my-id-name {`
+
+## Selectors
+* When working on a team, [multi-line CSS is the way to go](https://www.smashingmagazine.com/2011/08/writing-css-for-others/) for scannability and for diff tools to be effective.
+* Selectors should be on a single line, with a space after the last selector, followed by an opening brace.
+* A selector block should end with a closing curly brace that is unindented and on a separate line.
+* A blank line should be placed between each selector block.
+* Selectors should never be indented.
+
+```
+selector {
+}
+
+selector {
+}
+```
+
+Multiple selectors should each be on a single line, with no space after each comma.
+```
+selector1,
+selector2,
+selector3,
+selector4 {
+}
+```
+### Selector Intent
+Be a CSS sniper, not a CSS carpet bomber. Are you being specific enough? Are your selectors matching things for the right reasons, and are they future proof of you add another <ul> or <h2>? Are you using descriptive names when creating classes? Examples [unpacked](https://csswizardry.com/2012/07/shoot-to-kill-css-selector-intent/) by Harry Roberts. Also, [shorter selectors](https://csswizardry.com/2012/05/keep-your-css-selectors-short/) reduce location dependency and increase portability.
