@@ -46,3 +46,38 @@ selector {
   property: value; /* Comment about this specific property-value pair. */
 }
 ```
+
+Sometimes a longer, explanatory comment is in order and can be formatted like this:
+```
+/**
+ * The first sentence of the long description starts here and continues on this
+ * line for a while finally concluding here at the end of this paragraph.
+ *
+ * The long description is ideal for more detailed explanations and
+ * documentation. It can include example HTML, URLs, or any other information
+ * that is deemed necessary or useful.
+ *
+ * TODO: This is a todo statement that describes an atomic task to be completed
+ *   at a later date. It wraps after 80 characters and following lines are
+ *   indented by 2 spaces.
+ */
+```
+
+## Constants
+Optional, but useful for quick reference as suggested by Rachel Andrew. Create some definitions at the top of your CSS file in comments, to define constants like color palette, typography, etc.
+
+```
+/*------------------------------------------------------------------
+[Color codes]
+
+Background: #ffffff (white)
+Content:    #1e1e1e (light black)
+Header h1:  #9caa3b (green)
+Header h2:  #ee4117 (red)
+Footer:     #b5cede (dark black)
+
+a (standard):   #0040b6 (dark blue)
+a (visited):    #5999de (light blue)
+a (active): #cc0000 (pink)
+-------------------------------------------------------------------*/
+```
