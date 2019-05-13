@@ -8,6 +8,41 @@ Inspired by
 * There are many best practices that only apply when you control all the code (e.g. splitting css into multiple files, global reset, BEM file naming, use a preprocessor, etc.,) so those will not be outlined here
 
 ### Caveats
-* Since we have only partial control, there may be rare instances where there’s just no other way except using !important but avoid as much as possible. Tends to cause more specificity problems than it solves.
-* In general, we should be using classes and avoiding IDs, but there may be exceptions when styling existing HTML where we can’t add a class.
+* Since we have only partial control, there may be rare instances where there’s just no other way except using `!important` but [avoid](https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity) as much as possible. Tends to cause more specificity problems than it solves.
+* In general, we should be using classes and [avoiding IDs](https://cssguidelin.es/#ids-in-css), but there may be exceptions when styling existing HTML where we can’t add a class.
 
+## Comments
+Comments and readable code are crucial for understanding and maintenance. CSS minification of the final version should eliminate performance concerns.
+
+Begin with a defining comment like this, but suited to our site and styles
+
+```
+/*------------------------------------------------------------------
+[Master Stylesheet]
+
+Project:    Smashing Magazine
+Version:    1.1
+Last change:    05/02/08 [fixed Float bug, vf]
+Assigned to:    Vitaly Friedman (vf), Sven Lennartz (sl)
+Primary use:    Magazine 
+-------------------------------------------------------------------*/
+```
+Only C style comments are valid for CSS code:
+
+`/* Comment goes here */`
+
+Do not use C++ style comments like
+
+`// Comment goes here`
+
+Comments that refer to selector blocks should be on a separate line immediately before the block to which they refer.
+
+Short inline comments may be added after a property-value pair, preceded with a space.
+
+```
+/* Comment about this whole selector block. */
+
+selector {
+  property: value; /* Comment about this specific property-value pair. */
+}
+```
