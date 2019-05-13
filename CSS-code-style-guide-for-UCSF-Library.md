@@ -165,7 +165,8 @@ selector4 {
 }
 ```
 ### Selector Intent
-Be a CSS sniper, not a CSS carpet bomber. Are you being specific enough? Are your selectors matching things for the right reasons, and are they future proof of you add another <ul> or <h2>? Are you using descriptive names when creating classes? Examples [unpacked](https://csswizardry.com/2012/07/shoot-to-kill-css-selector-intent/) by Harry Roberts. Also, [shorter selectors](https://csswizardry.com/2012/05/keep-your-css-selectors-short/) reduce location dependency and increase portability.
+
+Be a CSS sniper, not a CSS carpet bomber. Are you being specific enough? Are your selectors matching things for the right reasons, and are they future proof of you add another `<ul>` or `<h2>`? Are you using descriptive names when creating classes? Examples [unpacked](https://csswizardry.com/2012/07/shoot-to-kill-css-selector-intent/) by Harry Roberts. Also, [shorter selectors](https://csswizardry.com/2012/05/keep-your-css-selectors-short/) reduce location dependency and increase portability.
 
 ## Property-Value Pairs
 Property-value pairs should be listed starting on the line after the opening curly brace. Each pair should:
