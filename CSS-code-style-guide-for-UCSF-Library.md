@@ -206,9 +206,9 @@ If a single value contains any spaces, that value must be enclosed within double
 Use [shorthand properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) whenever possible, but keeping each on a separate line, for example:
 ```
 .box {
-border: 1px solid #000;
-font: italic bold .8em/1.2 Arial, sans-serif;
-padding: 10px 5px 10px 5px;
+     border: 1px solid #000;
+     font: italic bold .8em/1.2 Arial, sans-serif;
+     padding: 10px 5px 10px 5px;
 }
 ```
 
