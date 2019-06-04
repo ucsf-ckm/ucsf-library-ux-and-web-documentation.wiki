@@ -55,7 +55,7 @@ You are welcome to use Adobe Lightroom or Photoshop or some other image editor, 
 1. Edit in any other way you like and save to your computer 
 1. Locate that image and change the name to something descriptive
 
-![crop](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/crop.png)
+![crop](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/pixlr.png)
 
 You now have a file that's ready to be used in a news post! 
 
