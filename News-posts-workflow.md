@@ -50,10 +50,10 @@ They should still be cropped for the best effect, but do not need to be a partic
 
 ### Cropping and Naming
 You are welcome to use Adobe Lightroom or Photoshop or some other image editor, if you have the software and skills OR use this recommended free web-based tool:
-1. Go to the Canvas website and follow the instructions to upload your photo
-1. Select the Crop tool and choose 16:9 and click Apply to set the aspect ratio
-1. Click the large Download button then click Download your photo by itself to save the resized image locally on your computer. 
-1. Locate that image and change the name from canva-photo-editor to something descriptive
+1. Go to https://pixlr.com/x/ and follow the instructions to upload your photo
+1. Select the Crop tool and select aspect preset 16:9 and click Apply to set the aspect ratio
+1. Edit in any other way you like and save to your computer 
+1. Locate that image and change the name to something descriptive
 
 ![crop](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/crop.png)
 
