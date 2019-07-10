@@ -4,3 +4,11 @@
 * Admins are the UX Team, the host, and a few backup people in the CKM
 * There are just a few **editors** who can publish, edit, or delete any page or post. (For example, Joanna acts as team editor for Data Science and needs to manage and prep their news posts.)
 * Most staff members are **contributors**, so they can write, edit, and delete their own unpublished posts, but their content must be reviewed and published by an Admin or Editor. They cannot upload media.
+
+## LibCal
+https://ask.springshare.com/libcal/faq/1251#permissions
+
+## LibGuides
+
+## Zendesk Help Center
+https://support.zendesk.com/hc/en-us/articles/360001555967
