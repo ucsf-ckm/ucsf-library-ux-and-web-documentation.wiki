@@ -9,6 +9,7 @@
 https://ask.springshare.com/libcal/faq/1251#permissions
 
 ## LibGuides
+https://ask.springshare.com/libguides/faq/1119
 
 ## Zendesk Help Center
 https://support.zendesk.com/hc/en-us/articles/360001555967
