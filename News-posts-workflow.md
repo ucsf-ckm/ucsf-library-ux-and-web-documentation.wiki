@@ -36,7 +36,11 @@ When finished, click the **x** to hide the options
 ![simplify](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/master/images/simplify.png)
 
 ## Preparing Images
-It's good practice to prep any images you'll be using ahead of time, so they're all ready once you begin writing.
+It's good practice to prep any images you'll be using ahead of time, so they're all ready once you begin writing. 
+
+**If you are an editor** adding images to a post, see the following steps. 
+
+**If you not an editor**, you will write only the text of the post and send all images to your designated editor to be prepped and added before publishing. At least one image (the featured image) is required.
 
 ### Featured image 
 * Each post **must** have a featured image. It appears on the home page when your post is being highlighted or when a user views the [list of news items](https://www.library.ucsf.edu/news/)
