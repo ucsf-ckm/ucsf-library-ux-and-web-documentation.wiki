@@ -14,4 +14,4 @@ https://ask.springshare.com/libguides/faq/1119
 ## Zendesk Help Center
 https://support.zendesk.com/hc/en-us/articles/224892667--Setting-agent-editing-and-publishing-permissions-on-knowledge-base-articles
 
-![manager setting](ucsf-library-ux-and-web-documentation/images/zendesk-guide-permissions.png)
+![manager setting](images/alert.png)
