@@ -1,1 +1,1 @@
-Still have questions? Contact the [Library User Experience and Web Team](LibraryWeb@ucsf.edu).
+Still have questions? Contact the [Library User Experience Team](LibraryWeb@ucsf.edu).
