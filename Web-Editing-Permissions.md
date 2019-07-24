@@ -12,4 +12,4 @@ https://ask.springshare.com/libcal/faq/1251#permissions
 https://ask.springshare.com/libguides/faq/1119
 
 ## Zendesk Help Center
-https://support.zendesk.com/hc/en-us/articles/360001555967
+https://support.zendesk.com/hc/en-us/articles/224892667--Setting-agent-editing-and-publishing-permissions-on-knowledge-base-articles
