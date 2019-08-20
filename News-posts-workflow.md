@@ -133,7 +133,7 @@ At any point after saving a draft, you can preview what the post will look like.
 
 ### Save the final draft
 
-Finally, Save Draft again and alert **Kemi** or your **designated editor** who can publish it.
+Finally, Save Draft again and alert your **designated editor** who can publish it.
 
 ![draft](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/draft.png)
 
