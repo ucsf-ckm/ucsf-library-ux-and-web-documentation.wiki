@@ -2,7 +2,7 @@
 
 * The [main library site](https://www.library.ucsf.edu/) runs on WordPress and uses [default permissions](https://thethemefoundry.com/blog/wordpress-user-roles/)
 * Admins are the UX Team, the web host, and a few backup people in the CKM
-* There are just a few **editors** who can publish, edit, or delete any page or post. (For example, Joanna acts as team editor for Data Science and needs to manage and prep their news posts.) Editors can publish, edit, or delete _any page or post_, including those labeled “private”.
+* There are just a few **editors** who can publish, edit, or delete _any page or post_. (For example, Joanna acts as team editor for Data Science and needs to manage and prep their news posts.) 
 * Most staff members are **contributors**, so they can write, edit, and delete their own unpublished posts, but their content must be reviewed and published by an Admin or Editor. They cannot upload media.
 
 ## LibCal
