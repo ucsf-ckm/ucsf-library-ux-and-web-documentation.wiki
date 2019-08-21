@@ -46,7 +46,7 @@ It's good practice to prep any images you'll be using ahead of time, so they're 
 ![face](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/face.png)
 
 ### Other images in a post
-They should still be cropped for the best effect, but do not need to be a particular ratio
+They should still be cropped for the best effect in the layout, but do not need to be a particular ratio for screen resizing
 
 ### Cropping and Naming
 You are welcome to use Adobe Lightroom or Photoshop or some other image editor, if you have the software and skills OR use this recommended free web-based tool:
@@ -76,7 +76,7 @@ Now that you have your images ready, it's **time to write** the actual news post
 
 ## Main content
 * Once all information about the post is complete, it's time to add the main content
-* Type right into the WordPress editor -- <mark>do NOT click the Edit with Elementor button</mark>
+* Type right into the WordPress editor -- do NOT click the Edit with Elementor button
 
 ![no-elementor](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/elementor-no.png)
 
