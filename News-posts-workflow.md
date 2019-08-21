@@ -38,10 +38,6 @@ When finished, click the **x** to hide the options
 ## Preparing Images
 It's good practice to prep any images you'll be using ahead of time, so they're all ready once you begin writing. 
 
-**If you are an editor** adding images to a post, see the following steps. Note that you can prep and add images to the media library for an author to use when they write a post draft for you to publish. 
-
-**If you not an editor**, you can create a post and add text content, but new images must be uploaded to media library by an editor before you can use them. 
-
 ### Featured image 
 * Each post **must** have a featured image. It appears on the home page when your post is being highlighted or when a user views the [list of news items](https://www.library.ucsf.edu/news/)
 * This image needs to have an **aspect ratio** of 16:9 so it can resize properly on various screens.
