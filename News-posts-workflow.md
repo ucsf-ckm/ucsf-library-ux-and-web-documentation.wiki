@@ -60,14 +60,14 @@ You are welcome to use Adobe Lightroom or Photoshop or some other image editor, 
 You now have a file that's ready to be used in a news post! 
 
 ### Optimizing for the Web
-This is an important step, but on the main library site, it will be done **automatically** when you upload an image for use in a post.
+This is an important final step to make sure that pages load fast, but on the main library site, it will be done **automatically** when you upload an image for use in a post.
 
 ## Info about the post
 
 Now that you have your images ready, it's **time to write** the actual news post
 
 1. Create a **new post** and give it a title
-1. Add a primary **category** from those in the list populated by Kemi. 
+1. Add a primary **category** from those in the pre-determined list
 1. Add optional **tags** if you want to include some really specific keywords
 1. Set a **featured image**
 1. Save as **Draft** in the upper right
@@ -76,7 +76,7 @@ Now that you have your images ready, it's **time to write** the actual news post
 
 ## Main content
 * Once all information about the post is complete, it's time to add the main content
-* Type right into the WordPress editor -- do NOT click the Edit with Elementor button
+* Type right into the WordPress editor -- <mark>do NOT click the Edit with Elementor button</mark>
 
 ![no-elementor](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/elementor-no.png)
 
