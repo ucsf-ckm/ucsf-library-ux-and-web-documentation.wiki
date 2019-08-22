@@ -133,7 +133,7 @@ At any point after saving a draft, you can preview what the post will look like.
 2. Log out of WordPress
 3. Tell your **designated editor** via email or Slack that it's ready to go live. The editor will review and publish it. 
 
-![draft](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/draft.png)
+![draft](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/draft.png){:width="100px"}
 
 ![draft](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/log-out.png)
 
