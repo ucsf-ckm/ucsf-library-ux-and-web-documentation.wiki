@@ -82,7 +82,7 @@ Now that you have your images ready, it's **time to write** the actual news post
 
 **Best practices**
 
-For trouble-free formatting, add **links** and **headings** once your text is actually in the WordPress post editing area
+For trouble-free formatting, add **links** and **headings** once your text is actually in the WordPress post editing area. That is, if you are writing somewhere else and pasting into WordPress, plain text is best.
 
 ### Blocks
 * Instead of one big bucket, WordPress now edits content in blocks.
@@ -97,7 +97,7 @@ For trouble-free formatting, add **links** and **headings** once your text is ac
 ## Images in the main content
 
 ### Guidelines
-* Images in your post must still be cropped and named descriptively, but they do not have to be 16:9 ratio  like the Featured Image
+* Images in your post must still be cropped and named descriptively, but they don't have to be 16:9 ratio like the Featured Image
 * All images must have alt text for screen reader accessibility (a few words that would explain the meaning of the image to a blind user.)
 
 ### Image blocks
