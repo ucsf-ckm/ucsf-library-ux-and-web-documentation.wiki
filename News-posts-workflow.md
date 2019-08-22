@@ -146,7 +146,7 @@ If you are an Editor:
 1. Review the content for clarity and consistent Library voice  
 1. Publish the post in the upper right area of Wordpress
 
-
+<img src="https://github.com/favicon.ico" width="48">
 
 
 
