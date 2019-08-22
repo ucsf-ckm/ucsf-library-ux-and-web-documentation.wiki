@@ -137,8 +137,6 @@ At any point after saving a draft, you can preview what the post will look like.
 
 <img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/log-out.png" width="300" align="left">
 
-![draft](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/log-out.png)
-
 ### Publishing
 A few selected Editors can publish your post after a quick review. 
 
