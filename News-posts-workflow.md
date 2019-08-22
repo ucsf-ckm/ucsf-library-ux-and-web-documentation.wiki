@@ -76,7 +76,7 @@ Now that you have your images ready, it's **time to write** the actual news post
 
 ## Main content
 * Once all information about the post is complete, it's time to add the main content
-* Type right into the WordPress editor -- do NOT click the Edit with Elementor button
+* Type right into the WordPress editor -- **do NOT** click the Edit with Elementor button
 
 ![no-elementor](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/elementor-no.png)
 
@@ -135,7 +135,7 @@ At any point after saving a draft, you can preview what the post will look like.
 
 <img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/draft.png" width="300" align="left">
 
-<img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/log-out.png" width="300" align="left">
+<img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/log-out.png" width="300">
 
 ### Publishing
 A few selected Editors can publish your post after a quick review. 
