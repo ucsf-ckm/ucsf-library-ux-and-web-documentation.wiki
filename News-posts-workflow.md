@@ -127,11 +127,15 @@ At any point after saving a draft, you can preview what the post will look like.
 
 ## Save the final draft and publish
 
-### Save the final draft
+### Save the final draft and submit for review
 
-Finally, Save Draft again and tell your **designated editor** via email or Slack that it's ready to go live. The editor will review and publish it. 
+1. Finally, Save Draft again click Submit Review
+2. Log out of WordPress
+3. Tell your **designated editor** via email or Slack that it's ready to go live. The editor will review and publish it. 
 
 ![draft](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/draft.png)
+
+![draft](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/log-out.png)
 
 ### Publishing
 A few selected Editors can publish your post after a quick review. 
