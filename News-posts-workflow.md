@@ -36,7 +36,7 @@ This only needs to be **done once**, but it will streamline your interface for a
 
 ![simplify](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/master/images/simplify.png)
 
-From now on, you will only see those important areas.
+From now on, you will only see those key panels.
 
 ## Preparing Images
 It's good practice to prep any images you'll be using ahead of time, so they're all ready once you begin writing. 
