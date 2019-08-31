@@ -4,6 +4,16 @@ News items are simply blog posts on the [main Library site](https://www.library.
 My important paragraph.
 {: .alert .alert-info}
 
+<div class="panel panel-info">
+**Note**
+{: .panel-heading}
+<div class="panel-body">
+
+NOTE DESCRIPTION
+
+</div>
+</div>
+
 ## Automatic Features
 * Each new post will display the category and any (optional) tags that you've added
 * The required featured image will appear at the top of your post, and also on any pages that list multiple [news items](https://www.library.ucsf.edu/news)
