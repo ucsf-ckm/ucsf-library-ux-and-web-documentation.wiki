@@ -13,11 +13,14 @@ News items are simply blog posts on the [main Library site](https://www.library.
 [Simplify your editing space](#simplify-your-editing-space)
 
 [Preparing Images](#preparing-images)
-   [Power tip for editors](#Power-tip-for-editors)
+
+[Power tip for editors: optimizing](#Power-tip-for-editors-optimizing)
 
 [Info about the post](#info-about-the-post)
 
 [Main content](#main-content)
+
+[Power tip for editors: editing text](#Power-tip-for-editors-editing-text)
 
 [Images in the main content](#images-in-the-main-content)
 
@@ -68,7 +71,7 @@ This is an important final step to make sure that pages load fast, but on the ma
 
 ---
 
-> #### Power tip for editors:
+> #### Power tip for editors: optimizing
 > *If your post has several images within the body (like [Carvey – the 3D Carver](https://www.library.ucsf.edu/news/carvey-the-3d-carver/)) it's worth doing a little extra work to optimize more aggressively, since the automatic part is mainly for the large featured image.*
 
 > *When you save out of Pixlr, these are the suggested settings. Note 1000px width max and JPG quality MED*
@@ -103,8 +106,8 @@ For trouble-free formatting, add **links** and **headings** once your text is ac
 
 ---
 
-> ***Power tip for editors:***
-*Write or edit content ahead of time in [StackEdit](https://stackedit.io/app#). It will strip out any junk from Box or Word and you can add links and basic formatting using plain text [markdown](https://www.markdownguide.org/basic-syntax/). When you copy-and-paste content from here into into WordPress, everything will just work.*
+> #### Power tip for editors: editing text
+> *Write or edit content ahead of time in [StackEdit](https://stackedit.io/app#). It will strip out any junk from Box or Word and you can add links and basic formatting using plain text [markdown](https://www.markdownguide.org/basic-syntax/). When you copy-and-paste content from here into into WordPress, everything will just work.*
 
 ---
 
