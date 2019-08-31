@@ -67,8 +67,8 @@ This is an important final step to make sure that pages load fast, but on the ma
 
 ---
 
-> ### Power tip for editors:
-*If your post has several images within the body (like [Carvey – the 3D Carver](https://www.library.ucsf.edu/news/carvey-the-3d-carver/)) it's worth doing a little extra work to optimize more aggressively, since the automatic part is mainly for the large featured image.*
+> ###$ Power tip for editors:
+> *If your post has several images within the body (like [Carvey – the 3D Carver](https://www.library.ucsf.edu/news/carvey-the-3d-carver/)) it's worth doing a little extra work to optimize more aggressively, since the automatic part is mainly for the large featured image.*
 
 > *When you save out of Pixlr, these are the suggested settings. Note 1000px width max and JPG quality MED*
 
