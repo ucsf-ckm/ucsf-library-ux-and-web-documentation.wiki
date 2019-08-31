@@ -1,16 +1,6 @@
 ## Where
 News items are simply blog posts on the [main Library site](https://www.library.ucsf.edu/). Each post is assigned a category, and it's easy to view or share a link for only a specific category like [Scholarly Communication](https://www.library.ucsf.edu/topic/scholarly-communications/).
 
-```
-**Text editing**
-- https://stackedit.io/app# allows standard formatting and editing and pastes in with no problem
-```
-
-NOTE DESCRIPTION
-
-</div>
-</div>
-
 ## Automatic Features
 * Each new post will display the category and any (optional) tags that you've added
 * The required featured image will appear at the top of your post, and also on any pages that list multiple [news items](https://www.library.ucsf.edu/news)
