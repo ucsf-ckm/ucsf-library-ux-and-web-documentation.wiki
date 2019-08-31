@@ -14,13 +14,13 @@ News items are simply blog posts on the [main Library site](https://www.library.
 
 [Preparing Images](#preparing-images)
 
-[Power tip for editors: optimizing](#Power-tip-for-editors-optimizing)
+*[Power tip for editors: optimizing](#Power-tip-for-editors-optimizing)*
 
 [Info about the post](#info-about-the-post)
 
 [Main content](#main-content)
 
-[Power tip for editors: editing text](#Power-tip-for-editors-editing-text)
+*[Power tip for editors: editing text](#Power-tip-for-editors-editing-text)*
 
 [Images in the main content](#images-in-the-main-content)
 
