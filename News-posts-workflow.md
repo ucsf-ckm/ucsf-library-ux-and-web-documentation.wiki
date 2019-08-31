@@ -27,11 +27,12 @@ News items are simply blog posts on the [main Library site](https://www.library.
 ## Simplify your editing space
 
 This only needs to be **done once**, but it will streamline your interface for all posts that you write.
-Log into the Library website using your WordPress credentials and the [editing URL](https://www.library.ucsf.edu/wp-login.php)
-Go to **Posts > Add New**
-Click the three dot menu in the upper left then the **Options** tab 
-Check only the necessary boxes (see image below) sparing you from clutter
-When finished, click the **x** to hide the options
+
+- Log into the Library website using your WordPress credentials and the [editing URL](https://www.library.ucsf.edu/wp-login.php)
+- Go to **Posts > Add New**
+- Click the three dot menu in the upper left then the **Options** tab 
+- Check only the necessary boxes (see image below) sparing you from clutter
+- When finished, click the **x** to hide the options
 
 ![simplify](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/master/images/simplify.png)
 
