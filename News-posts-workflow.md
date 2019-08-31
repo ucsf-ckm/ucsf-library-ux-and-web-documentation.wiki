@@ -1,15 +1,10 @@
 ## Where
 News items are simply blog posts on the [main Library site](https://www.library.ucsf.edu/). Each post is assigned a category, and it's easy to view or share a link for only a specific category like [Scholarly Communication](https://www.library.ucsf.edu/topic/scholarly-communications/).
 
-{::options parse_block_html="true" /}
-
-My important paragraph.
-{: .alert .alert-info}
-
-<div class="panel panel-info">
-**Note**
-{: .panel-heading}
-<div class="panel-body">
+```
+**Text editing**
+- https://stackedit.io/app# allows standard formatting and editing and pastes in with no problem
+```
 
 NOTE DESCRIPTION
 
