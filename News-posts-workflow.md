@@ -78,8 +78,8 @@ Now that you have your images ready, it's **time to write** the actual news post
 ![info](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/info.png)
 
 ## Main content
-* Once all information about the post is complete, it's time to add the main content
-* Type right into the WordPress editor -- **do NOT** click the Edit with Elementor button
+* Once all information *about the post* is complete, it's time to add the main content
+* Type right into the WordPress editor -- **DO NOT** click the Edit with Elementor button
 
 ![no-elementor](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/elementor-no.png)
 
