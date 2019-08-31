@@ -6,7 +6,7 @@ News items are simply blog posts on the [main Library site](https://www.library.
 * The required featured image will appear at the top of your post, and also on any pages that list multiple [news items](https://www.library.ucsf.edu/news)
 * The author photo and bio will appear
 * A call to action telling people how to subscribe to newsletters will appear
-* Comments are not turned on, due to high maintenance and relatively low value
+* Comments are disabled, due to high maintenance and relatively low value
 
 ## STEPS for writing a news post
 
