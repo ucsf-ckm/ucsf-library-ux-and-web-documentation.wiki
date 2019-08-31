@@ -49,10 +49,10 @@ It's good practice to prep any images you'll be using ahead of time, so they're 
 ![face](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/face.png)
 
 ### Other images in a post
-They should still be cropped for the best effect in the layout, but do not need to be a particular ratio for screen resizing
+Images within the body of the post should still be cropped for the best effect in the layout, but they don't need to be a particular ratio for screen resizing like the large featured image.
 
 ### Cropping and Naming
-You are welcome to use Adobe Lightroom or Photoshop or some other image editor, if you have the software and skills OR use this recommended free web-based tool:
+If you have the software and skills, use Adobe Lightroom or Photoshop or your image editor of choice. If not, use this recommended free web-based tool:
 1. Go to https://pixlr.com/x/ and follow the instructions to upload your photo
 1. Select the Crop tool and select aspect preset 16:9 and click Apply to set the aspect ratio
 1. Edit in any other way you like and save to your computer 
