@@ -72,7 +72,7 @@ This is an important final step to make sure that pages load fast, but on the ma
 
 > *When you save out of Pixlr, these are the suggested settings. Note 1000px width max and JPG quality MED*
 
-![crop](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/pixlr-optimize.png)
+![optimize](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/pixlr-optimize.png)
 
 ---
 
