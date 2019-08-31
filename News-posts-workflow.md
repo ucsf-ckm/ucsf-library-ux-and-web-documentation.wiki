@@ -90,8 +90,7 @@ For trouble-free formatting, add **links** and **headings** once your text is ac
 ---
 
 > ***Power tip for editors:***
-*Write or edit content in [StackEdit](https://stackedit.io/app#). It will strip out any junk from Box or Word and you can add links and basic formatting using markdown. When you copy-and-paste into WordPress, 
-everything should work seamlessly.*
+*Write or edit content in [StackEdit](https://stackedit.io/app#). It will strip out any junk from Box or Word and you can add links and basic formatting using [markdown](https://www.markdownguide.org/basic-syntax/). When you copy-and-paste content from here into into WordPress, everything should work seamlessly.*
 
 ---
 
