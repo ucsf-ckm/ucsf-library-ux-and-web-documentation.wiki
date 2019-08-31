@@ -87,11 +87,11 @@ Now that you have your images ready, it's **time to write** the actual news post
 
 For trouble-free formatting, add **links** and **headings** once your text is actually in the WordPress post editing area. That is, if you are writing somewhere else and pasting into WordPress, plain text is best.
 
-
-> Power tip for editors
-Write or edit content in ~~~[StackEdit](https://stackedit.io/app#)~~~. It will strip out any junk from Box or Word and you can add links and basic formatting using markdown. When you copy-and-paste into WordPress, 
+---
+**Power tip for editors**
+Write or edit content in [StackEdit](https://stackedit.io/app#). It will strip out any junk from Box or Word and you can add links and basic formatting using markdown. When you copy-and-paste into WordPress, 
 everything should work seamlessly.
-
+---
 
 
 ### Blocks
