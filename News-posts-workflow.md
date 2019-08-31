@@ -1,5 +1,5 @@
 ## Where
-News items are simply blog posts on the [main Library site](https://www.library.ucsf.edu/). Each post is assigned a category, and it's easy to view or share a link for only a specific category like [Scholarly Communication](https://www.library.ucsf.edu/topic/scholarly-communications/).
+News items are simply blog posts on the [main Library site](https://www.library.ucsf.edu/). Each post is assigned a category, and it's easy to view or share a link for only a specific category like [Scholarly Communication](https://www.library.ucsf.edu/topic/scholarly-communication/).
 
 ## Automatic Features
 * Each new post will display the category and any (optional) tags that you've added
