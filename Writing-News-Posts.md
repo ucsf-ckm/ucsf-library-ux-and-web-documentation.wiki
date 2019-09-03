@@ -22,5 +22,5 @@ No need to learn any complex processes or software platforms. All content is fed
 
 For this approach, you must be comfortable following the [workflow and multi-step editorial process](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/wiki/News-posts-workflow) and writing and formatting content in the WordPress Gutenberg editor.
 
-1. Create a complete post including all images and metadata
-2. Submit for review and publishing by opening a ticket at ux@ucsflibrary.zendesk.com and include a target date for publishing 
+1. Create a complete post including all images and metadata and click **Submit for review**
+2. Request publishing by opening a ticket at ux@ucsflibrary.zendesk.com and include a target date for the post to be live 
