@@ -169,8 +169,7 @@ At any point after saving a draft, you can preview what the post will look like.
 ### Publishing
 A few selected Editors can publish your post after a quick review
 
-If you are an Editor:
-You will get an email notification whenever a post is submitted for review. If the post is in your category:
+If you are an Editor, you will get an **email notification whenever a post is submitted for review**. If the post is in your category:
 1. Review the information about the post (i.e. category, tags, title, featured image) one more time
 1. Review the content for clarity and consistent Library voice
 1. Make sure that appropriate images have been added  
