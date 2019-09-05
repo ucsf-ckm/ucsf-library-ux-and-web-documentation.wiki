@@ -159,19 +159,21 @@ At any point after saving a draft, you can preview what the post will look like.
 
 1. Finally, Save Draft again click Submit Review
 2. Log out of WordPress
-3. Tell your **designated editor** via email or Slack that it's ready to go live. The editor will review and publish it. 
+3. You will get a copy of the email sent to alert editors that a post is waiting
+4. You might also contact your **designated editor** via email or Slack to discuss a publish date
 
 <img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/draft.png" width="300" align="left">
 
 <img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/log-out.png" width="300">
 
 ### Publishing
-A few selected Editors can publish your post after a quick review. 
+A few selected Editors can publish your post after a quick review
 
 If you are an Editor:
-1. When a post author lets you know they have something waiting to go live, view all posts in the dashboard and find their **Pending** one
-1. Review the information about the post (i.e. category, tags, title, featured image) one more time.
-1. Review the content for clarity and consistent Library voice  
+You will get an email notification whenever a post is submitted for review. If the post is in your category:
+1. Review the information about the post (i.e. category, tags, title, featured image) one more time
+1. Review the content for clarity and consistent Library voice
+1. Make sure that appropriate images have been added  
 1. Publish the post in the upper right area of Wordpress
 
 
