@@ -167,7 +167,7 @@ Log out of WordPress
 <img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/log-out.jpg">
 
 
-You will get a copy of the email sent to alert editors that a post is waiting
+You will get a copy of the email notification sent to the editors that your post is waiting to be published.
 
 <img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/editor-notification.png">
 
@@ -178,6 +178,9 @@ You might also contact your **designated editor** via email or Slack to discuss 
 A few selected Editors can publish your post after a quick review
 
 If you are an Editor, you will get an **email notification whenever a post is submitted for review**. If the post is in your category:
+
+<img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/editor-notification.png">
+
 1. Review the information about the post (i.e. category, tags, title, featured image) one more time
 1. Review the content for clarity and consistent Library voice
 1. Make sure that appropriate images have been added  
