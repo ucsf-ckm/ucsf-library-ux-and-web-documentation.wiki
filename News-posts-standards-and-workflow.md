@@ -159,7 +159,7 @@ At any point after saving a draft, you can preview what the post will look like.
 
 Finally, Save Draft again click Submit Review
 
-<img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/draft.png"  width="400" border="1">
+<img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/draft.png"  width="400" border="5">
 
 Log out of WordPress
 
