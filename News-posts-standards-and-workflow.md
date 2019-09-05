@@ -157,13 +157,16 @@ At any point after saving a draft, you can preview what the post will look like.
 
 ### Submit for review
 
-1. Finally, Save Draft again click Submit Review
-<img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/draft.png" width="300" align="left">
-2. Log out of WordPress
+Finally, Save Draft again click Submit Review
+<img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/draft.png" width="300">
+
+Log out of WordPress
 <img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/log-out.png" width="300">
-3. You will get a copy of the email sent to alert editors that a post is waiting
+
+You will get a copy of the email sent to alert editors that a post is waiting
 <img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/editor-notification.png" width="300">
-4. You might also contact your **designated editor** via email or Slack to discuss a publish date
+
+You might also contact your **designated editor** via email or Slack to discuss a publish date
 
 ### Publishing
 A few selected Editors can publish your post after a quick review
