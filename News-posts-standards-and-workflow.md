@@ -163,11 +163,11 @@ Finally, Save Draft again click Submit Review
 
 Log out of WordPress
 
-<img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/log-out.png" width="400">
+<img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/log-out.png" width="400" style="border:1;">
 
 You will get a copy of the email sent to alert editors that a post is waiting
 
-<img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/editor-notification.png" width="400">
+<img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/editor-notification.png">
 
 You might also contact your **designated editor** via email or Slack to discuss a publish date
 
