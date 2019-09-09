@@ -166,13 +166,7 @@ Log out of WordPress
 
 <img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/log-out.jpg">
 
-
-You will get a copy of the email notification sent to the editors that your post is waiting to be published.
-
-<img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/editor-notification.png">
-
-
-You might also contact your **designated editor** via email or Slack to discuss a publish date
+The editors will be alerted, but you might also contact your **designated editor** via email or Slack to discuss the best publish date.
 
 ### Publishing
 A few selected Editors can publish your post after a quick review
