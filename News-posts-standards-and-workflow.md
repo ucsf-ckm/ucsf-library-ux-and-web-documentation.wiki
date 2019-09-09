@@ -169,9 +169,9 @@ Log out of WordPress
 The editors will be alerted, but you might also contact your **designated editor** via email or Slack to discuss the best publish date.
 
 ### Publishing
-A few selected Editors can publish your post after a quick review
+A few selected Editors can publish posts after reviewing the content, images, and metadata.
 
-If you are an Editor, you will get an **email notification whenever a post is submitted for review**. If the post is in your category:
+If you are an Editor, you will get an **email notification whenever a post is submitted for review**. 
 
 <img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/editor-notification.png">
 
