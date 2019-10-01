@@ -36,7 +36,8 @@ We can set up a lot of things just using the theme settings, but beyond that inv
 - Flatrock displays *Articles in this Section* but we also want to show the native Zendesk *Related Articles*
 - Support: turn them on by adding placeholder `{{related_articles}}` in **article_page.hbs** just inside the closing tag for `<section class="section-articles">`
 
-![Adding Related Articles](related-articles.png) 
+images/related-articles.png
+![Adding Related Articles](images/related-articles.png) 
 
 - Styles are not the same, so a few fixes are needed
 
@@ -45,7 +46,7 @@ Make Related heading the same as Section heading by adding a line for `font-size
 ```.related-articles h3 {
   	margin-bottom: calc($font_size_base * $line_height_base / 2);
   	font-size: calc($font_size_base * 1.25);
-  }\
+  }
 ```
 
 Add some space after *Articles in this Section* by adding the margin line to CSS file
