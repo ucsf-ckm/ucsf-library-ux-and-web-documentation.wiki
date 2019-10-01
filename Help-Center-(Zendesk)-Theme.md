@@ -1,5 +1,3 @@
-# Help Center Landing page
-
 Background: We are using the Flatrock theme from Lotus Themes to provide easier editing and much improved user interface. 
 
 ## Documentation
@@ -338,7 +336,7 @@ Turning on the widget in the Help Center (via main Zendesk settings) gives users
     </section>  
   ```
   
-  ![Contact Us](contact-home.png)
+  ![Contact Us](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/contact-home.png)
   
   #### Change Submit to Contact at bottom of articles
   
@@ -365,7 +363,7 @@ Turning on the widget in the Help Center (via main Zendesk settings) gives users
   Comment out to hide
   `<!--{{link 'new_request' class='btn btn--topbar submit-a-request'}}--> `
   
-  ![Submit a Request button](submit.png)
+  ![Submit a Request button](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/submit.png)
   
   #### Add Contact link to footer? <mark>NO</mark>
   
