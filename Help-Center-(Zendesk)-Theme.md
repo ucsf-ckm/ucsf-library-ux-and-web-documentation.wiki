@@ -36,8 +36,7 @@ We can set up a lot of things just using the theme settings, but beyond that inv
 - Flatrock displays *Articles in this Section* but we also want to show the native Zendesk *Related Articles*
 - Support: turn them on by adding placeholder `{{related_articles}}` in **article_page.hbs** just inside the closing tag for `<section class="section-articles">`
 
-images/related-articles.png
-![Adding Related Articles](images/related-articles.png) 
+![Adding Related Articles](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/related-articles.png)
 
 - Styles are not the same, so a few fixes are needed
 
@@ -105,7 +104,7 @@ Remove text `knowledge_base` in file search_results.hbs** to prevent subhead **K
 #### Link back to main site
 
 - Edit this code in **header.hbs** from 
-- 
+
 ```
 <div class="logo">
                 {{#link 'help_center'}}
@@ -179,7 +178,6 @@ And change to
     </div> 
 ```
     
-![Remove footer block](search-results-comm.png) 
 
 #### Comments
 - Eliminate comments from article level by default. By removing this code from **‌article_page.hbs**
@@ -322,7 +320,7 @@ Turning on the widget in the Help Center (via main Zendesk settings) gives users
     </section>
   ```
   
-  ![Remove footer block](footer-help-remove.png) 
+  ![Remove footer block](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/footer-help-remove.png) 
   
   #### option 2: Edit  the Help section submit button
   
