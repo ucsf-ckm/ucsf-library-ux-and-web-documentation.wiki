@@ -84,6 +84,24 @@ To make link styling consistent for the two sections. Comment out a section for 
       }*/
 ```
 
+**Change wording from _articles_ to _topics_ for UCSF audience clarity**
+
+Edit
+`<h3 class="section-articles__title">{{t 'articles_in_section'}}</h3>` 
+
+to
+`<h3 class="section-articles__title">Topics in this section</h3>`
+
+We cannot change _Related Articles_ without a paid support request.
+
+Also change the thumbs up/down at bottom of article:
+
+edit
+`<span class="article-vote-question">{{t 'was_this_article_helpful'}}</span>` 
+
+to
+`<span class="article-vote-question">Was this topic helpful?</span>`
+
 #### Header: link back to main site
 
 - Edit this code in **header.hbs** from 
