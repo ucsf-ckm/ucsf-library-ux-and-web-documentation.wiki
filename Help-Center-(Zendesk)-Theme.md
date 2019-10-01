@@ -40,6 +40,13 @@ Add background to set them apart. Added this code above other related in the CSS
   padding: 2% 3% 1% 3%;
 }
 ```
+Also change the wording, since "articles" has a specific meaning here.
+
+`<h2 class="promoted-articles__title">{{t 'promoted_articles'}}</h2>`
+
+changed to
+
+`<h2 class="promoted-articles__title">Popular Topics</h2>`
 
 #### Sidebar
 - Flatrock displays *Articles in this Section* but we also want to show the native Zendesk *Related Articles*
@@ -122,7 +129,7 @@ Remove this from **article_page.hbs**
 
 #### Search Results
 
-Remove text `knowledge_base` in file search_results.hbs** to prevent subhead **Knowledge base** from appearing.
+Remove text `knowledge_base` in file **search_results.hbs** to prevent subhead **Knowledge base** from appearing.
 
 ```
 <h2 class="h3 search-results-subheading__title">{{t 'knowledge_base'}}</h2>
@@ -299,8 +306,7 @@ Remove text `knowledge_base` in file search_results.hbs** to prevent subhead **K
 ```
    
       
-### Potential Changes (already made as of March 29)
-
+### Footer and lower area
 #### Help Widget
 Turning on the widget in the Help Center (via main Zendesk settings) gives users a way to open a ticket from any page
 
