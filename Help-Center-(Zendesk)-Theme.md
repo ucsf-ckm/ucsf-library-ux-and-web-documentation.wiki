@@ -27,8 +27,19 @@ Avoid pasting from anything other than a plain text editor, otherwise a bunch of
 ### Video embeds
 Videos must be hosted on Vimeo, YouTube, Wistia, JWPlayer, or Brightcove. [More...](https://support.zendesk.com/hc/en-us/articles/115005220167-Inserting-videos-in-articles)
 
-### Additional customizations
+### CUSTOMIZATIONS
 We can set up a lot of things just using the theme settings, but beyond that involves making some code/template edits.
+
+#### Promoted Articles (popular topics?)
+Add background to set them apart. Added this code above other related in the CSS file.
+
+```
+.promoted-articles {
+  background-color: #F4F4F4;
+  margin: 0 0 3% 0;
+  padding: 2% 3% 1% 3%;
+}
+```
 
 #### Sidebar
 - Flatrock displays *Articles in this Section* but we also want to show the native Zendesk *Related Articles*
@@ -65,17 +76,35 @@ To make link styling consistent for the two sections. Comment out a section for 
   padding-bottom: 1px;
       }*/
 ```
-      
-#### Promoted Articles (popular topics?)
-Add background to set them apart. Added this code above other related in the CSS file.
+
+#### Header: link back to main site
+
+- Edit this code in **header.hbs** from 
 
 ```
-.promoted-articles {
-  background-color: #F4F4F4;
-  margin: 0 0 3% 0;
-  padding: 2% 3% 1% 3%;
-}
+<div class="logo">
+                {{#link 'help_center'}}
+                  <img src="{{logo_url}}" alt="{{t 'logo'}}">
+                {{/link}} 
+              </div>
 ```
+
+And change to
+
+```
+<!--{{#link 'help_center'}}-->
+<a href="https://www.library.ucsf.edu/" title="Home">
+<img src="{{logo_url}}" alt="{{t 'logo'}}">
+                {{/link}} 
+              </div>
+```
+
+#### Header: hide Submit Request from header bar
+  
+  Comment out to hide
+  `<!--{{link 'new_request' class='btn btn--topbar submit-a-request'}}--> `
+  
+  ![Submit a Request button](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/submit.png)
 
 #### Buttons
 Change text from white to black in CSS file for accessibility in any buttons that appear.
@@ -99,27 +128,6 @@ Remove text `knowledge_base` in file search_results.hbs** to prevent subhead **K
 <h2 class="h3 search-results-subheading__title">{{t 'knowledge_base'}}</h2>
 ```
    
-#### Link back to main site
-
-- Edit this code in **header.hbs** from 
-
-```
-<div class="logo">
-                {{#link 'help_center'}}
-                  <img src="{{logo_url}}" alt="{{t 'logo'}}">
-                {{/link}} 
-              </div>
-```
-
-And change to
-
-```
-<!--{{#link 'help_center'}}-->
-<a href="https://www.library.ucsf.edu/" title="Home">
-<img src="{{logo_url}}" alt="{{t 'logo'}}">
-                {{/link}} 
-              </div>
-```
 
 #### Community
 
@@ -357,13 +365,6 @@ Turning on the widget in the Help Center (via main Zendesk settings) gives users
 <h1>Contact Us</h1>
         <!--<h1 class="new-request-title">{{t 'submit_a_request'}}</h1>-->
 ```
-  
-  #### Hide Submit Request from header bar
-  
-  Comment out to hide
-  `<!--{{link 'new_request' class='btn btn--topbar submit-a-request'}}--> `
-  
-  ![Submit a Request button](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/submit.png)
   
   #### Add Contact link to footer? <mark>NO</mark>
   
