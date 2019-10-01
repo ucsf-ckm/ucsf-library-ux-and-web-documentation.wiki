@@ -31,7 +31,7 @@ Videos must be hosted on Vimeo, YouTube, Wistia, JWPlayer, or Brightcove. [More.
 We can set up a lot of things just using the theme settings, but beyond that involves making some code/template edits.
 
 #### Promoted Articles (popular topics?)
-Add background to set them apart. Added this code above other related in the CSS file.
+Edit theme file **home_page.hbs**Add background to set them apart. Added this code above other related in the CSS file.
 
 ```
 .promoted-articles {
