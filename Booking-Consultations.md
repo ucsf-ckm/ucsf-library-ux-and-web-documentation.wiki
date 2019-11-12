@@ -2,15 +2,31 @@ We are using Springshare's LibCal to allow users to book consultations directly 
 
 The default approach requires linking to a separate page 
 
-We have adapted the LibCal widgets code snippet to present a more elegant appointment pop-up right on the expert page instead.
+![default](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libcal-appt-default.png)
+
+Instead, we have adapted the LibCal widgets code snippet to present a more elegant appointment pop-up right on the expert page when the user clicks **Book a Consultation**. It also includes more helpful information.
+
+![button](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libcal-appt-expert-button.png)
+
+![pop-up](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libcal-appt-expert-button-popup.png)
 
 ## LibCal steps
 1. LibCal admin must enable appointments for the individual staff member _LibCal > Admin > Accounts_
 1. That staff member must then [set up their personal availability](https://ask.springshare.com/springboards/faq/1967) and enable sync with Outlook
-1. LibCal admin must copy the ID number now attached to that staff member
+1. LibCal admin must copy the ID number now attached to that staff member from _Admin > Accounts_ 
+
+![edit individual](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libcal-appt-edit-id.png)
+
+Once in the editing screen, the ID number is displayed at the end of the URL 
+
+![ID in URL](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libcal-appt-id.png)
+
+
+
+
 
 ## Expert page steps
-A new code snippet must be added created for the new staff member. Everything is the same as for the others except the ID number which must be inserted in a few places.
+A new code snippet must be created for the new staff member. Everything is the same as for the others except the ID number which must be inserted in a few places.
 ```
 <!-- for Lisa ID 9794 -->
 <script src="https://api3.libcal.com/js/myscheduler.min.js?002"></script>
@@ -20,6 +36,8 @@ jQuery(function(){
 });
 </script>
 ```
-Those snippets are saved in a hook within the Generate Press theme for WordPress which we are using for the main library site _Dashboard > Appearance > Elements > Legacy Hooks > After Content_
+Those snippets are saved in a [hook](https://torquemag.io/2015/09/complete-newbie-guide-wordpress-hooks/) within the Generate Press theme for WordPress which we are using for the main library site _Dashboard > Appearance > Elements > Legacy Hooks > After Content_
 
 To get the code snippet to fire, `mySched9794` (using the correct ID number for the individual staff member) has to be added to the Book a Consultation button in the CSS ID field (within the editing interface for the Elementor page builder plugin)
+
+![add ID number](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libcal-appt-expert-button-css-id.png)
