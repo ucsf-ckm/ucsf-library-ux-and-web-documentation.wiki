@@ -46,7 +46,7 @@ From now on, you will only see those key panels.
 It's good practice to prep any images you'll be using ahead of time, so they're all ready once you begin writing. 
 
 ### Featured image 
-* Each post **must** have a featured image. It appears on the home page when your post is being highlighted or when a user views the [list of news items](https://www.library.ucsf.edu/news/)
+* Each post **must** have a featured image. It appears at the top of the post, and also on the home page when your post is being highlighted or when a user views the [list of news items](https://www.library.ucsf.edu/news/)
 * This image needs to have an **aspect ratio** of 16:9 so it can resize properly on various screens.
 * After cropping, the image should be about 2000px wide. Larger is fine because of auto-optimization. Do not use smaller images or they will appear pixelated.
 * For a very wide responsive image like the news featured image, more abstract images do work better. However, if you want a person to be the focus, it works best if more of their body is in the shot. If the face fills too much of the frame, resizing will always cut off awkwardly. See these examples.
