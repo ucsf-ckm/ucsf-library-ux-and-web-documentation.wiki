@@ -31,13 +31,20 @@ Videos must be hosted on Vimeo, YouTube, Wistia, JWPlayer, or Brightcove. [More.
 We can set up a lot of things just using the theme settings, but beyond that involves making some code/template edits.
 
 #### To Improve Accessibility
-Change date text from grey to black for increased contrast
+Change date and thumbs up/down text from grey to black for increased contrast
 
 Edit **style.css**
 
 ```
 .meta {
   font-size: 14px;
+  color: #000000;
+}
+```
+```
+.article-vote-count {
+  display: block;
+  font-size: calc(($font_size_base * 0.75) - 2);
   color: #000000;
 }
 ```
