@@ -49,6 +49,32 @@ Edit **style.css**
 }
 ```
 
+Make the submit button visible in the search form on every page
+
+_from support:_
+
+Usually, the following placeholder is used to display the search bar:
+
+`{{search instant=true submit=false}}`
+
+If you change the submit parameter to "true", the submit button should appear:
+
+`{{search instant=true submit=true}}`
+
+Then edit the CSS to make everything fit without wrapping
+
+```
+.search-box--small {
+  margin-bottom: calc($font_size_base * $line_height_base * 2);
+}
+
+.search-box--small input[type=submit] {
+  position: absolute;
+    top: 10%;
+    left: 80%;
+}
+```
+
 #### Promoted Articles (popular topics?)
 Edit theme file **home_page.hbs**Add background to set them apart. Added this code above other related in the CSS file.
 
