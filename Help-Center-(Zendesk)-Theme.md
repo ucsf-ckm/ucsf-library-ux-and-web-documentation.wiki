@@ -30,6 +30,18 @@ Videos must be hosted on Vimeo, YouTube, Wistia, JWPlayer, or Brightcove. [More.
 ### CUSTOMIZATIONS
 We can set up a lot of things just using the theme settings, but beyond that involves making some code/template edits.
 
+#### To Improve Accessibility
+Change date text from grey to black for increased contrast
+
+Edit **style.css**
+
+```
+.meta {
+  font-size: 14px;
+  color: #000000;
+}
+```
+
 #### Promoted Articles (popular topics?)
 Edit theme file **home_page.hbs**Add background to set them apart. Added this code above other related in the CSS file.
 
@@ -122,6 +134,14 @@ And change to
 <img src="{{logo_url}}" alt="{{t 'logo'}}">
                 {{/link}} 
               </div>
+```
+#### Display date last edited
+Display when an article was last updated instead of when it was originally created.
+Edit **article_page.hbs** 
+
+```
+<div class="meta">{{date article.updated_at class='metadata' format='medium'}}
+</div>
 ```
 
 #### Header: hide Submit Request from header bar
