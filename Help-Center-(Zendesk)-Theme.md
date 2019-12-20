@@ -177,6 +177,16 @@ Edit **article_page.hbs**
 </div>
 ```
 
+#### Remove the Follow button, since it doesn't actually alert users when there's an update to the page
+
+comment out in **article_page.hbs** 
+```
+<!--             
+<div class="article-meta__col article-meta__col--button">
+{{subscribe}}
+--> 
+```
+
 #### Header: hide Submit Request from header bar
   
   Comment out to hide
