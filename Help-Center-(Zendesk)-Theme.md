@@ -49,7 +49,10 @@ Edit **style.css**
 }
 ```
 
-Make the submit button visible in the search form on every page
+Make the submit button visible in the search form on every page. Edit the folowing pages:
+1. **article_page.hbs**
+1. **category_page.hbs**
+1. **section_page.hbs**
 
 _from support:_
 
