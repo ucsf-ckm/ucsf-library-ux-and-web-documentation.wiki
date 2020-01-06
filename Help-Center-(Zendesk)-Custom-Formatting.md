@@ -1,10 +1,14 @@
 
 ***
 Background: Custom formatting scripts applied to some Zendesk help articles to improve the user experience.
+
+### Contents:
+[Javascript tabs](#jsTabs)
+
 ***
 
 
-# Javascript tabs
+# <a name="jsTabs">Javascript tabs</a>
 _(Adapted from [Jason Hedrick's May 2019 documentation](https://ucsf.box.com/s/fqrsh7p8vhn5abvxmda1fzowm3tk1d4n))_
 This document provides instructions for adding Javascript to Zendesk help center articles, so we can link directly to a sub-tab within an article. 
 
@@ -55,6 +59,8 @@ This URL will select the 3rd menu tab ('tab-3') and display the content correspo
 
 
 ## Next, the Javascript:
+
+Insert the following script at the end of the article's source code.
 
 ```JAVASCRIPT
 <script type="text/javascript">// <![CDATA[
