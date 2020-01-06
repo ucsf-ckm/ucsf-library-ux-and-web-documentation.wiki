@@ -5,7 +5,7 @@ Background: Custom formatting scripts applied to some Zendesk help articles to i
 
 
 # Javascript tabs
-_(Adapted from Jason Hedrick's May 2019 documentation)_
+_(Adapted from [Jason Hedrick's May 2019 documentation](https://ucsf.box.com/s/fqrsh7p8vhn5abvxmda1fzowm3tk1d4n))_
 This document provides instructions for adding Javascript to Zendesk help center articles, so we can link directly to a sub-tab within an article. 
 
 
