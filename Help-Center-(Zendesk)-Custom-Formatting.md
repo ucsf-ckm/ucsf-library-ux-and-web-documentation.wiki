@@ -55,7 +55,7 @@ This URL will select the 2nd menu tab ('tab-2') and display the content correspo
 
 This URL will select the 3rd menu tab ('tab-3') and display the content corresponding to that selected tab (tab-content-3): https://ucsflibrary.zendesk.com/hc/en-us/articles/360024089733?selected-tab-id=tab-3
 
-> If the URL-query string contains other values, then prefixed with an ampersand: '&selected-tab-id=2)
+> If the URL-query string contains other values, prefix with an ampersand: **&selected-tab-id=2**
 
 
 ## Next, the Javascript:
