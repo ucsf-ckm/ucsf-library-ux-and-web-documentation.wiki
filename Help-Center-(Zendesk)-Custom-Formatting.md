@@ -1,6 +1,6 @@
 
 ***
-Background: Custom formatting scripts applied to some Zendesk help articles to improve the user experience.
+Background: Custom formatting for Zendesk help articles to improve the user experience.
 
 ### Contents:
 [Javascript tabs](#jsTabs)
