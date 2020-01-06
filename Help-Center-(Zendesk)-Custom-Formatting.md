@@ -22,15 +22,15 @@ This document provides instructions for adding Javascript to Zendesk help center
   <span id="tab-2" class="tabs-link">Features</span>
   <span id="tab-3" class="tabs-link">My Media Repository</span>
  </div>
-<div id="tab-content-1" class="tab content-tab">
- <p> – Tab 1 content – </p>
-</div>
-<div id="tab-content-2" class="tab content-tab is-hidden">
- <p> – Tab 2 content – </p>
-</div>
-<div id="tab-content-3" class="tab content-tab is-hidden">
- <p> – Tab 3 content – </p>
-</div>
+ <div id="tab-content-1" class="tab content-tab">
+  <p> – Tab 1 content – </p>
+ </div>
+ <div id="tab-content-2" class="tab content-tab is-hidden">
+  <p> – Tab 2 content – </p>
+ </div>
+ <div id="tab-content-3" class="tab content-tab is-hidden">
+  <p> – Tab 3 content – </p>
+ </div>
 </div>
 ```
 
