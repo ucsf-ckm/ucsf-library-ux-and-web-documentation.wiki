@@ -44,7 +44,9 @@ For example:
 ```
 corresponds to
 ```HTML 
-<div id="content-tab-1" class="tab content-tab is-hidden">
+<div id="tab-content-1" class="tab content-tab">
+ <p> – Tab 1 content – </p>
+</div>
 ```
 
 3. When linking to a page where a tab-selection is desired, the URL **must** include the query-parameter of 'selected-tab-id' and its id 'tab-x' value (i.e., **?selected-tab-id=tab-x**).
