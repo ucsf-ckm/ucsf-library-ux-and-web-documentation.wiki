@@ -40,7 +40,7 @@ This document provides instructions for adding Javascript to Zendesk help center
 
 For example:  
 ```HTML
-<span id="tab-1" class="tabs-link is-active">Intro</span>
+<span id="tab-1" class="tabs-link is-active">First Tab Title</span>
 ```
 corresponds to
 ```HTML 
