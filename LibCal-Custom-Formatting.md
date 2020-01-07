@@ -11,6 +11,8 @@ Background: Custom formatting for LibCal to improve the user experience.
 # <a name="landingPage">Landing page</a>
 CSS applied to **Admin** > **Look and Feel** > **Code Customizations** that adds staff title to LibCal landing page in Book a Consultation dropdown.
 
+![LibCal landing page](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libcalLandingConsult.png)  
+
 ```CSS
 #s-lc-content-mysched-000000000:after {
 content: ' - title of staff member';
