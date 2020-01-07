@@ -3,15 +3,23 @@
 Background: Custom formatting for LibCal to improve the user experience.
 
 ### Contents:
-[Mobile-friendly equipment images](#mobileFriendly)  
 [Landing page](#landingPage)    
 [Language options](#languageOptions)  
 
 ***
 
+# <a name="landingPage">Landing page</a>
+CSS applied to **Admin** > **Look and Feel** > **Code Customizations** that adds staff title to LibCal landing page in Book a Consultation dropdown.
+
+```CSS
+#s-lc-content-mysched-000000000:after {
+content: ' - title of staff member';
+}
+```
+
 
 # <a name="languageOptions">Language options</a>
-Instructions for overriding language for certain buttons, headings, and error messages so we can remove confusing language like _Add to Cart_.  
+Instructions for overriding language for certain buttons, headings, and error messages so we can remove confusing language like _Add to Cart_. Springshare documentation [here](https://ask.springshare.com/libcal/faq/1178).
 
 You can find these settings by heading to **Admin** > **System Settings** > **Language Options** (tab) > **Custom Language**. Simply enter the text you want to replace the default text with and save your changes.
 
