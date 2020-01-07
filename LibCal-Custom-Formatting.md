@@ -19,20 +19,26 @@ The following labels were changed under **Equipment & Spaces** after receiving s
 
 1. in cart > **reserved**  
 2. Add to Cart > **Add Item**  
-3. Add to Car & Checkout > **Submit Reservation** 
+3. Add to Car & Checkout > **Submit Reservation**   
+
+![LibCal interface](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/language1-3.png)  
 
 4. Checkout > **Submit Reservation**  
+
+![LibCal interface](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/language4.png)  
 
 5. Equipment Checkout > **Equipment Reservation**  
 6. Booking Details > **Reservation Details** 
 7. Add Another Booking > **Add Another Item**  
- 
+
+![LibCal interface](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/language5-7.png)  
+
 8. Fill out this form to complete the booking. > **Fill out this form to complete your reservation** 
 9. Submit my Booking > **Submit**  
 
+![LibCal interface](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/language8-9.png)
 
 
-
-10. Create a shopping cart with these space bookings, and go to equipment booking page to add more items to the cart.  > Create a reservation with these space bookings and go to the equipment reservation page to add more items.    
+10. Create a shopping cart with these space bookings, and go to equipment booking page to add more items to the cart.  > **Create a reservation with these space bookings and go to the equipment reservation page to add more items.** 
  
 
