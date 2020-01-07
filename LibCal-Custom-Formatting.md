@@ -17,7 +17,7 @@ CSS applied to **Admin** > **Look and Feel** > **Code Customizations** that adds
 content: ' - title of staff member';
 }
 ```
-For the 9-digit id number (shown above as `000000000`), right click the expert's name and select **Inspect Element** and copy/paste in their unique number.
+For the 9-digit id number (shown above as `000000000`), right click the expert's name from the LibCal landing page and select **Inspect Element** and copy/paste in their unique number.
 
 ![LibCal landing page](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libcalLandingConsult.png)
 
