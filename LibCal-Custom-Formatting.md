@@ -10,15 +10,16 @@ Background: Custom formatting for LibCal to improve the user experience.
 
 # <a name="landingPage">Landing page</a>
 CSS applied to **Admin** > **Look and Feel** > **Code Customizations** that adds staff title to LibCal landing page in Book a Consultation dropdown.
-
-![LibCal landing page](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libcalLandingConsult.png)  
+  
 
 ```CSS
 #s-lc-content-mysched-000000000:after {
 content: ' - title of staff member';
 }
 ```
+For the 9-digit id number (shown above as `000000000`), right click the expert's name and select **Inspect Element** and copy/paste in their unique number.
 
+![LibCal landing page](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libcalLandingConsult.png)
 
 # <a name="languageOptions">Language options</a>
 Instructions for overriding language for certain buttons, headings, and error messages so we can remove confusing language like _Add to Cart_. Springshare documentation [here](https://ask.springshare.com/libcal/faq/1178).
