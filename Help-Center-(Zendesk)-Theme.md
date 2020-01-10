@@ -208,7 +208,7 @@ comment out in **article_page.hbs**
 --> 
 ```
 
-comment out in **category_page.hbs** 
+comment out in **section_page.hbs** 
 ```
 <div class="section-header__col section-header__col--button">
           <!-- {{subscribe}} -->
