@@ -208,6 +208,13 @@ comment out in **article_page.hbs**
 --> 
 ```
 
+comment out in **category_page.hbs** 
+```
+<div class="section-header__col section-header__col--button">
+          <!-- {{subscribe}} -->
+        </div>
+```
+
 #### Header: hide Submit Request from header bar
   
   Comment out to hide
