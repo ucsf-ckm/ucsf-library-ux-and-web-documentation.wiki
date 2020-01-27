@@ -142,7 +142,7 @@ Start by inserting a block for an image or a gallery. An example post that makes
 **Best practice for image alignment**
 
 * Set the image alignment to none. While it's possible to set it right or left to allow text wrap, it often doesn't reflow very well and is not worth the headache. 
-* To set images 2 or 3 across, Create Gallery works well.
+* To set images 2 or 3 across, Create Gallery works well. See an example: [Makers Lab Art Show Recap](https://www.library.ucsf.edu/news/makers-lab-art-show-recap/).
 
 ### Galleries
 Use to show a series of images in columns
