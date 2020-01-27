@@ -130,7 +130,7 @@ For trouble-free formatting, add **links** and **headings** once your text is ac
 * All images must have alt text for screen reader accessibility (a few words that would explain the meaning of the image to a blind user.)
 
 ### Image blocks
-Start by inserting a block for an image or a gallery
+Start by inserting a block for an image or a gallery. An example post that makes good use of galleries is [Makers Lab Art Show Recap](https://www.library.ucsf.edu/news/makers-lab-art-show-recap/).
 
 ![gallery-block](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/gallery-block.png)
 
