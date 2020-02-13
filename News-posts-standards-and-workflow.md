@@ -154,6 +154,14 @@ At any point after saving a draft, you can preview what the post will look like.
 
 ![preview](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/preview.png)
 
+### Animated gifs
+
+You can embed one from giphy.com using the gif block
+
+![preview](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/gif-block.png)
+
+Another approach is to upload it to the media library and use just like any other image. The catch is, the image must be re-sized to the correct pixel width _before_ uploading. Resizing within WordPress will break the animation and it will display as just a static image. See [example post](https://www.library.ucsf.edu/news/meet-the-maker-rick-rodgers/).
+
 ## Save the final draft and publish
 
 ### Submit for review
