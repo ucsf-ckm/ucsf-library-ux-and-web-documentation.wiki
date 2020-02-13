@@ -149,11 +149,6 @@ Use to show a series of images in columns
 
 ![gallery](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/gallery.png)
 
-## Preview the post
-At any point after saving a draft, you can preview what the post will look like. Here's a preview of this finished post. The layout and addition of category, tags, author, etc. is all automatic. If you view a live post and resize your window, you can see how the featured image changes to fit the screen size. 
-
-![preview](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/preview.png)
-
 ### Animated gifs
 
 You can embed one from giphy.com using the gif block
@@ -161,6 +156,11 @@ You can embed one from giphy.com using the gif block
 ![preview](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/gif-block.png)
 
 Another approach is to upload it to the media library and use just like any other image. The catch is, the image must be re-sized to the correct pixel width _before_ uploading. Resizing within WordPress will break the animation and it will display as just a static image. See [example post](https://www.library.ucsf.edu/news/meet-the-maker-rick-rodgers/).
+
+## Preview the post
+At any point after saving a draft, you can preview what the post will look like. Here's a preview of this finished post. The layout and addition of category, tags, author, etc. is all automatic. If you view a live post and resize your window, you can see how the featured image changes to fit the screen size. 
+
+![preview](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/preview.png)
 
 ## Save the final draft and publish
 
