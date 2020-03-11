@@ -1,5 +1,5 @@
 ## Where
-To make an alert appear at the top of the page, an Amin adds a snippet to Appearance > GP Hooks > After Header
+To make an alert appear at the top of the page, an Amin adds a snippet to **Appearance > Elements > Legacy Hooks > After Header**
 
 ![alert](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/master/images/alert.png)
 
