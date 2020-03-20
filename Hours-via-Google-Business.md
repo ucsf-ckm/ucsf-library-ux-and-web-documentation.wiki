@@ -8,6 +8,8 @@ These must be tied to Google accounts
 ## Hours
 We are able to set regular hours and exceptions. However, there is no way to make all our regular hours CLOSED. In the case of COVID-19, exceptions were set for every day from Mar 20 to April 12 for **both** Parnassus and Mission Baylocations.
 
+All of this is separate from our hours entered in LibCal, though they should be entered to match.
+
 NOTE that we have to remember to go in and **remove** or **extend** those when things change. ([bulk upload](https://support.google.com/business/answer/3370250?hl=en) is only available for accounts with 10+ locations)
 
 ## Posts
