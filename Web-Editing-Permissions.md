@@ -13,6 +13,7 @@ https://ask.springshare.com/libguides/faq/1119 (needs decisions and documentatio
 
 ## Zendesk Help Center
 Note that both Dylan and Salman are `staff agents`, but only Dylan is a `guide manager`, that is someone who can edit Help Center articles. (Zendesk terminology is a bit inconsistent and confusing.)
+
 https://support.zendesk.com/hc/en-us/articles/224892667--Setting-agent-editing-and-publishing-permissions-on-knowledge-base-articles
 
 ![manager](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/master/images/zendesk-guide-permissions.png)
