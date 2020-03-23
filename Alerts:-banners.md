@@ -1,5 +1,5 @@
 ## What
-These are top level red alert banners meant to appear on all or several pages.
+These are top level red alert banners meant to appear on all or several pages. These are for high importance and typically a single message.
 
 ## Where
 To make an alert appear at the top of the page, an Amin adds a snippet to **Appearance > Elements > Legacy Hooks > After Header**
