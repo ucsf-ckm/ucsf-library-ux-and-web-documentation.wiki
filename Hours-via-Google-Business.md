@@ -13,7 +13,7 @@ All of this is separate from our hours entered in LibCal, though they should be 
 NOTE that we have to remember to go in and **remove** or **extend** those when things change. ([bulk upload](https://support.google.com/business/answer/3370250?hl=en) is only available for accounts with 10+ locations)
 
 ## Posts
-In Google Business-speak, this seems to be any important message we want to put out there for users. In the case of COVID-19 closures we posted
+In Google Business-speak, this is an important message we want to put out there for users. In the case of COVID-19 closures we posted
 > Due to COVID-19, all UCSF Library facilities will be closed until further notice. Collections and essential services will be available remotely. 
 
 NOTE that we have to remember to go in and **remove** when things change.
