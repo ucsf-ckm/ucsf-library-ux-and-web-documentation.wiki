@@ -17,3 +17,10 @@ In Google Business-speak, this is an important message we want to put out there 
 > Due to COVID-19, all UCSF Library facilities will be closed until further notice. Collections and essential services will be available remotely. 
 
 NOTE that we have to remember to go in and **remove** when things change.
+
+## COVID-19
+It seems that Google has started marking businesses as temporarily closed. (see [Temp Closures](https://support.google.com/business/answer/9773423))
+
+> At this time, Google relies on authoritative data sources, where available, to mark certain types of places as "Temporarily Closed" on Google Search and Google Maps.
+
+If they don't reverse it, we probably can from profile.
