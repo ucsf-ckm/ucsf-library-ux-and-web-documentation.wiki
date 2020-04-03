@@ -187,10 +187,10 @@ If you are an Editor, authors will need **you to publish their posts**.
 1. Make sure that appropriate images have been added  
 1. Publish the post in the upper right area of Wordpress
 
+In cases where the post author submits all content to the editor instead, the editor will create the post and **set the author** dropdown to the appropriate name before publishing.
+
 #### Social Media
 The final step is to share the newly published news to the Library's social media accounts, as appropriate. 
-
-In cases where the post author submits all content to the editor instead, the editor will create the post and **set the author** dropdown to the appropriate name before publishing.
 
 
 
