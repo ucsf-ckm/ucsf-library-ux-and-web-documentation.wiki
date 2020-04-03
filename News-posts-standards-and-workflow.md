@@ -175,19 +175,20 @@ Log out of WordPress
 
 <img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/log-out.jpg">
 
-The editors will be alerted, but you might also contact your **designated editor** via email or Slack to discuss the best publish date.
+Contact your **designated editor** via email or Slack to discuss the best publish date.
 
 ### Publishing
 A few selected Editors can publish posts after reviewing the content, images, and metadata.
 
-If you are an Editor, you will get an **email notification whenever a post is submitted for review**. 
-
-<img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/editor-notification.png">
+If you are an Editor, authors will need **you to publish their posts**. 
 
 1. Review the information about the post (i.e. category, tags, title, featured image) one more time
 1. Review the content for clarity and consistent Library voice
 1. Make sure that appropriate images have been added  
 1. Publish the post in the upper right area of Wordpress
+
+#### Social Media
+The final step is to share the newly published news to the Library's social media accounts, as appropriate. 
 
 In cases where the post author submits all content to the editor instead, the editor will create the post and **set the author** dropdown to the appropriate name before publishing.
 
