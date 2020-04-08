@@ -11,5 +11,7 @@ from the [developer](https://wordpress.org/support/topic/sort-column-by-default/
 
 `"order": [[ 0, 'asc' ]]`
 
+![tablepress interface](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/Tablepress-sort.png)
+
 This will sort the table for the first column (counting the columns in this code starts with 0) and display in ascending order.
 
