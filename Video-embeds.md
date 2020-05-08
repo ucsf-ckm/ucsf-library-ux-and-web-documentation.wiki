@@ -15,3 +15,9 @@ In most cases, you'll want to edit the snippet to set size to 800x450 pixles.
 
 ### In Elementor
 * Insert a HTML widget then paste in the edited snippet.
+
+## Help Center in Zendesk
+
+Kaltura (Media@UCSF) is not supported. In order to embed these, go to the share tab under the Kaltura video (must be logged into MyAccess) and copy the Embed code after setting player size to 608x402. See example.
+
+In the [Help Center](https://ucsflibrary.zendesk.com/hc/en-us/articles/360047408394), paste that snippet in the source code view to make the embedded video display.
