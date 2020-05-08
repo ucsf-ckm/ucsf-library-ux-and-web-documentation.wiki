@@ -1,0 +1,17 @@
+## Background
+Static pages on https://www.library.ucsf.edu/ are built using the Elementor pagebuilder plugin while news posts just use the WordPress block editor (aka Gutenberg). 
+
+Both Elementor and Gutenberg make it easy to embed videos from several popular content hosting platforms, so no problems with anything on YouTube, Vimeo, etc. 
+
+## Media@UCSF
+However, videos on Kaltura (Media@UCSF) are not supported. The best bet is to use an html block and paste in the long embed code.
+
+Go to the share tab under the Kaltura video (must be logged into MyAccess) and copy the **Embed** code after setting time and player size. See [example](https://media.ucsf.edu/media/RefWorks+Migration/0_bua3l0ew).
+
+In most cases, you'll want to edit the snippet to set size to 800x450 pixles. 
+
+### In Gutenberg
+* Insert a Custom HTML block then paste in the edited snippet. See [example](https://www.library.ucsf.edu/news/refworks-users-time-to-export-your-library/).
+
+### In Elementor
+* Insert a HTML widget then paste in the edited snippet.
