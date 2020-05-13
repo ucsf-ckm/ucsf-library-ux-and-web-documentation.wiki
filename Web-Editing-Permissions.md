@@ -12,8 +12,13 @@ https://ask.springshare.com/libcal/faq/1251#permissions (needs decisions and doc
 https://ask.springshare.com/libguides/faq/1119 (needs decisions and documentation)
 
 ## Zendesk Help Center
-Note that both Dylan and Salman are `staff agents`, but only Dylan is a `guide manager`, that is someone who can edit Help Center articles. (Zendesk terminology is a bit inconsistent and confusing.)
+Note that Zendesk terminology is a bit inconsistent and confusing. 
+
+* **Guide Manager: can edit Help Center articles**
+* **Staff Agent: can answer tickets**
+
+In the example, both Dylan and Stephen are **Staff Agents**, but only Dylan is a **Guide Manager**
 
 https://support.zendesk.com/hc/en-us/articles/224892667--Setting-agent-editing-and-publishing-permissions-on-knowledge-base-articles
 
-![manager](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/master/images/zendesk-guide-permissions.png)
+![manager](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/master/images/help-center-editing.png)
