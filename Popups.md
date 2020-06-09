@@ -18,3 +18,5 @@ Set off the popups based on user actions: on page load, on scroll, on scroll to 
 ### Advanced rules
 These give the option to target users even more specifically.
 
+![popups screenshots](popups conditions.png)
+
