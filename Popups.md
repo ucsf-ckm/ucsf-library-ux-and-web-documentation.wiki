@@ -1,6 +1,6 @@
 Well executed popups _can_ be a good approach. 
 
-## Steps
+## Steps using Elementor Pro in WordPress
 
 ### template
 Create a pop-up template
