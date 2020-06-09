@@ -24,6 +24,7 @@ These give the option to target users even more specifically.
 ## Helpful References
 * [How Do I Create My First Popup? - Docs | Elementor](https://docs.elementor.com/article/484-how-do-i-create-my-first-popup)
 * [PopUps For WordPress: Elementor PopUp Builder | Elementor.com](https://elementor.com/blog/introducing-popup-builder/)
+* [Setting Conditions - YouTube](https://youtu.be/HsFBi-u_XdM)
 * [Elementor Webinar: Popup WordPress Plugin - YouTube](https://www.youtube.com/watch?v=593KkczkoOY)
 * [Can Elementor Popups Replace Other Lead Capture & Popup Tools? - Design Build Web](https://www.designbuildweb.co/elementor-popups/)
 
