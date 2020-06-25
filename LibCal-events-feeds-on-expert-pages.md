@@ -30,3 +30,6 @@
 
 [Archival Research Services](https://www.library.ucsf.edu/archives/services/)
 - category for upcoming events feed: n/a
+
+[ZSFG Library](https://www.library.ucsf.edu/about/zsfg/)
+- category for upcoming events feed: ZSFG
