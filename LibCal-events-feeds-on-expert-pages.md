@@ -4,6 +4,15 @@
 [Data Science](https://www.library.ucsf.edu/ask-an-expert/data-science/) and subpages
 - category for upcoming events feed: **Data Science Initiative**  
 
+> Data Management
+- category for upcoming events feed: **Data Science Initiative**
+
+> Programming for Data Science
+- category for upcoming events feed: **Data Science Initiative**
+
+> Bioinformatics and Statistics
+- category for upcoming events feed: **Data Science Initiative**
+
 [The Makers Lab at UCSF](https://www.library.ucsf.edu/use/makerslab/)
 - category for upcoming events feed: **Makers Lab**
 
@@ -11,6 +20,15 @@
 - category for upcoming events feed: n/a
 
 [Scholarly Communication](https://www.library.ucsf.edu/ask-an-expert/scholarly-communication/) and subpages
+- category for upcoming events feed: n/a
+
+> Getting Published
+- category for upcoming events feed: n/a
+
+> Research Impact Evaluation
+- category for upcoming events feed: n/a
+
+> Open Access Publishing
 - category for upcoming events feed: n/a
 
 [Faculty Support](https://www.library.ucsf.edu/ask-an-expert/faculty/) and subpages
