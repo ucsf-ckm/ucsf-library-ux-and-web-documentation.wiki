@@ -20,7 +20,7 @@ Logging In:
 
 ### Generate code snippet 
 
-**slide-out tab widget**
+**Slide-out tab widget**
 
 `<div id="libchat_d5d24a743464537a90f6068af750716d"></div><script type="text/javascript" src="https://v2.libanswers.com/load_chat.php?hash=d5d24a743464537a90f6068af750716d"></script>`
 
