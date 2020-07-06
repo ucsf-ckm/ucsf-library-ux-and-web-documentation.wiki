@@ -21,6 +21,10 @@ These give the option to target users even more specifically.
 
 ![popups screenshots](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/popups%20conditions.png)
 
+### Turning off
+* Edit conditions and remove the display conditions
+* The popup template, triggers, and rules will still be saved for future use
+
 ## Helpful References
 * [How Do I Create My First Popup? - Docs | Elementor](https://docs.elementor.com/article/484-how-do-i-create-my-first-popup)
 * [PopUps For WordPress: Elementor PopUp Builder | Elementor.com](https://elementor.com/blog/introducing-popup-builder/)
