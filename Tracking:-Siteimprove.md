@@ -18,20 +18,20 @@ var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz
 
 ## Zendesk Help Center
 
-Saved in template file document_head.hbs (Admin > eye icon> customize > edit code)
+Saved in template file **document_head.hbs** 
 
-<!-- SiteImprove tracking script-->
-<script type="text/javascript">
-/*<![CDATA[*/
-(function() {
-var sz = document.createElement('script'); sz.type = 'text/javascript'; sz.async = true;
-sz.src = '//siteimproveanalytics.com/js/siteanalyze_8343.js';
-var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz, s);
-})();
-/*]]>*/
-</script>
-```
+Admin > eye icon> customize > edit code
 
+`<!-- SiteImprove tracking script-->`
+`<script type="text/javascript">`
+`/*<![CDATA[*/`
+`(function() {`
+`var sz = document.createElement('script'); sz.type = 'text/javascript'; sz.async = true;`
+`sz.src = '//siteimproveanalytics.com/js/siteanalyze_8343.js';`
+`var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz, s);`
+`})();`
+`/*]]>*/`
+`</script>`
 
 
 ## LibGuides
