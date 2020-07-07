@@ -18,9 +18,7 @@ var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz
 
 ## Zendesk Help Center
 
-* Log into [Zendesk Guide](https://ucsflibrary.zendesk.com/hc/admin/general_settings)
-* Go to Settings > Integrations > Google Analytics
-* Check the box and add actual UA code UA-XXXXXX-52
+
 
 ## LibGuides
 
@@ -40,8 +38,6 @@ var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz
 ```
 
 ## LibCal
-
-_No Site Improve here. Not sure if we can add another snippet on top of Google Analytics._
 
 LibCal > Admin > System Settings > Custom Analytics and add code snippet.
 
