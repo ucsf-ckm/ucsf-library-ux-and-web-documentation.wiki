@@ -9,6 +9,7 @@ Background: We are using the Flatrock theme from Lotus Themes to provide easier 
 > Subject: Order #LT3221 confirmed
 - saved a copy after applying brand colors and type **Flatrock (no code changes)**
 - Live  copy is **Flatrock working copy**
+- There is a certain amount of control via settings, but otherwise, we've used **Guide admin > Customize design > Customize > Edit code**
 
 ### Custom blocks
 Flatrock settings allow us to add a title, icon, and URL to as many "custom blocks" as we want. 
