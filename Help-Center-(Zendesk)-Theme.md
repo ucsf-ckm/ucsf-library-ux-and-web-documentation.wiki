@@ -113,6 +113,9 @@ changed to
 
 `<h2 class="promoted-articles__title">Popular Topics</h2>`
 
+We manually determine what displays on the landing page by checking "promote" on individual articles.
+![promoting popular topics](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/promote.png)
+
 #### Sidebar
 - Flatrock displays *Articles in this Section* but we also want to show the native Zendesk *Related Articles*
 > NOTE, we reversed this decision die to accessibility errors, and removed `{{related_articles}}` again. Related CSS was left in place in case we change it again.
