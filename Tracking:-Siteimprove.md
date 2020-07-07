@@ -3,7 +3,7 @@
 Dashboard > Appearance > Elements > Legacy Hooks > After Footer Content
 
 ```
-<!-- start of Siteimprove analytics script -->
+<!-- start of Siteimprove analytics script from https://www.ucop.edu/electronic-accessibility/web-developers/tools-and-testing/siteimprove/analytics-javascript-code.html -->
 
 <script type="text/javascript">
 /*<![CDATA[*/
@@ -17,6 +17,20 @@ var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz
 ```
 
 ## Zendesk Help Center
+
+Saved in template file document_head.hbs (Admin > eye icon> customize > edit code)
+
+<!-- SiteImprove tracking script-->
+<script type="text/javascript">
+/*<![CDATA[*/
+(function() {
+var sz = document.createElement('script'); sz.type = 'text/javascript'; sz.async = true;
+sz.src = '//siteimproveanalytics.com/js/siteanalyze_8343.js';
+var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz, s);
+})();
+/*]]>*/
+</script>
+```
 
 
 
@@ -37,20 +51,4 @@ var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz
 </script>
 ```
 
-## LibCal
-
-LibCal > Admin > System Settings > Custom Analytics and add code snippet.
-
-```
-<!-- SiteImprove tracking script-->
-<script type="text/javascript">
-/*<![CDATA[*/
-(function() {
-var sz = document.createElement('script'); sz.type = 'text/javascript'; sz.async = true;
-sz.src = '//siteimproveanalytics.com/js/siteanalyze_8343.js';
-var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz, s);
-})();
-/*]]>*/
-</script>
-```
 
