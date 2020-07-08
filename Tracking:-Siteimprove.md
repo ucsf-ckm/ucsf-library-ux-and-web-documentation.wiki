@@ -1,5 +1,7 @@
 ## Main Library website
 
+This tracking code will capture **page views and analytics** for the site. Basic Siteimprove (for accessibility, etc.( is tracked by simply asking Jill Wolters to add a site for us.
+
 Dashboard > Appearance > Elements > Legacy Hooks > After Footer Content
 
 ```
