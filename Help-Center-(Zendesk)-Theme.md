@@ -1,4 +1,4 @@
-Background: We are using the Flatrock theme from Lotus Themes to provide easier editing and much improved user interface. 
+Background: We are using the [Flatrock theme](https://flatrocktheme.zendesk.com/hc/en-us) from Lotus Themes to provide easier editing and much improved user interface. 
 
 ## Documentation
 
