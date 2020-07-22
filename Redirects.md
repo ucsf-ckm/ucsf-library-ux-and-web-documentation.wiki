@@ -3,7 +3,15 @@ Add some details about when to use a redirect, how long to leave in place, etc.
 ## Main Library site
 We can redirect any of our own pages from https://www.library.ucsf.edu/ to a new URL. This is enabled by using theWordPress plugin [Redirection](https://redirection.me/). 
 
-![wordpress](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/redirects-in-wordpress.png)
+![wordpress](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/redirections.png)
+
+### URL changes usually require redirects
+
+To change the URL of a page, choose Dashboard > Pages > Quick Edit
+
+![wordpress](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/URL%20changes.png)
+
+The parent dropdown and the slug are the places you might need to edit to change something like `https://www.library.ucsf.edu/about/zsfg` to `https://www.library.ucsf.edu/zsfg`
 
 ## Zendesk Help Center
 When you update the title of an article, the canonical URL will change to include a new slug that matches the new title. However, your end users can still navigate to a URL with the old slug, or with no slug at all. See [Can I edit article URLs?](https://support.zendesk.com/hc/en-us/articles/360000181588-Can-I-edit-article-URLs).
