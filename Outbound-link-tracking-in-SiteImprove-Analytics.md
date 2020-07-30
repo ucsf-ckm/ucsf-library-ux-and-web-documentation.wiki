@@ -1,4 +1,4 @@
-Outbound link in SiteImprove Analytics can be found at:
+Outbound link tracking in SiteImprove Analytics can be found at:
 
 ```
 SiteImprove -> Analytics -> Entries and Exits -> Outbound Links
