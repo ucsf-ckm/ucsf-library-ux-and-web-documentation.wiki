@@ -1,53 +1,54 @@
-[Searching and Managing the Literature](https://www.library.ucsf.edu/ask-an-expert/literature/)
-- category for upcoming events feed: **Education and Research** 
+Library events are scheduled using the LibCal platform. By generating a code snippet in LibCal, we can embed upcoming events on various web pages.
 
-[Data Science](https://www.library.ucsf.edu/ask-an-expert/data-science/) and subpages
-- category for upcoming events feed: **Data Science Initiative**  
+## Home page
+A set number of upcoming events across all categories are displayed.
 
-> Data Management
-- category for upcoming events feed: **Data Science Initiative**
+## Expert pages
+A set number of upcoming events within a certain category relevant to the page are displayed.
 
-> Programming for Data Science
-- category for upcoming events feed: **Data Science Initiative**
+### These are currently using this feature
+[Searching and Managing the Literature](https://www.library.ucsf.edu/ask-an-expert/literature/) uses category: **Education and Research** 
 
-> Bioinformatics and Statistics
-- category for upcoming events feed: **Data Science Initiative**
+Faculty Support and subpages
+> [Teaching and Research](https://www.library.ucsf.edu/ask-an-expert/faculty/teaching-research/) uses category: **Education and Research**
 
-[The Makers Lab at UCSF](https://www.library.ucsf.edu/use/makerslab/)
-- category for upcoming events feed: **Makers Lab**
 
-[Student IT Support](https://www.library.ucsf.edu/ask-an-expert/student-it-support/)
-- category for upcoming events feed: n/a
+[Data Science](https://www.library.ucsf.edu/ask-an-expert/data-science/) and subpages uses category: **Data Science Initiative**  
 
-[Scholarly Communication](https://www.library.ucsf.edu/ask-an-expert/scholarly-communication/) and subpages
-- category for upcoming events feed: n/a
+> Data Management page uses category: **Data Science Initiative**
 
-> Getting Published
-- category for upcoming events feed: n/a
+> Programming for Data Science page uses category: **Data Science Initiative**
 
-> Research Impact Evaluation
-- category for upcoming events feed: n/a
+> Bioinformatics and Statistics page uses category: **Data Science Initiative**
 
-> Open Access Publishing
-- category for upcoming events feed: n/a
 
-[Faculty Support](https://www.library.ucsf.edu/ask-an-expert/faculty/) and subpages
-- category for upcoming events feed: n/a
+[The Makers Lab at UCSF](https://www.library.ucsf.edu/use/makerslab/) page uses category: **Makers Lab**
 
-> [Teaching and Research](https://www.library.ucsf.edu/ask-an-expert/faculty/teaching-research/)
-- category for upcoming events feed: **Education and Research**
 
-> [Instructional Design](https://www.library.ucsf.edu/ask-an-expert/faculty/instructional-design/)
-- category for upcoming events feed: n/a
+[Research at ZSFG](https://www.library.ucsf.edu/zsfg/) page uses category: **ZSFG**
 
-> [CLE Support](https://www.library.ucsf.edu/ask-an-expert/faculty/cle/)
-- category for upcoming events feed: n/a
 
-[Multimedia Hardware and Software](https://www.library.ucsf.edu/ask-an-expert/multimedia/)
-- category for upcoming events feed: n/a
+[Archives Events and Exhibits](https://www.library.ucsf.edu/archives/events-exhibits/) page uses category: **Archives**
 
-[Archival Research Services](https://www.library.ucsf.edu/archives/services/)
-- category for upcoming events feed: n/a
 
-[ZSFG Library](https://www.library.ucsf.edu/about/zsfg/)
-- category for upcoming events feed: ZSFG
+### These have a category in LibCal that could be used, but are **not** displaying upcoming events
+
+[Student IT Support](https://www.library.ucsf.edu/ask-an-expert/student-it-support/) uses category: none
+
+[Scholarly Communication](https://www.library.ucsf.edu/ask-an-expert/scholarly-communication/) and subpages use category: none
+
+> Getting Published uses category: none
+
+> Research Impact Evaluation uses category: none
+
+> Open Access Publishing uses category: none
+
+[Faculty Support](https://www.library.ucsf.edu/ask-an-expert/faculty/) and subpages use category: none
+
+> [Instructional Design](https://www.library.ucsf.edu/ask-an-expert/faculty/instructional-design/) uses category: none
+
+> [CLE Support](https://www.library.ucsf.edu/ask-an-expert/faculty/cle/) uses category: none
+
+[Multimedia Hardware and Software](https://www.library.ucsf.edu/ask-an-expert/multimedia/) uses category: none
+
+[Archival Research Services](https://www.library.ucsf.edu/archives/services/) uses category: none
