@@ -1,4 +1,4 @@
-Library events are scheduled using the LibCal platform. By generating a code snippet in LibCal, we can embed upcoming events on various web pages.
+Library events are scheduled using the LibCal platform and [assigned a category](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/wiki/LibCal-events-feeds). By generating a code snippet in LibCal, we can embed upcoming events on various web pages.
 
 ## Home page
 A set number of upcoming events across all categories are displayed.
