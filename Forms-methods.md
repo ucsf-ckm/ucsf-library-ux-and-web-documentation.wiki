@@ -27,8 +27,16 @@ We have a few different types of forms on the main library website.
 * We create these forms using the plugin WPForms Plus with Mailchimp Addon
 * Form submissions usually open a ticket for a specific Zendesk group by notifying a Zendesk email address. Occasionally, notification are just sent to an @ucsf.edu address.
 
-![all other forms](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/tech-form.png) 
+![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/tech-form.png) 
 
 ## General subscribe to newsletters form
 
+![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/newsletter-choice.png)
+ 
+![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/newsletter-choice-mailchimp.png) 
+
+
 ## Single area subscribe to newsletters form
+
+![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/newsletter-single.png) 
+
