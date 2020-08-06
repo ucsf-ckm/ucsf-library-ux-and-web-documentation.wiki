@@ -1,28 +1,34 @@
 ## Overview
 We have a few different types of forms on the main library website.
-1. general contact form
 1. help center widget form
+1. general contact form
 1. single area contact forms
 1. general subscribe to newsletters form
 1. single area subscribe to newsletters form
 
-## General contact form
-* The Send a Message link in the footer opens this form that limits to 5 choices to reduce cognitive load on users. 
-* Zendesk generates the form and submissions to it open a ticket.
-
-![generic](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/generic-contact-zen-5-choice.png)
-
 ## Help Center widget
-* The same Zendesk form limited to 5 choices opens from the widget that appears on every page — only if the user doesn't find an answer and reaches Contact Us. 
-* Zendesk generates the form and submissions to it open a ticket.  
+* There is a Help widget on every page. When the user does not find an answer right away, it offers a general contact form with 5 choices for _I need help with_.
+* Zendesk generates the form, and form submissions open a ticket in Zendesk.  
 
 ![generic widget](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/widget-zen-5-choice.png) 
 
-## Help Center
-* The same Zendesk form limited to 5 choices opens from the Contact us link on every page of the Help Center.
-* Zendesk generates the form and submissions to it open a ticket. 
+## General contact form
+* There is a Send a Message link in the footer that opens a general contact form with 5 choices for _I need help with_.
+* Zendesk generates the form, and form submissions open a ticket in Zendesk.
+
+![generic](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/generic-contact-zen-5-choice.png)
+
+### Help Center
+* There is a Contact us link on every page of the Help Center that opens the same general contact form with 5 choices for _I need help with_.
+* Zendesk generates the form, and form submissions open a ticket in Zendesk. 
  
-## All other forms
-Whenever it makes sense to have a more specific contact when the recipient is obvious, like for Student IT Support, we have created our own forms (with plugin WPForms) that deliver to a specific Zendesk group email address. We can easily add a phone field or anything else here without affecting other forms, though from a UX standpoint, the fewer fields the better.  
+## Single area contact form
+* When a user is already on a page in a specific area, the Contact us link provides a more focused form (fields vary)
+* We create these forms using the plugin WPForms Plus with Mailchimp Addon
+* Form submissions usually open a ticket for a specific Zendesk group by notifying a Zendesk email address. Occasionally, notification are just sent to an @ucsf.edu address.
 
 ![all other forms](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/tech-form.png) 
+
+## General subscribe to newsletters form
+
+## Single area subscribe to newsletters form
