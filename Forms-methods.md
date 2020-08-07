@@ -3,8 +3,8 @@ We have a few different types of forms on the main library website.
 1. help center form
 1. general contact form
 1. single area contact forms
-1. general subscribe to newsletters form
 1. single area subscribe to newsletters form
+1. general subscribe to newsletters form
 
 ## Help Center widget
 * There is a Help widget on every page. When the user does not find an answer right away, it offers a general contact form with 5 choices for _I need help with_.
@@ -33,13 +33,6 @@ We have a few different types of forms on the main library website.
 
 ![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/notifications.png) 
 
-## General subscribe to newsletters form
-
-![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/newsletter-choice.png)
- 
-![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/newsletter-choice-mailchimp.png) 
-
-
 ## Single area subscribe to newsletters form
 
 Individual mailing lists on expert pages use an Elementor form which connects directly to Mailchimp.
@@ -48,6 +41,21 @@ Individual mailing lists on expert pages use an Elementor form which connects di
 * We create these using the forms widget in Elementor Pro along with integration of our Mailchimp account
 * Form submissions add the email address to the specified Mailchimp list
 
-
 ![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/elementor-form-mailchimp.png) 
+
+## General subscribe to newsletters form
+
+To offer the option to sign up for multiple different newsletters, we cannot use the same approach as for the single area subscribe above.
+- We have a Mailchimp account that has already defined different mailing lists
+- We have integrated Mailchimp into WPForms using an API key
+- We create the form using the plugin WPForms Plus with Mailchimp Addon and include the checkbox field with six options
+- Under Marketing, set up a separate connection for each choice
+- Within each connection, use conditionals to map the choice to the correct Mailchimp mailing list.
+- Settings > Notifications is not needed.
+
+![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/newsletter-choice.png)
+ 
+![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/newsletter-choice-mailchimp.png) 
+
+
 
