@@ -50,7 +50,7 @@ To offer the option to sign up for multiple different newsletters, we cannot use
 - We have integrated Mailchimp into WPForms using an API key
 - We create the form using the plugin WPForms Plus with Mailchimp Addon and include the checkbox field with six options
 - Under Marketing, set up a separate connection for each choice
-- Within each connection, use conditionals to map the choice to the correct Mailchimp mailing list.
+- Within each connection, use conditionals to map the choice(s) to the correct Mailchimp mailing list(s).
 - Settings > Notifications is not needed.
 
 ![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/newsletter-choice.png)
