@@ -10,7 +10,14 @@ To integrate a floating Help widget at the bottom of all pages, an Amin adds a s
 ```
 
 ## LibGuides
-not yet, TBD
+TBD, do we want the widget in guides, or should users reach out to the guide owner?
 
 ## LibCal
-yes, TBD
+
+LibCal > Admin > Look and Feel > Code Customizations
+
+```
+<!-- Start of ucsflibrary Zendesk Widget script -->
+<script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=adf68403-a4fd-4dfb-8db7-26bd8920eef0"> </script>
+<!-- End of ucsflibrary Zendesk Widget script -->
+```
