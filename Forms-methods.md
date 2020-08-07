@@ -57,5 +57,9 @@ To offer the option to sign up for multiple different newsletters, we cannot use
  
 ![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/newsletter-choice-mailchimp.png) 
 
+## WPForms Support docs
+- [How to Install and Use the Mailchimp Addon with WPForms](https://wpforms.com/docs/install-use-mailchimp-addon-wpforms/)
+- [How to Add a Mailchimp Signup Checkbox to Your Contact Form](https://wpforms.com/how-to-add-a-mailchimp-signup-checkbox-to-your-contact-form/)
+
 
 
