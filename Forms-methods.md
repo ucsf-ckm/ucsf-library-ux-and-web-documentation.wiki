@@ -1,6 +1,6 @@
 ## Overview
 We have a few different types of forms on the main library website.
-1. help center widget form
+1. help center form
 1. general contact form
 1. single area contact forms
 1. general subscribe to newsletters form
@@ -12,22 +12,24 @@ We have a few different types of forms on the main library website.
 
 ![generic widget](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/widget-zen-5-choice.png) 
 
+### Help Center pages
+* There is also a Contact us link on every page of the Help Center (built in Zendesk, not part of main library site) that opens the same general contact form with 5 choices for _I need help with_.
+* Zendesk generates the form, and form submissions open a ticket in Zendesk. 
+
 ## General contact form
-* There is a Send a Message link in the footer that opens a general contact form with 5 choices for _I need help with_.
+* There is a Send a Message link in the footer that opens the same general contact form with 5 choices for _I need help with_.
 * Zendesk generates the form, and form submissions open a ticket in Zendesk.
 
 ![generic](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/generic-contact-zen-5-choice.png)
-
-### Help Center
-* There is a Contact us link on every page of the Help Center that opens the same general contact form with 5 choices for _I need help with_.
-* Zendesk generates the form, and form submissions open a ticket in Zendesk. 
  
 ## Single area contact form
 * When a user is already on a page in a specific area, the Contact us link provides a more focused form (fields vary)
-* We create these forms using the plugin WPForms Plus with Mailchimp Addon
+* We create these forms using the plugin WPForms Plus and insert individual forms into our pages with the Elementor Pro widget: WPForms
 * Form submissions usually open a ticket for a specific Zendesk group by notifying a Zendesk email address. Occasionally, notification are just sent to an @ucsf.edu address.
 
 ![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/tech-form.png) 
+
+![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/elementor-wpforms.png) 
 
 ## General subscribe to newsletters form
 
