@@ -25,11 +25,13 @@ We have a few different types of forms on the main library website.
 ## Single area contact form
 * When a user is already on a page in a specific area, the Contact us link provides a more focused form (fields vary)
 * We create these forms using the plugin WPForms Plus and insert individual forms into our pages with the Elementor Pro widget: WPForms
-* Form submissions usually open a ticket for a specific Zendesk group by notifying a Zendesk email address. Occasionally, notification are just sent to an @ucsf.edu address.
+* Form submissions usually notify a Zendesk email address that opens a ticket for a specific Zendesk group. In a few exceptions, notifications are just sent to an @ucsf.edu address.
 
 ![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/tech-form.png) 
 
 ![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/elementor-wpforms.png) 
+
+![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/notifications.png) 
 
 ## General subscribe to newsletters form
 
@@ -40,5 +42,12 @@ We have a few different types of forms on the main library website.
 
 ## Single area subscribe to newsletters form
 
-![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/newsletter-single.png) 
+Individual mailing lists on expert pages use an Elementor form which connects directly to Mailchimp.
+
+* When a user is already on a page in a specific area, the news sign-up is also specific
+* We create these using the forms widget in Elementor Pro along with integration of our Mailchimp account
+* Form submissions add the email address to the specified Mailchimp list
+
+
+![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/elementor-form-mailchimp.png) 
 
