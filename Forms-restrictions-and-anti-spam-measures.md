@@ -1,7 +1,17 @@
-## Problem
+## Anti-spam measures for WPForms
+
+1. First, generate a reCAPTCHA key in Google. See [plugin documentation](https://wpforms.com/docs/setup-captcha-wpforms/) for all details.
+1. Then go back to the WordPress dashboard > WPForms > Settings > reCAPTCHA and enter the key
+1. For each form, go to Settings > General and check Enable anti-spam honeypot and Enable Google Checkbox v@ reCAPTCHA
+
+![captcha settings](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/wpforms-captcha.png)
+
+## Forms restrict email domain
+
+### Problem
 Need to limit submissions for [DPH ILL requests](https://www.library.ucsf.edu/use/borrowing/ill/request/) to users with an email address @sfdph
 
-## Solution
+### Solution
 1. Get a snippet from [WPForms support](https://wpforms.com/developers/how-to-restrict-email-domains/) and customize to include the desired domain and the [specific form ID](https://wpforms.com/developers/how-to-locate-form-id-and-field-id/) 
 ```
 /*
