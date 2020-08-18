@@ -22,13 +22,13 @@ Faculty Support and subpages
 > Bioinformatics and Statistics page uses category: **Data Science Initiative**
 
 
-[The Makers Lab at UCSF](https://www.library.ucsf.edu/use/makerslab/) page uses category: **Makers Lab**
+[The Makers Lab at UCSF](https://www.library.ucsf.edu/use/makerslab/) page uses category: **Makers Lab** and **Artist in Residence**
 
 
 [Research at ZSFG](https://www.library.ucsf.edu/zsfg/) page uses category: **ZSFG**
 
 
-[Archives Events and Exhibits](https://www.library.ucsf.edu/archives/events-exhibits/) page uses category: **Archives**
+[Archives Events and Exhibits](https://www.library.ucsf.edu/archives/events-exhibits/) page uses category: **Archives** and **Artist in Residence**
 
 
 ### These have a category in LibCal that could be used, but are **not** displaying upcoming events
@@ -52,3 +52,7 @@ Faculty Support and subpages
 [Multimedia Hardware and Software](https://www.library.ucsf.edu/ask-an-expert/multimedia/) uses category: none
 
 [Archival Research Services](https://www.library.ucsf.edu/archives/services/) uses category: none
+
+## Artist in Residence page
+
+ Artist in Residence uses category: Archives and Special Collections > Artist in Residence
