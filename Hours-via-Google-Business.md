@@ -7,10 +7,11 @@ To make edits, you must be logged into a Google account that is set as an owner.
 * rtrott@gmail.com
 
 ## Hours
-We are able to set regular hours and exceptions. However, there is no usually way to make all our regular hours CLOSED. 
+We are able to set regular hours and exceptions. However, there is usually no way to make all our regular hours CLOSED. 
 
 ### COVID-19
 * Due to the pandemic, there is now a way to set a business as **temporarily closed**.
-* NOTE that we have to remember to go in and update Google Business when things change. [bulk upload](https://support.google.com/business/answer/3370250?hl=en) is only available for accounts with 10+ locations)
+* NOTE that we have to remember to go in and update Google Business when things change. 
+* [bulk upload](https://support.google.com/business/answer/3370250?hl=en) is only available for accounts with 10+ locations
 
 _All of this is separate from our hours entered in LibCal, though they should be entered to match._
