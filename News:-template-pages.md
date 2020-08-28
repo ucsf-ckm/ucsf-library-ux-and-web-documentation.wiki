@@ -96,3 +96,6 @@ The archive page template generates pages dynamically and is edited through Elem
 ### Design
 - Display the category badge here for clarity
 - No excerpt
+
+## References
+1. [How to Design a Blog Post on WordPress Using Elementor](https://elementor.com/blog/design-your-single-post-template/)
