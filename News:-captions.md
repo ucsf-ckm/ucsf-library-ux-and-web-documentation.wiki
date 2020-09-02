@@ -5,7 +5,10 @@ Captions in news posts can be added under:
 - individual images that are part of a gallery
 - under an entire gallery
 
-All captions are slightly smaller than body text, and those for images that are part of a gallery are overlaid. 
+All captions
+- slightly smaller than body text
+- centered
+- overlaid in the case of images that are part of a gallery 
 
 ![captions](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/captions-in-news)
 
