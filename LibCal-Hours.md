@@ -1,6 +1,6 @@
 ## Overview
 
-* All library hours are entered into LibCal and pulled in and displayed on various pages and reservation bookings.
+* All library hours are entered into LibCal and pulled in and displayed on various pages and reservation bookings. This is made possible by a [custom plugin developed by Stefan](https://github.com/ucsf-ckm/wplibcalhours). 
 * For holidays or other closures, exceptions can be set one day at a time, or a closed template can be applied, for example **Closed (COVID_19)**. 
 * To assign hours templates, go to **LibCal > Admin > Hours**.
 * There are also some places that require manual updates in the top level hours.
