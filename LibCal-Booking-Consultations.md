@@ -41,3 +41,10 @@ Those snippets are saved in a [hook](https://torquemag.io/2015/09/complete-newbi
 To get the code snippet to fire, `mySched9794` (using the correct ID number for the individual staff member) has to be added to the Book a Consultation button in the CSS ID field (within the editing interface for the Elementor page builder plugin)
 
 ![add ID number](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libcal-appt-expert-button-css-id.png)
+
+## Springshare set-up and sync
+
+These links might be helpful for individuals to set up their availability and calendar syncing.
+
+- [Appointments 101: setting up your schedule and managing appointments](https://ask.springshare.com/springboards/faq/1967)
+- [Integrations: How to sync your appointments to your Outlook calendar using the Azure OAuth 2 integration](https://ask.springshare.com/libcal/faq/2042)
