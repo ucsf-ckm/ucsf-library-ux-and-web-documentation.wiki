@@ -47,4 +47,5 @@ To get the code snippet to fire, `mySched9794` (using the correct ID number for 
 These links might be helpful for individuals to set up their availability and calendar syncing.
 
 - [Appointments 101: setting up your schedule and managing appointments](https://ask.springshare.com/springboards/faq/1967)
+- [Appointments: Add and delete availability times from your appointment schedule](https://ask.springshare.com/libcal/faq/1516)
 - [Integrations: How to sync your appointments to your Outlook calendar using the Azure OAuth 2 integration](https://ask.springshare.com/libcal/faq/2042)
