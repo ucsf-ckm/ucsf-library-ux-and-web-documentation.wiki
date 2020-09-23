@@ -12,6 +12,11 @@ All captions
 
 ![captions](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/captions-in-news)
 
+### Faux captions
+
+Since the short code blocks don’t have caption fields, this is an alternate solution. Add paragraph text centered and set size to small. It’s not identical, but it’s close.
+
+![faux captions](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/faux-caption.png)
 
 ## Other pages on the library site rarely use captions. 
 It should be notes that those pages are layed out using the Elementor Pro page builder plugin and captions can be added under:
