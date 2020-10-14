@@ -1,4 +1,14 @@
-## Parent Page
+## Creating the breadcrumbs
+
+We've created a template in Elementor using the breadcrumbs widget and Yoast SEO plugin settings.
+
+
+
+To make the breadcrumbs display, the shortcode `[elementor-template id="22579"]` for that template is placed in Appearance > Elements > Legacy Hooks > Inside Content Container.
+
+![template](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/yoast-breadcrumbs-template.png)
+
+## Setting the parent page
 
 Go to **Dashboard > Pages** and search pages for the title of the page you want to change. (for example, `Review of Subscriptions`)
 
