@@ -1,6 +1,16 @@
 ## Purpose
+
+### Yellow
 * Yellow "sticky note" highlights are page-specific and/or a lower level of importance than the [red banner alerts](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/wiki/Alerts:-banners).
-* To add a highlight alert to the page, insert the saved Elementor section template `alert-sticky-note-text-width`.
+* To add a highlight alert to the page, insert the saved Elementor section template `alert-sticky-note-text-width-yellow`.
+
+![yellow](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/highlight-yellow.png)
+
+### Blue
+* Blue "sticky note" highlights are page-specific and usually used to highlight additional content that lives elsewhere.
+* To add a highlight alert to the page, insert the saved Elementor section template `alert-sticky-note-text-width-blue`.
+
+![blue](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/highlight-blue.png)
 
 ## Steps
 
