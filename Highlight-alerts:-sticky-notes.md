@@ -24,7 +24,7 @@ Be sure you are viewing **My Templates**, then search for `sticky` and insert th
 
 ![search templates](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/search-sticky-template.png)
 
-Once the template has been inserted, **edit the text** using the **pane on the left**. The key styles are in our custom css style sheet (class `.highlight-box`) found in Dashboard > Appearance > Simple CSS and should not be changed. 
+Once the template has been inserted, **edit the text** using the **pane on the left**. The key styles are in our custom css style sheet (class `.highlight-box` or `.highlight-box-blue`) found in Dashboard > Appearance > Simple CSS and should not be changed. 
 
 ![editing](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/sticky-note-alert.png)
 
