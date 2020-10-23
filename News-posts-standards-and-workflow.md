@@ -51,7 +51,7 @@ It's good practice to prep any images you'll be using ahead of time, so they're 
 * After cropping, the image should be about 2000px wide. Larger is fine because of auto-optimization. Do not use smaller images or they will appear pixelated.
 * For a very wide responsive image like the news featured image, more abstract images do work better. However, if you want a person to be the focus, it works best if more of their body is in the shot. If the face fills too much of the frame, resizing will always cut off awkwardly. See these examples.
 
-![face](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/face2.png)
+![face](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/face2.jpg)
 
 ### Other images in a post
 Images within the body of the post should still be cropped for the best effect in the layout, but they don't need to be a particular ratio for screen resizing like the large featured image.
