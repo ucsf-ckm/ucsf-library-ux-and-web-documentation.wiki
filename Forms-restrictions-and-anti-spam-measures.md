@@ -12,6 +12,11 @@
 Need to limit submissions for [DPH ILL requests](https://www.library.ucsf.edu/use/borrowing/ill/request/) to users with an email address @sfdph
 
 ### Solution
+WPForms provides [options to limit or block email address](https://wpforms.com/introducing-wpforms-1-6-3-divi-module-email-address-restrictions-date-time-limits-more/) form fields. 
+
+![limit domain](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/form-email-field-options.png)
+
+### Solution (older and no longer needed)
 1. Get a snippet from [WPForms support](https://wpforms.com/developers/how-to-restrict-email-domains/) and customize to include the desired domain and the [specific form ID](https://wpforms.com/developers/how-to-locate-form-id-and-field-id/) 
 ```
 /*
