@@ -1,10 +1,10 @@
 ## Approaches
 
 ### Ideal approach
-If at all possible, provide link text that identifies the purpose of the link without needing additional context. All links on a page are unique. 
+If at all possible, provide link text that identifies the purpose of the link. All links on a page are unique. See [Writing helpful link text](https://www.a11yproject.com/posts/2019-02-15-creating-valid-and-accessible-links/).
 
 ### Other approaches
-For pages that list collections of library material there are often repeated elements for each. How can multiple links with the same wording on a single page still be accessible?
+For web pages that list collections of library materials, there are often repeated elements for each (e.g. Finding Aid, Digital Collection). How can multiple links with the same wording on a single page still be accessible?
 
 
 ## Solutions that will be recognized by Siteimprove
@@ -31,7 +31,7 @@ custom css
 }
 ```
 
-2. Justin at Siteimprove support: If the hidden screen reader text isn’t going to work I still think aria-labelled by will be a better option, although it will mean implementing unique IDs for all headings and links to be associated correctly.
+2. Justin at Siteimprove support: If the hidden screen reader text isn’t going to work then aria-labelled by is a good option, although it will mean implementing unique IDs for all headings and links to be associated correctly.
 
 
 ### Solutions that are valid, but require manual override and note in Siteimprove (80 or 81)
@@ -39,12 +39,14 @@ custom css
 _Even with the correct markup, H80 or H81 will be flagged, because the automated check in Siteimprove can only do so much. We recommend marking them as "Can't fix" in the platform."_
 See [Accessibility Decisions](https://support.siteimprove.com/hc/en-gb/articles/360020166632-Accessibility-Decisions-FAQ)
 
-These solutions are simpler to implement and maintain, since they only require the proper structure without needing to add spans, etc.
+These solutions are simpler to implement and maintain, since they only require the proper structure without needing to add spans, IDs, etc.
 
 1. https://www.w3.org/WAI/WCAG21/Techniques/html/H80
 1. https://www.w3.org/WAI/WCAG21/Techniques/html/H81
 
 ### Chosen solution: H80
+
+Basically, the same text can be used for multiple links as long as the structure makes clear the parent of the link, thereby providing that context to a screen reader. In this example, although there are several links on the page that say Digital Collection, there is only one that is the child of each unique heading. 
 
 ```
 <h3>Bobbi Campbell Diary, 1983-1984, MSS 96-33 — UCSF</h3>
