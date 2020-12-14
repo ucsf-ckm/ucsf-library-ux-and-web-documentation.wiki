@@ -1,0 +1,2 @@
+## Events Registration
+The calendar events within LibCal can be set to require authentication in order to register. That choice is made within the event in Libcal, however, the authentication, itself, is one level up **LibApps > Admin > LibAuth Authentication**
