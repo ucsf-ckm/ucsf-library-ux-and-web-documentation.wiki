@@ -13,3 +13,5 @@ However, to impose additional constraints like these still requires a script sav
 - available dates must be  less than 3 weeks from the request submission date
 
 ![snippets](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/snippets-dates.png)
+
+The content of the script is guided by documentation for the [WPForms plugin](https://wpforms.com/developers/customize-the-date-time-field-date-options/).
