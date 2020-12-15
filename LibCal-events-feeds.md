@@ -25,7 +25,7 @@ Faculty Support and subpages
 [The Makers Lab at UCSF](https://www.library.ucsf.edu/use/makerslab/) page uses category: **Makers Lab** and **Artist in Residence**
 
 
-[Research at ZSFG](https://www.library.ucsf.edu/zsfg/) page uses category: **ZSFG** and...
+[Research at ZSFG](https://www.library.ucsf.edu/zsfg/) page uses category: **ZSFG** and...(same as news) scholarly communication, data science, and education and research WAITING
 
 
 [Archives Events and Exhibits](https://www.library.ucsf.edu/archives/events-exhibits/) page uses category: **Archives** and **Artist in Residence**
