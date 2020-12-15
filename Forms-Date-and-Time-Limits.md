@@ -6,6 +6,8 @@ Forms now allow some limits to be set under Field Options for the Date/Time fiel
 
 ![limits settings](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/form-date-limits.png)
 
+## NOTE
+If more control is needed than the plugin can supply, then all functionality should be done in the script. The two approaches cannot work together as of _Dec. 2020_.
 
 ## Script required
 However, to impose additional constraints like these still requires a script saved under Dashboard > Snippets
