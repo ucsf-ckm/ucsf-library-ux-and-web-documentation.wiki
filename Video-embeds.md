@@ -1,7 +1,7 @@
 ## Background
 Static pages on https://www.library.ucsf.edu/ are built using the Elementor pagebuilder plugin while news posts just use the WordPress block editor (aka Gutenberg). 
 
-Both Elementor and Gutenberg make it easy to embed videos from several popular content hosting platforms, so no problems with anything on YouTube, Vimeo, etc. 
+Both Elementor and Gutenberg make it easy to embed videos from several popular content hosting platforms, so **no problems with anything on YouTube, Vimeo**, etc. 
 
 ## Media@UCSF
 However, videos on Kaltura (Media@UCSF) are not supported. The best bet is to use an html block and paste in the long embed code.
