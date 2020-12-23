@@ -162,6 +162,12 @@ You can embed one from giphy.com using the gif block
 
 Another approach is to upload it to the media library and use just like any other image. The catch is, the image must be re-sized to the correct pixel width _before_ uploading. Resizing within WordPress will break the animation and it will display as just a static image. See [example post](https://www.library.ucsf.edu/news/meet-the-maker-rick-rodgers/).
 
+### Video embeds
+
+There is an embed block that works for YouTube and Vimeo, but videos on Kaltura (Media@UCSF) are not supported. For those use a custom html block.
+1. Go to the share tab under the Kaltura video (must be logged into MyAccess) and copy the Embed code after setting time and player size to 800x450
+2. Use a custom html block in WP and paste in the long embed code
+
 ## Preview the post
 At any point after saving a draft, you can preview what the post will look like. Here's a preview of this finished post. The layout and addition of category, tags, author, etc. is all automatic. If you view a live post and resize your window, you can see how the featured image changes to fit the screen size. 
 
