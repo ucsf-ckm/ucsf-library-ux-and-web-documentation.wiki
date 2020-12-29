@@ -56,3 +56,17 @@ Basically, the same text can be used for multiple links as long as the structure
 </ul>
 ```
 ![edit in elementor](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/accessible-links-elementor.jpg)
+
+
+## Override decisions
+As noted in [Accessibility Decisions](https://support.siteimprove.com/hc/en-gb/articles/360020166632-Accessibility-Decisions-FAQ), this can be handled site-wide or at the page level. 
+
+In this type of case we use page-level, or else Siteimprove won't alert us of the error on other pages. 
+
+When setting the decision, this note was added for future clarity: 
+> valid https://www.w3.org/WAI/WCAG21/Techniques/html/H80
+
+![can't fix](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/siteimprove-cant-fix-page-report.png)
+
+All decisions we have made can be reviewed at **Siteimprove Dashboard > Accessibility > All Decisions**
+
