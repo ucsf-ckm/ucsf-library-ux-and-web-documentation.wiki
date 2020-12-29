@@ -1,7 +1,7 @@
 ## Approaches
 
 ### Ideal approach
-If at all possible, provide link text that identifies the purpose of the link. All links on a page are unique. See [Writing helpful link text](https://www.a11yproject.com/posts/2019-02-15-creating-valid-and-accessible-links/).
+If at all possible, provide link text that [identifies the purpose of the link](https://www.w3.org/WAI/WCAG21/Techniques/general/G91). All links on a page are unique. See [Writing helpful link text](https://www.a11yproject.com/posts/2019-02-15-creating-valid-and-accessible-links/).
 
 ### Other approaches
 For web pages that list collections of library materials, there are often repeated elements for each (e.g. Finding Aid, Digital Collection). How can multiple links with the same wording on a single page still be accessible?
