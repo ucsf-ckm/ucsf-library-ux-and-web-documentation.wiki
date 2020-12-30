@@ -20,7 +20,9 @@ To add such a label
 2. click the cog for the link field to reveal more options
 3. add the ARIA attribute using this syntax `aria-label|Learn more about using preprints to share your work`
 
-_Note: As of Dec. 2020, the method adding the attribute to Advanced tab for whole widget (instead of the link) does not pass the Siteimprove accessibility check._
+**Notes as of Dec. 2020**
+- _the method adding the attribute to Advanced tab for whole widget (instead of the link) does not pass the Siteimprove accessibility check_
+- _you cannot add a custom attribute to a link created within a Text Editor widget. Custom attributes are only available for widgets that specifically have a link field._
 
 
 ### Helpful Elementor references
