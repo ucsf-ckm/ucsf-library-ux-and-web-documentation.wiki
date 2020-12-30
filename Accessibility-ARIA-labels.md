@@ -20,6 +20,8 @@ To add such a label
 2. click the cog for the link field to reveal more options
 3. add the ARIA attribute using this syntax `aria-label|Learn more about using preprints to share your work`
 
+_Note: As of Dec. 2020, the method adding the attribute to Advanced tab for whole widget (instead of the link) does not pass the Siteimprove accessibility check._
+
 
 ### Helpful Elementor references
 - [Custom Attributes](https://elementor.com/help/custom-attributes-pro/)
