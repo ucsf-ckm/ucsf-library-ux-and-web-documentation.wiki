@@ -6,7 +6,7 @@
 
 aria-labelledby or aria-label?
 - You should only use `aria-label` when it's not possible to have the label visible on screen. See [details](https://www.w3.org/TR/WCAG20-TECHS/ARIA8.html)
-- use `aria-labelledby` if the text is visually on-screen somewhere and this form is preferable.  It can be used for multiple links? See [details](https://www.w3.org/TR/WCAG20-TECHS/ARIA7.html
+- use `aria-labelledby` if the text is visually on-screen somewhere and this form is preferable.  It can be used for multiple links? See [details](https://www.w3.org/TR/WCAG20-TECHS/ARIA7.html)
 
 ## Elementor buttons and ARIA labels
 There are ways to add custom attributes to Elementor widgets. See reference links at the end of this article.
