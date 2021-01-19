@@ -162,6 +162,8 @@ You can embed one from giphy.com using the gif block
 
 Another approach is to upload it to the media library and use just like any other image. The catch is, the image must be re-sized to the correct pixel width _before_ uploading. Resizing within WordPress will break the animation and it will display as just a static image. See [example post](https://www.library.ucsf.edu/news/meet-the-maker-rick-rodgers/).
 
+This is one example of a [tool to help with that]()http://gifgifs.com/resizer/.
+
 ### Video embeds
 
 There is an embed block that works for YouTube and Vimeo, but videos on Kaltura (Media@UCSF) are not supported. For those use a custom html block.
