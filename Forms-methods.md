@@ -33,6 +33,14 @@ We have a few different types of forms on the main library website.
 
 ![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/notifications.png) 
 
+### example of necessary Zendesk steps
+We need a form that will submit a Zendesk ticket to the group UC Library Search Support.
+
+1. Set up a new group in Zendesk: UC Library Search
+2. Create a new address in Zendesk uclibrarysearch@ucsflibrary.zendesk.com and use triggers to that assign any tickets to group UC Library Search
+3. Create a form on the library website using WPForms that submits to uclibrarysearch@ucsflibrary.zendesk.com
+
+
 ## Single area subscribe to newsletters form
 
 Individual mailing lists on expert pages use an Elementor form which connects directly to Mailchimp.
