@@ -1,4 +1,4 @@
-Our Help Center is part of Zendesk (the Guides module). 
+Our Help Center is part of Zendesk (the Guides module). [Settings for the widget](https://ucsflibrary.zendesk.com/agent/admin/widget) are actually within the ticketing side of Zendesk.
 
 ## Main Library website
 To integrate a floating Help widget at the bottom of all pages, an Amin adds a snippet to Appearance > Elements > Legacy Hooks > wp_footer
