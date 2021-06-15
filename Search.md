@@ -19,7 +19,7 @@ In late July 2021, we will switch to using Primo as part of a UC wide rollout. T
 ### Goal
 Make search options and the results more consolidated and intuitive for the user. Users don't realize (nor should they have to) that the Help Center is a separate platform with separate search.
 
-On the home page, the primary search is for library materials and gets passed through to the discovery layer. We'd like to  make this a dual search area instead, with one input for Summon/Primo search and the other for Services and Support. _This is the rough concept, but it won;t be fully developed until after UC Library search launches._
+On the home page, the primary search is for library materials and gets passed through to the discovery layer. We'd like to  make this a dual search area instead, with one input for Summon/Primo search and the other for Services and Support. _This is the rough concept, but it won't be fully developed until after UC Library search launches._
 
 ![inputs](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/search-input.png)
 
@@ -29,7 +29,9 @@ The results from the latter search will display in two columns, one drawn from l
 ![search results](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/two-column-search-results.png)
 
 ### How
-In order to flow results from the Zendesk Help Center into the same results page. Stefan wrote a [custom plugin](https://github.com/ucsf-ckm/ucsflibrary-website-elementor-addons) and [zip file](https://github.com/ucsf-ckm/ucsflibrary-website-elementor-addons/archive/refs/heads/master.zip) for installation into WordPress. Once installed, it adds a new "Zendesk search" item to the list of available elementor widgets. That widget is then used in the template Elementor > Templates > Theme Builder > Search Results.
+In order to flow results from the Zendesk Help Center into the same results page. Stefan wrote a [custom plugin](https://github.com/ucsf-ckm/ucsflibrary-website-elementor-addons) **UCSF Library Website Elementor addons** and [zip file](https://github.com/ucsf-ckm/ucsflibrary-website-elementor-addons/archive/refs/heads/master.zip) for installation into WordPress. Once installed, it adds a new **Zendesk search** item to the list of available elementor widgets. That widget is then used in the template Elementor > Templates > Theme Builder > Search Results.
+
+A css class _help-center-results_ is also added along with some styling in the custom css sheet
 
 ## News search
 
