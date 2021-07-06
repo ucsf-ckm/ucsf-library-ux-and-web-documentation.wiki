@@ -13,5 +13,6 @@ We are able to set regular hours and exceptions. However, there is usually no wa
 * Due to the pandemic, there is now a way to set a business as **temporarily closed**.
 * NOTE that we have to remember to go in and update Google Business when things change. 
 * [bulk upload](https://support.google.com/business/answer/3370250?hl=en) is only available for accounts with 10+ locations
+* On July 6, 2021 the **library re-opened** and Google was set to "open" but with no hours listed
 
 _All of this is separate from our hours entered in LibCal, though they should be entered to match._
