@@ -31,3 +31,41 @@ These are the UCSF-specific parameters, but note that they are not free-standing
 <input type="hidden" name="lang" value="en">
 <input type="hidden" name="pcAvailability" value="false">
 ```
+
+The full snippet used in the html widget that powers the [home page](https://www.library.ucsf.edu/) search. 
+
+``` html
+<script type="text/javascript">
+      function searchPrimo() {
+             document.getElementById("primoQuery").value = "any,contains," + document.getElementById("primoQueryTemp").value;
+             document.forms["searchForm"].submit();
+      }
+
+      function searchKeyPress(e) {
+            if (typeof e == 'undefined' && window.event) {
+                  e = window.event;
+            }
+            if (e.keyCode == 13) {
+                  document.getElementById('go').click();
+            }
+      }
+</script>
+
+<form id="simple" name="searchForm" method="get" target="_self" action="https://search.library.ucsf.edu/discovery/search" enctype="application/x-www-form-urlencoded; charset=utf-8" onsubmit="searchPrimo()">
+<input type="hidden" name="vid" value="01UCS_SAF:UCSF">
+<input type="hidden" name="tab" value="Everything">
+<input type="hidden" name="search_scope" value="DN_and_CI">
+<input type="hidden" name="lang" value="en">
+<input type="hidden" name="pcAvailability" value="false">
+
+<!-- Fixed parameters -->
+<input type="hidden" name="query" id="primoQuery">
+<input type="text" placeholder="surgical AND evaluat*" id="primoQueryTemp" value="" size="35">
+
+<!-- Search Button -->
+<input id="go" title="Search" onclick="searchPrimo()" type="button" value="Search" alt="Search" ">
+</form>
+
+
+
+```
