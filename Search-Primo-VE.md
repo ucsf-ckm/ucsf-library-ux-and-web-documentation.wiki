@@ -19,6 +19,14 @@ Link directly to the Primo VE landing page with the search box drop-down pre-sel
 #### Archives and Special Collections
 Link directly to the Primo VE landing page with the search box drop-down pre-selected for the Archives and Special Collections option<br>
 [https://search.library.ucsf.edu/discovery/search?&tab=ASC&search_scope=ASC&vid=01UCS_SAF:UCSF&lang=en&offset=0](https://search.library.ucsf.edu/discovery/search?&tab=ASC&search_scope=ASC&vid=01UCS_SAF:UCSF&lang=en&offset=0)
+
+#### Ebooks
+No solution to link to a pre-filtered search? To find ebooks in Primo you do a keyword search and then set the facets in your results so that _Resource Type_ is **Books** and _Availability_ is **Available online**
+
+
+***
+
+
 ### Embedded search boxes
 We also want to embed search boxes in various places. [ExLibris has some documentation](https://knowledge.exlibrisgroup.com/Primo/Product_Documentation/Primo/Technical_Guide/110Embedding_the_Primo_Search_into_a_Local_Site/010Embedding_a_Primo_Search_Box), but the [version from SUNY](https://slcny.libanswers.com/faq/262108) is more clear on where the campus-specific parameters plug in. 
 
@@ -32,7 +40,7 @@ These are the UCSF-specific parameters, but note that they are not free-standing
 <input type="hidden" name="pcAvailability" value="false">
 ```
 
-The full snippet used in the html widget that powers the [home page](https://www.library.ucsf.edu/) search. 
+#### The full snippet used in the html widget that powers the [home page](https://www.library.ucsf.edu/) search. 
 
 ``` html
 <script type="text/javascript">
@@ -65,7 +73,30 @@ The full snippet used in the html widget that powers the [home page](https://www
 <!-- Search Button -->
 <input id="go" title="Search" onclick="searchPrimo()" type="button" value="Search" alt="Search" ">
 </form>
+```
 
+#### Archives and Special Collections Primo search
+Resides within a larger snippet
+``` html
+<form id="simple" name="searchForm" method="get" target="_self" action="https://search.library.ucsf.edu/discovery/search" enctype="application/x-www-form-urlencoded; charset=utf-8" onsubmit="searchPrimo()">
+<input type="hidden" name="vid" value="01UCS_SAF:UCSF">
+<input type="hidden" name="tab" value="ASC">
+<input type="hidden" name="search_scope" value="ASC">
+<input type="hidden" name="lang" value="en">
+<input type="hidden" name="pcAvailability" value="false">
 
+<!-- Fixed parameters -->
+<input type="hidden" name="query" id="primoQuery">
+<input type="text" placeholder="organon" id="primoQueryTemp" value="" size="35">
 
 ```
+
+#### Archives and Special Collections OAC search
+This is the whole snippet and not related to Primo
+``` html
+<form id="searchArchivesOacForm" action="https://www.oac.cdlib.org/search" target="_self">
+<input id="searchArchivesOacTerm" title="search" name="query" type="text" placeholder="dritz papers" />
+<input id="searchArchivesOacSubmit" type="submit" value="Search OAC" />
+<input name="institution" type="hidden" value="UC San Francisco" /></form>
+```
+
