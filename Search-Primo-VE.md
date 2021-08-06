@@ -20,4 +20,12 @@ Link directly to the Primo VE landing page with the search box drop-down pre-sel
 Link directly to the Primo VE landing page with the search box drop-down pre-selected for the Archives and Special Collections option<br>
 [https://search.library.ucsf.edu/discovery/search?&tab=ASC&search_scope=ASC&vid=01UCS_SAF:UCSF&lang=en&offset=0](https://search.library.ucsf.edu/discovery/search?&tab=ASC&search_scope=ASC&vid=01UCS_SAF:UCSF&lang=en&offset=0)
 ### Embedded search boxes
-We also want to embed search boxes in various places.
+We also want to embed search boxes in various places. [ExLibris has some documentation](https://knowledge.exlibrisgroup.com/Primo/Product_Documentation/Primo/Technical_Guide/110Embedding_the_Primo_Search_into_a_Local_Site/010Embedding_a_Primo_Search_Box), but the [version from SUNY](https://slcny.libanswers.com/faq/262108) is more clear on where the campus-specific parameters plug in. 
+
+These are the UCSF-specific parameters, but note that they are not free-standing and will always be part of a larger code-snippet.
+```<form id="simple" name="searchForm" method="get" target="_self" action="https://search.library.ucsf.edu/discovery/search" enctype="application/x-www-form-urlencoded; charset=utf-8" onsubmit="searchPrimo()">
+<input type="hidden" name="vid" value="01UCS_SAF:UCSF">
+<input type="hidden" name="tab" value="Everything">
+<input type="hidden" name="search_scope" value="DN_and_CI">
+<input type="hidden" name="lang" value="en">
+<input type="hidden" name="pcAvailability" value="false">```
