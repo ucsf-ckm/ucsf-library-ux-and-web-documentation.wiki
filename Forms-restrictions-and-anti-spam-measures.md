@@ -4,7 +4,7 @@
 1. Then go back to the WordPress dashboard > WPForms > Settings > reCAPTCHA and enter the key
 1. For each form, go to Settings > General and check Enable anti-spam honeypot and Enable Google Checkbox v@ reCAPTCHA
 
-![captcha settings](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/wpforms-captcha.png)
+![captcha settings](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/wpforms-captcha.png)
 
 ## Forms restrict email domain
 
@@ -14,7 +14,7 @@ Need to limit submissions for [DPH ILL requests](https://www.library.ucsf.edu/us
 ### Solution
 WPForms provides [options to limit or block email address](https://wpforms.com/introducing-wpforms-1-6-3-divi-module-email-address-restrictions-date-time-limits-more/) form fields. 
 
-![limit domain](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/form-email-field-options.png)
+![limit domain](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/form-email-field-options.png)
 
 ### Solution (older and no longer needed)
 1. Get a snippet from [WPForms support](https://wpforms.com/developers/how-to-restrict-email-domains/) and customize to include the desired domain and the [specific form ID](https://wpforms.com/developers/how-to-locate-form-id-and-field-id/) 
@@ -37,4 +37,4 @@ add_action('wpforms_process_validate_email', 'wpf_whitelist_domains', 10, 3 );
 ```
 2. Add the edited code via the plugin Code Snippets
 
-![snippets plugin](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/snippets.png)
+![snippets plugin](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/snippets.png)

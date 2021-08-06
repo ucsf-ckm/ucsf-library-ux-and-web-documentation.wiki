@@ -9,7 +9,7 @@ To integrate a floating Help widget at the bottom of all pages, an Amin adds a s
 <!-- End of ucsflibrary Zendesk Widget script -->
 ```
 
-![user flow](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/help-center-integration.png)
+![user flow](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/help-center-integration.png)
 
 ## LibGuides
 TBD, do we want the widget in guides, or should users reach out to the guide owner?

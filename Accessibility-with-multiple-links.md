@@ -55,7 +55,7 @@ Basically, the same text can be used for multiple links as long as the structure
  	<li><a href="https://calisphere.org/collections/3684/">Digital Collection</a></li>
 </ul>
 ```
-![edit in elementor](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/accessible-links-elementor.jpg)
+![edit in elementor](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/accessible-links-elementor.jpg)
 
 
 ## Override decisions
@@ -66,7 +66,7 @@ In this type of case we use page-level, or else Siteimprove won't alert us of th
 When setting the decision, this note was added for future clarity: 
 > valid https://www.w3.org/WAI/WCAG21/Techniques/html/H80
 
-![can't fix](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/siteimprove-cant-fix-page-report.png)
+![can't fix](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/siteimprove-cant-fix-page-report.png)
 
 All decisions we have made can be reviewed at **Siteimprove Dashboard > Accessibility > All Decisions**
 

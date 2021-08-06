@@ -19,7 +19,7 @@ Set off the popups based on user actions: on page load, on scroll, on scroll to 
 ### Advanced rules
 These give the option to target users even more specifically.
 
-![popups screenshots](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/popups%20conditions.png)
+![popups screenshots](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/popups%20conditions.png)
 
 ### Turning off
 * Edit conditions and remove the display conditions

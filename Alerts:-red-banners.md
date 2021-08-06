@@ -4,7 +4,7 @@ These are top level red alert banners meant to appear on all or several pages. T
 ## Where
 To make an alert appear at the top of the page, an Amin adds a snippet to **Appearance > Elements > Legacy Hooks > After Header**
 
-![alert](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/master/images/alert.png)
+![alert](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/HEAD/images/alert.png)
 
 
 ## What
@@ -12,7 +12,7 @@ To make an alert appear at the top of the page, an Amin adds a snippet to **Appe
 * More than one hook can be in a section, but they must all be enabled or disabled at the same time. 
 
 
-![hooks](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/master/images/hooks.png)
+![hooks](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/HEAD/images/hooks.png)
 
 
 ## Examples

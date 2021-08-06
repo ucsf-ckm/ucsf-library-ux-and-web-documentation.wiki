@@ -16,7 +16,7 @@ To make small text changes, hover over the section and click. Then edit the text
 
 **NOTE:** In Elementor a **toggle** allows multiple entries to be open at one time, while an **accordion** will allow only one at a time. We are using toggles throughout the site with consistent styling applied to them. (Do not add a new default toggle.)
 
-![editing a toggle](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/elementor-toggle-edit.png)
+![editing a toggle](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/elementor-toggle-edit.png)
 
 Hover over the toggle and click to select. Then **edit** the using the **pane on the left**. 
 

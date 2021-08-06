@@ -21,4 +21,4 @@ In the example, both Dylan and Stephen are **Staff Agents**, but only Dylan is a
 
 https://support.zendesk.com/hc/en-us/articles/224892667--Setting-agent-editing-and-publishing-permissions-on-knowledge-base-articles
 
-![manager](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/master/images/help-center-editing.png)
+![manager](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/HEAD/images/help-center-editing.png)

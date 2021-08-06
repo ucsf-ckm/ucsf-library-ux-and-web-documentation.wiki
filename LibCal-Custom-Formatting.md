@@ -19,7 +19,7 @@ content: ' - title of staff member';
 ```
 For the 9-digit id number (shown above as `000000000`), right click the expert's name from the LibCal landing page and select **Inspect Element** and copy/paste in their unique number.
 
-![LibCal landing page](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libcalLandingConsult.png)
+![LibCal landing page](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/libcalLandingConsult.png)
 
 # <a name="languageOptions">Language options</a>
 Instructions for overriding language for certain buttons, headings, and error messages so we can remove confusing language like _Add to Cart_. Springshare documentation [here](https://ask.springshare.com/libcal/faq/1178).
@@ -32,22 +32,22 @@ The following labels were changed under **Equipment & Spaces** after receiving s
 2. Add to Cart > **Add Item**  
 3. Add to Car & Checkout > **Submit Reservation**   
 
-![LibCal interface](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/language1-3.png)  
+![LibCal interface](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/language1-3.png)  
 
 4. Checkout > **Submit Reservation**  
 
-![LibCal interface](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/language4.png)  
+![LibCal interface](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/language4.png)  
 
 5. Equipment Checkout > **Equipment Reservation**  
 6. Booking Details > **Reservation Details** 
 7. Add Another Booking > **Add Another Item**  
 
-![LibCal interface](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/language5-7.png)  
+![LibCal interface](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/language5-7.png)  
 
 8. Fill out this form to complete the booking. > **Fill out this form to complete your reservation** 
 9. Submit my Booking > **Submit**  
 
-![LibCal interface](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/language8-9.png)
+![LibCal interface](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/language8-9.png)
 
 
 10. Create a shopping cart with these space bookings, and go to equipment booking page to add more items to the cart.  > **Create a reservation with these space bookings and go to the equipment reservation page to add more items.** 

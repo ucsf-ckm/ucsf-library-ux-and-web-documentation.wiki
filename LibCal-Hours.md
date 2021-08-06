@@ -35,8 +35,8 @@ Mon–Wed by appointment
 
 ### Top level hours
 
-![top level hours by location](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/top%20level%20hours%20by%20location.png)
+![top level hours by location](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/top%20level%20hours%20by%20location.png)
 
 ### Parnassus sub-level hours
 
-![sub level hours](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/sub%20level%20hours.png)
+![sub level hours](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/sub%20level%20hours.png)

@@ -3,9 +3,9 @@ The calendar events within LibCal can be set to require authentication in order 
 
 We are using MyAccess (Shibboleth) at UCSF for authentication.
 
-![LibApps LibAuth configuration](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libauth-top.png)
+![LibApps LibAuth configuration](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/libauth-top.png)
 
-![LibAuth groups](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libauth-group.png)
+![LibAuth groups](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/libauth-group.png)
 
 ## Email domain: events registration
 

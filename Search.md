@@ -3,7 +3,7 @@
 ### Summon
 As of early 2021, the global search box is powered by Summon. It provides a search of most of our offerings and gives the best results for articles, books, and ebooks.
 
-![building search area](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/search-summon.png)
+![building search area](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/search-summon.png)
 
 ### Primo (UC Library Search)
 In late July 2021, we will switch to using Primo as part of a UC wide rollout. The UCSF catalog and the UC catalog (Melvyl) will be replaced by the new UC Library Search. The old UC-links link resolver will also be replaced.
@@ -21,12 +21,12 @@ Make search options and the results more consolidated and intuitive for the user
 
 On the home page, the primary search is for library materials and gets passed through to the discovery layer. We'd like to  make this a dual search area instead, with one input for Summon/Primo search and the other for Services and Support. _This is the rough concept, but it won't be fully developed until after UC Library search launches._
 
-![inputs](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/search-input.png)
+![inputs](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/search-input.png)
 
 
 The results from the latter search will display in two columns, one drawn from library.ucsf.edu and one drawn from the Zendesk Help Center.
 
-![search results](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/two-column-search-results.png)
+![search results](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/two-column-search-results.png)
 
 ### How
 In order to flow results from the Zendesk Help Center into the same results page. Stefan wrote a [custom plugin](https://github.com/ucsf-ckm/ucsflibrary-website-elementor-addons) **UCSF Library Website Elementor addons** and [zip file](https://github.com/ucsf-ckm/ucsflibrary-website-elementor-addons/archive/refs/heads/master.zip) for installation into WordPress. Once installed, it adds a new **Zendesk search** item to the list of available elementor widgets. That widget is then used in the template Elementor > Templates > Theme Builder > Search Results.

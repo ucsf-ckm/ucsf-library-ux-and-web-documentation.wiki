@@ -13,4 +13,4 @@ All Instagram posts must be created through Later
 4. Paste the URL associated with the post
 5. Click Save to autopost or set a time.
 
-![Later](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/Later.png) 
+![Later](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/Later.png) 

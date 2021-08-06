@@ -10,4 +10,4 @@ This has been fixed by adding a title attribute that is slightly different from 
 
 This must be done for each menu item under Dashboard > Appearance > Menus
 
-![menu title attribute](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/menu-title-attribute.png) 
+![menu title attribute](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/menu-title-attribute.png) 

@@ -38,7 +38,7 @@ This only needs to be **done once**, but it will streamline your interface for a
 - Check only the necessary boxes (see image below) sparing you from clutter
 - When finished, click the **x** to hide the options
 
-![simplify](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/master/images/simplify.png)
+![simplify](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/HEAD/images/simplify.png)
 
 From now on, you will only see those key panels.
 
@@ -51,11 +51,11 @@ It's good practice to prep any images you'll be using ahead of time, so they're 
 * After cropping, the image should be about 2000px wide. Larger is fine because of auto-optimization. Do not use smaller images or they will appear pixelated.
 * The featured image must be large, so it can resize responsively when displayed in various ways. This example shows a post featured on the library home page, as well as the whole post open on a large screen.
 
-![small and large](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/news-image-multi.jpg)
+![small and large](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/HEAD/images/news-image-multi.jpg)
 
 * For a very wide responsive image like the news featured image, more abstract images do work better. However, if you want a person to be the focus, it works best if more of their body is in the shot. If the face fills too much of the frame, resizing will always cut off awkwardly. See these examples.
 
-![face](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/face2.jpg)
+![face](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/HEAD/images/face2.jpg)
 
 ### Other images in a post
 Images within the body of the post should still be cropped for the best effect in the layout, but they don't need to be a particular ratio for screen resizing like the large featured image.
@@ -67,7 +67,7 @@ If you have the software and skills, use Adobe Lightroom or Photoshop or your im
 1. Edit in any other way you like and save to your computer 
 1. Locate that image and change the name to something descriptive
 
-![crop](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/pixlr.png)
+![crop](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/pixlr.png)
 
 You now have a file that's ready to be used in a news post! 
 
@@ -81,7 +81,7 @@ This is an important final step to make sure that pages load fast, but on the ma
 
 > *When you save out of Pixlr, these are the suggested settings. Note 1000px width max and JPG quality MED*
 
-![optimize](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/pixlr-optimize.png)
+![optimize](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/pixlr-optimize.png)
 
 ---
 
@@ -95,14 +95,14 @@ Now that you have your images ready, it's **time to write** the actual news post
 1. Set a **featured image**
 1. Save as **Draft** in the upper right
 
-![info](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/info.png)
+![info](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/HEAD/images/info.png)
 
 ## Main content
 * Once all information *about the post* is complete, it's time to add the main content
 * Write your draft using the best practices in the [Editorial Style Guide for the UCSF Library](https://wiki.library.ucsf.edu/x/YwzPHQ)
 * Use the basic WordPress editor -- **DO NOT** click the **Edit with Elementor** button
 
-![no-elementor](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/elementor-no.png)
+![no-elementor](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/HEAD/images/elementor-no.png)
 
 **Best practices**
 
@@ -124,9 +124,9 @@ For trouble-free formatting, add **links** and **headings** once your text is ac
 * You can add more text by just hitting return, but the + gives you other block options like list or images
 * Blocks can be easily moved up and down to rearrange
 
-![search-block](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/search-block.png)
+![search-block](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/HEAD/images/search-block.png)
 
-![move](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/move.png)
+![move](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/HEAD/images/move.png)
 
 ## Images in the main content
 
@@ -137,12 +137,12 @@ For trouble-free formatting, add **links** and **headings** once your text is ac
 ### Image blocks
 Start by inserting a block for an image or a gallery. An example post that makes good use of galleries is [Makers Lab Art Show Recap](https://www.library.ucsf.edu/news/makers-lab-art-show-recap/).
 
-![gallery-block](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/gallery-block.png)
+![gallery-block](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/HEAD/images/gallery-block.png)
 
 * Set alignment and link to: **None**
 * Set size to: **Full**
 
-![image-align](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/image-align.png)
+![image-align](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/HEAD/images/image-align.png)
 
 **Best practice for image alignment**
 
@@ -152,13 +152,13 @@ Start by inserting a block for an image or a gallery. An example post that makes
 ### Galleries
 Use to show a series of images in columns
 
-![gallery](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/gallery.png)
+![gallery](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/HEAD/images/gallery.png)
 
 ### Animated gifs
 
 You can embed one from giphy.com using the gif block
 
-![preview](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/gif-block.png)
+![preview](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/HEAD/images/gif-block.png)
 
 Another approach is to upload it to the media library and use just like any other image. The catch is, the image must be re-sized to the correct pixel width _before_ uploading. Resizing within WordPress will break the animation and it will display as just a static image. See [example post](https://www.library.ucsf.edu/news/meet-the-maker-rick-rodgers/).
 
@@ -173,7 +173,7 @@ There is an embed block that works for YouTube and Vimeo, but videos on Kaltura 
 ## Preview the post
 At any point after saving a draft, you can preview what the post will look like. Here's a preview of this finished post. The layout and addition of category, tags, author, etc. is all automatic. If you view a live post and resize your window, you can see how the featured image changes to fit the screen size. 
 
-![preview](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/preview.png)
+![preview](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/HEAD/images/preview.png)
 
 ## Save the final draft and publish
 
@@ -181,12 +181,12 @@ At any point after saving a draft, you can preview what the post will look like.
 
 Finally, Save Draft again click Submit Review
 
-<img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/draft.jpg"> 
+<img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/HEAD/images/draft.jpg"> 
 
 
 Log out of WordPress
 
-<img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/master/images/log-out.jpg">
+<img src="https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/HEAD/images/log-out.jpg">
 
 Contact your **designated editor** via email or Slack to discuss the best publish date.
 

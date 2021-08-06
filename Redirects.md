@@ -3,13 +3,13 @@ Add some details about when to use a redirect, how long to leave in place, etc.
 ## Main Library site
 We can redirect any of our own pages from https://www.library.ucsf.edu/ to a new URL. This is enabled by using theWordPress plugin [Redirection](https://redirection.me/). 
 
-![wordpress](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/redirections.png)
+![wordpress](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/redirections.png)
 
 ### URL changes usually require redirects
 
 To change the URL of a page, choose Dashboard > Pages > Quick Edit
 
-![wordpress](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/URL%20changes.png)
+![wordpress](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/URL%20changes.png)
 
 The parent dropdown and the slug are the places you might need to edit to change something like `https://www.library.ucsf.edu/about/zsfg` to `https://www.library.ucsf.edu/zsfg`
 
@@ -18,5 +18,5 @@ When you update the title of an article, the canonical URL will change to includ
 
 ## LibGuides
 
-![LibGuides redirects](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/guides-redirect.png)
+![LibGuides redirects](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/guides-redirect.png)
 

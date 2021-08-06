@@ -115,14 +115,14 @@ changed to
 `<h2 class="promoted-articles__title">Popular Topics</h2>`
 
 We manually determine what displays on the landing page by checking "promote" on individual articles.
-![popular-promote](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/popular-promote.png)
+![popular-promote](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/popular-promote.png)
 
 #### Sidebar
 - Flatrock displays *Articles in this Section* but we also want to show the native Zendesk *Related Articles*
 > NOTE, we reversed this decision die to accessibility errors, and removed `{{related_articles}}` again. Related CSS was left in place in case we change it again.
 - Support: turn them on by adding placeholder `{{related_articles}}` in **article_page.hbs** just inside the closing tag for `<section class="section-articles">`
 
-![Adding Related Articles](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/related-articles.png)
+![Adding Related Articles](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/related-articles.png)
 
 - Styles are not the same, so a few fixes are needed
 
@@ -224,7 +224,7 @@ comment out in **section_page.hbs**
   Comment out to hide
   `<!--{{link 'new_request' class='btn btn--topbar submit-a-request'}}--> `
   
-  ![Submit a Request button](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/submit.png)
+  ![Submit a Request button](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/submit.png)
 
 #### Buttons
 Change text from white to black in CSS file for accessibility in any buttons that appear.
@@ -445,7 +445,7 @@ Turning on the widget in the Help Center (via main Zendesk settings) gives users
     </section>
   ```
   
-  ![Remove footer block](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/footer-help-remove.png) 
+  ![Remove footer block](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/footer-help-remove.png) 
   
   #### option 2: Edit  the Help section submit button
   
@@ -463,7 +463,7 @@ Turning on the widget in the Help Center (via main Zendesk settings) gives users
     </section>  
   ```
   
-  ![Contact Us](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/contact-home.png)
+  ![Contact Us](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/contact-home.png)
   
   #### Change Submit to Contact at bottom of articles
   

@@ -10,7 +10,7 @@ We have a few different types of forms on the main library website.
 * There is a Help widget on every page. When the user does not find an answer right away, it offers a general contact form with 5 choices for _I need help with_.
 * Zendesk generates the form, and form submissions open a ticket in Zendesk.  
 
-![generic widget](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/widget-zen-5-choice.png) 
+![generic widget](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/widget-zen-5-choice.png) 
 
 ### Help Center pages
 * There is also a Contact us link on every page of the Help Center (built in Zendesk, not part of main library site) that opens the same general contact form with 5 choices for _I need help with_.
@@ -20,18 +20,18 @@ We have a few different types of forms on the main library website.
 * There is a Send a Message link in the footer that opens the same general contact form with 5 choices for _I need help with_.
 * Zendesk generates the form, and form submissions open a ticket in Zendesk.
 
-![generic](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/generic-contact-zen-5-choice.png)
+![generic](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/generic-contact-zen-5-choice.png)
  
 ## Single area contact form
 * When a user is already on a page in a specific area, the Contact us link provides a more focused form (fields vary)
 * We create these forms using the plugin WPForms Plus and insert individual forms into our pages with the Elementor Pro widget: WPForms
 * Form submissions usually notify a Zendesk email address that opens a ticket for a specific Zendesk group. In a few exceptions, notifications are just sent to an @ucsf.edu address.
 
-![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/tech-form.png) 
+![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/tech-form.png) 
 
-![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/elementor-wpforms.png) 
+![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/elementor-wpforms.png) 
 
-![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/notifications.png) 
+![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/notifications.png) 
 
 ### example of necessary Zendesk steps
 We need a form that will submit a Zendesk ticket to the group UC Library Search Support.
@@ -49,7 +49,7 @@ Individual mailing lists on expert pages use an Elementor form which connects di
 * We create these using the forms widget in Elementor Pro along with integration of our Mailchimp account
 * Form submissions add the email address to the specified Mailchimp list
 
-![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/elementor-form-mailchimp.png) 
+![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/elementor-form-mailchimp.png) 
 
 ## General subscribe to newsletters form
 
@@ -61,9 +61,9 @@ To offer the option to sign up for multiple different newsletters, we cannot use
 - Within each connection, use conditionals to map the choice(s) to the correct Mailchimp mailing list(s).
 - Settings > Notifications is not needed.
 
-![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/newsletter-choice.png)
+![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/newsletter-choice.png)
  
-![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/newsletter-choice-mailchimp.png) 
+![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/newsletter-choice-mailchimp.png) 
 
 ## WPForms Support docs
 - [How to Install and Use the Mailchimp Addon with WPForms](https://wpforms.com/docs/install-use-mailchimp-addon-wpforms/)

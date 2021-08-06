@@ -2,24 +2,24 @@ We are using Springshare's LibCal to allow users to book consultations directly 
 
 The default approach requires linking to a separate page 
 
-![default](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libcal-appt-default.png)
+![default](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/libcal-appt-default.png)
 
 Instead, we have adapted the LibCal widgets code snippet to present a more elegant appointment pop-up right on the expert page when the user clicks **Book a Consultation**. It also includes more helpful information.
 
-![button](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libcal-appt-expert-button.png)
+![button](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/libcal-appt-expert-button.png)
 
-![pop-up](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libcal-appt-expert-button-popup.png)
+![pop-up](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/libcal-appt-expert-button-popup.png)
 
 ## LibCal steps
 1. LibCal admin must enable appointments for the individual staff member _LibCal > Admin > Accounts_
 1. That staff member must then [set up their personal availability](https://ask.springshare.com/springboards/faq/1967) and enable sync with Outlook
 1. LibCal admin must copy the ID number now attached to that staff member from _Admin > Accounts_ 
 
-![edit individual](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libcal-appt-edit-id.png)
+![edit individual](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/libcal-appt-edit-id.png)
 
 Once in the editing screen, the ID number is displayed at the end of the URL 
 
-![ID in URL](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libcal-appt-id.png)
+![ID in URL](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/libcal-appt-id.png)
 
 
 
@@ -40,7 +40,7 @@ Those snippets are saved in a [hook](https://torquemag.io/2015/09/complete-newbi
 
 To get the code snippet to fire, `mySched9794` (using the correct ID number for the individual staff member) has to be added to the Book a Consultation button in the CSS ID field (within the editing interface for the Elementor page builder plugin)
 
-![add ID number](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/master/images/libcal-appt-expert-button-css-id.png)
+![add ID number](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/libcal-appt-expert-button-css-id.png)
 
 ## Springshare set-up and sync
 
