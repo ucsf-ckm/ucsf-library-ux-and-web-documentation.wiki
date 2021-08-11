@@ -96,3 +96,76 @@ This is the whole snippet and not related to Primo
 <input name="institution" type="hidden" value="UC San Francisco" /></form>
 ```
 
+#### The full snippet used in the html widget that powers the [course reserves by name/number](https://www.library.ucsf.edu/course-reserves/) search. 
+
+``` html
+<script type="text/javascript">
+      function searchPrimo() {
+             document.getElementById("primoQuery").value = "any,contains," + document.getElementById("primoQueryTemp").value;
+             document.forms["searchForm"].submit();
+      }
+
+      function searchKeyPress(e) {
+            if (typeof e == 'undefined' && window.event) {
+                  e = window.event;
+            }
+            if (e.keyCode == 13) {
+                  document.getElementById('go').click();
+            }
+      }
+</script>
+
+<form id="simple" action="https://search.library.ucsf.edu/discovery/search" enctype="application/x-www-form-urlencoded; charset=utf-8" method="get" name="searchForm" target="_self"><input name="vid" type="hidden" value="01UCS_SAF:UCSF" />
+<input name="tab" type="hidden" value="CourseReserves" />
+<input name="search_scope" type="hidden" value="CourseReserves" />
+<input name="lang" type="hidden" value="en" />
+<input name="pcAvailability" type="hidden" value="false" />
+
+<!-- Fixed parameters -->
+<input id="primoQuery" name="query" type="hidden" />
+<input id="primoQueryTemp" size="35" type="text" value="" placeholder="" />
+
+<!-- Search Button -->
+<input id="go" title="Search" alt="Search" type="button" value="Search" />
+</form>
+
+<em>Example: N 142</em>
+
+```
+
+#### The full snippet used in the html widget that powers the [course reserves by instructor](https://www.library.ucsf.edu/course-reserves/) search. 
+
+``` html
+<script type="text/javascript">
+     function searchPrimoInstructor() {
+            document.getElementById("primoQueryInstructor").value = "course_instructor,contains," + document.getElementById("primoQueryTempInstructor").value;
+            document.forms["searchFormInstructor"].submit();
+     }
+     function searchKeyPress(e) {
+           if (typeof e == 'undefined' && window.event) {
+                 e = window.event;
+           }
+           if (e.keyCode == 13) {
+                 document.getElementById('goInstructor').click();
+           }
+     }
+</script>
+
+<form id="simple" action="https://search.library.ucsf.edu/discovery/search" enctype="application/x-www-form-urlencoded; charset=utf-8" method="get" name="searchFormInstructor" target="_self" onsubmit="searchPrimoInstructor()"><input name="vid" type="hidden" value="01UCS_SAF:UCSF" />
+<input name="tab" type="hidden" value="CourseReserves" />
+<input name="search_scope" type="hidden" value="CourseReserves" />
+<input name="lang" type="hidden" value="en" />
+<input name="pcAvailability" type="hidden" value="false" />
+
+<!-- Fixed parameters -->
+<input id="primoQueryInstructor" name="query" type="hidden" />
+<input id="primoQueryTempInstructor" size="35" type="text" value="" placeholder="" />
+
+<!-- Search Button -->
+<input id="goInstructor" title="Search" onclick="searchPrimoInstructor()" alt="Search" type="button" value="Search" />
+</form>
+
+<em>Example: Buss</em>
+
+```
+
