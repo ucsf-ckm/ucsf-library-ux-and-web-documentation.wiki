@@ -85,10 +85,6 @@ Resides within a larger snippet
 <input type="hidden" name="lang" value="en">
 <input type="hidden" name="pcAvailability" value="false">
 
-<!-- Fixed parameters -->
-<input type="hidden" name="query" id="primoQuery">
-<input type="text" placeholder="organon" id="primoQueryTemp" value="" size="35">
-
 ```
 
 #### Archives and Special Collections OAC search
