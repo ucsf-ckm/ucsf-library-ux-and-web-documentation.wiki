@@ -115,7 +115,7 @@ This is the whole snippet and not related to Primo
       }
 </script>
 
-<form id="simple" action="https://search.library.ucsf.edu/discovery/search" enctype="application/x-www-form-urlencoded; charset=utf-8" method="get" name="searchForm" target="_self"><input name="vid" type="hidden" value="01UCS_SAF:UCSF" />
+<form id="simple" action="https://search.library.ucsf.edu/discovery/search" enctype="application/x-www-form-urlencoded; charset=utf-8" method="get" name="searchForm" target="_self" onsubmit="searchPrimo()"><input name="vid" type="hidden" value="01UCS_SAF:UCSF" />
 <input name="tab" type="hidden" value="CourseReserves" />
 <input name="search_scope" type="hidden" value="CourseReserves" />
 <input name="lang" type="hidden" value="en" />
@@ -126,7 +126,7 @@ This is the whole snippet and not related to Primo
 <input id="primoQueryTemp" size="35" type="text" value="" placeholder="" />
 
 <!-- Search Button -->
-<input id="go" title="Search" alt="Search" type="button" value="Search" />
+<input id="go" title="Search" onclick="searchPrimo()" alt="Search" type="button" value="Search" />
 </form>
 
 <em>Example: N 142</em>
