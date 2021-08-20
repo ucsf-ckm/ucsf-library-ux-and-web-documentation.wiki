@@ -1,21 +1,23 @@
-**We are using Springshare's LibCal to allow users to book consultations directly with selected staff experts. This saves a lot time and back-and-forth emailing.** 
+**We are using Springshare's LibCal to allow users to book consultations directly with selected staff experts. This saves a lot time and back-and-forth emailing for both users and staff.** 
 
 ## LibCal default approach
-The default approach requires linking to a separate page. 
+The default approach requires linking to a separate page in LibCal. 
 
-NOTE: If someone want to share the default LibCal pages, they are organized by location. [**Each location must have groups assigned to it and individuals manually added to those groups**](https://ask.springshare.com/libcal/faq/1511). _This is clunky and can get out of date easily_. 
+NOTE: If someone want to share the default LibCal pages, they are organized by location (Online is a location). [Each location must have groups assigned to it and individuals manually added to those groups](https://ask.springshare.com/libcal/faq/1511). _This is clunky and can get out of date easily_. To edit these areas: LibCal > Admin > Appointments > Manage Locations
 
 ### page for all locations and groups 
 
-Instead, we have adapted the LibCal widgets code snippet to present a more elegant appointment pop-up right on the expert page when the user clicks **Book a Consultation**. It also includes more helpful information. 
+![default](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/libcal-interaction.png)
 
 ### page for individual 
 
 ![default](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/libcal-appt-default.png)
 
-## Preferred: full integration example
+## Better approach: full integration
 
+We have adapted the LibCal widgets code snippet to present a more elegant appointment pop-up right on the expert page when the user clicks **Book a Consultation**. This allows the user to see all the relevant context and information.
 
+![default](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/booking-interaction.png)
 
 ## LibCal steps
 1. LibCal admin must enable appointments for the individual staff member _LibCal > Admin > Accounts_
