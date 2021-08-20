@@ -3,7 +3,7 @@
 ## LibCal default approach
 The default approach requires linking to a separate page. 
 
-NOTE: If someone want to share the default LibCal pages, they are organized by location. [**Each location must have groups assigned to it and individuals added to those groups**](https://ask.springshare.com/libcal/faq/1511). _This is clunky and can get out of date easily_. 
+NOTE: If someone want to share the default LibCal pages, they are organized by location. [**Each location must have groups assigned to it and individuals manually added to those groups**](https://ask.springshare.com/libcal/faq/1511). _This is clunky and can get out of date easily_. 
 
 ### page for all locations and groups 
 
