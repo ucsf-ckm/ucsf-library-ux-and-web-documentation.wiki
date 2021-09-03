@@ -27,7 +27,7 @@ For consistency and efficiency, a template with the standard structure has been 
 
 
 ### rss
-See RSS feeds for newsletters
+See [RSS feeds for newsletters](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/wiki/Newsletters-RSS-Feeds)
  
 
 ## Steps
