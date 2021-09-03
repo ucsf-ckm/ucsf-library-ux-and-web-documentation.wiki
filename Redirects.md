@@ -1,5 +1,8 @@
-Add some details about when to use a redirect, how long to leave in place, etc.
+## Policy
 
+* If URLs must change, add a redirect
+* To optimize site performance, remove any redirects after two years
+* If someone reports an old link as broken, re-add the redirect for a year while also asking them to use the current URL going forward
 ## Main Library site
 We can redirect any of our own pages from https://www.library.ucsf.edu/ to a new URL. This is enabled by using theWordPress plugin [Redirection](https://redirection.me/). 
 
