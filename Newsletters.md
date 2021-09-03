@@ -1,11 +1,25 @@
 ## Campaign Monitor
 
-As of the end of July 2021, the library is using Campaign Monitor for newsletters. We had to move away from Mailchimp for security reasons.
+As of the end of July 2021, the library is using Campaign Monitor for newsletters. We had to move away from Mailchimp for security reasons. There are [six library newsletters](https://www.library.ucsf.edu/news-updates/) that go out monthly or even less (sometimes there won't be enough content).
 
 ## Structure
 
+```
+Title
+intro text for this newsletter
+standard image for this newsletter
+
+Latest news about data science
+pulled from news post rss feed by category
+
+Upcoming events in data science
+pulled from LibCal rss feed by category
+
+standard footer information for this newsletter
+```
+
 ### templates
-For consistency and efficiency, a template with a standard structure and related bottom matter has been created for all regular newsletters.
+For consistency and efficiency, a template with the standard structure has been created for all regular newsletters and should be used as a starting point.
 
 ### images
 - see CM help [Email builder images](https://help.campaignmonitor.com/email-builder-images)
@@ -13,6 +27,7 @@ For consistency and efficiency, a template with a standard structure and related
 
 
 ### rss
+See RSS feeds for newsletters
  
 
 ## Steps
@@ -26,9 +41,26 @@ For consistency and efficiency, a template with a standard structure and related
 1. Subject line: **What's new in Data Science**
 1. Preheader text: optional
 1. Who sending: varies and must paste in each time. Choices don't save in a dropdown
-> _example_<br>
-> Name: Library Data Science Initiative<br>
-> From email: LibraryDataSci@ucsf.edu
+
+```
+Library Data Science Initiative
+LibraryDataSci@ucsf.edu
+
+UCSF Library Education and Research
+librarynews@ucsf.edu
+
+Makers Lab - Powered by the UCSF Library
+dylan.romero@ucsf.edu
+
+Learning Tech Group
+librarynews@ucsf.edu
+
+UCSF Archives and Special Collections
+Polina.Ilieva@ucsf.edu
+
+UCSF Library
+librarynews@ucsf.edu
+```
 
 ![define](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/define-campaign.png)
 
