@@ -1,9 +1,9 @@
-On https://www.library.ucsf.edu/news-updates/ there are six newsletters offered. Each usually includes items from the news feeds and the events feeds (LibCal) — some from more than one category.
+On https://www.library.ucsf.edu/news-updates/ there are six newsletters offered. Each usually includes items from the news feeds and the events feeds (LibCal) — some from more than one category. 
 
-## Intermediary Tool
-Rich built a tool to bring them together and display to be cut and pasted into newsletters: https://ucsf-ckm.github.io/rss/sample.html
+## Middleware tool
+Rich built a [tool to bring the feeds together](https://ucsf-ckm.github.io/rss/sample.html) and display to be cut and pasted into newsletters. Choose which ones to copy into the newsletters each month based on date, quantity, etc.
 
-## News
+## News feeds by category
 
 Latest Library News (all)
 https://www.library.ucsf.edu/feed
@@ -27,7 +27,7 @@ Latest news about scholarly communication
 https://www.library.ucsf.edu/topic/scholarly-communication/feed
 
 
-## Events
+## Events feeds by category
 
 Upcoming Events from the Library
 https://calendars.library.ucsf.edu/rss.php?m=month&iid=138&cid=928
@@ -51,9 +51,4 @@ Upcoming Events from the ZSFG
 https://calendars.library.ucsf.edu/rss.php?m=cat&iid=138&cid=928&cat=29165
 
 
-The goal is to eliminate as many steps as possible, so my hope is that the middleware tool can display several items (5 for news and 15 for events) along with the category.
-
-I could then choose which ones to copy into the newsletter each month based on date, quantity, etc. The category is for my reference and will not be copied. It will just make it clear which feed is which in a long list. 
-
-Being able to open one file and see all the news and events would take the place of the preview in Mailchimp that we've been using, since I set up all the feeds with Joanna.
 
