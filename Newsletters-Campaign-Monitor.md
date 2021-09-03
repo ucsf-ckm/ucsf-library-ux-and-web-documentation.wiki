@@ -83,5 +83,5 @@ Send it out!
 
 ### social media posting
 - Mailchimp had automated posting, but with CM it's all manual
-- design a workflow that makes it easy to copy the CM link and post with the standard text and image for each newsletter
+- _design a workflow that makes it easy to copy the CM link and post with the standard text and image for each newsletter_
 
