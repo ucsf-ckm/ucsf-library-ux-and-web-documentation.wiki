@@ -13,4 +13,4 @@ Instructions for how to connect to the server to update the digital signage rota
 > - The file format should be JPG or PNG, sized to 1920x1080, and no greater than 96 dpi.
 
 NOTE <br>
-Sometimes it's good to follow up with Kirk about any restarts that need to happen (even though he is also on Noah Pal's (sys admin from CLS) mailing list
+Sometimes it's good to follow up with Kirk about any signage kiosk restarts that need to happen (even though he is also on Noah Pal's (sys admin from CLS) mailing list
