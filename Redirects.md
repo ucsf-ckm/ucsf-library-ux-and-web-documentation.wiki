@@ -23,3 +23,6 @@ When you update the title of an article, the canonical URL will change to includ
 
 ![LibGuides redirects](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/guides-redirect.png)
 
+## ITS redirect
+In case you need to request a redirect from ITS in the future, here's how:  Go to help.ucsf.edu, click/touch/tap/select/use "Request Specific Services", then "Web Requests", then "Redirect Registration Request". Fill out that form.
+
