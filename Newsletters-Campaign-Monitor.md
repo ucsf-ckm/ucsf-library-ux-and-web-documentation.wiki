@@ -1,6 +1,6 @@
 ## Campaign Monitor
 
-As of the end of July 2021, the library is using Campaign Monitor for newsletters. We had to move away from Mailchimp for security reasons. There are [six library newsletters](https://www.library.ucsf.edu/news-updates/) that go out monthly or even less (sometimes there won't be enough content).
+As of the end of July 2021, the library is using Campaign Monitor for newsletters. We had to move away from Mailchimp for security reasons. There are [six library newsletters](https://www.library.ucsf.edu/news-updates/) that go out monthly or even less (sometimes there won't be enough content). These are [registered with the campus](https://docs.google.com/spreadsheets/d/1985YJ2xB04LSKqbVzghwNIJq-7LxAVl4LHn0-Esrqik/edit?usp=sharing).
 
 ## Structure
 
