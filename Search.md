@@ -1,30 +1,16 @@
 ## Searching library materials
 
-### Summon
-As of early 2021, the global search box is powered by Summon. It provides a search of most of our offerings and gives the best results for articles, books, and ebooks.
-
-![building search area](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/search-summon.png)
-
-### Primo (UC Library Search)
-In late July 2021, we will switch to using Primo as part of a UC wide rollout. The UCSF catalog and the UC catalog (Melvyl) will be replaced by the new UC Library Search. The old UC-links link resolver will also be replaced.
-
+### UC Library Search (Primo VE)
+In late July 2021, we began using Primo as part of a UC-wide rollout. The UCSF catalog and the UC catalog (Melvyl) will be replaced by the new UC Library Search. The old UC-links link resolver will also be replaced. Full details at [Search Primo VE](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/wiki/Search-Primo-VE).
 
 ## Site search
 * There is a link to site search in the main navigation menu
 * It opens a separate page
 * The search form is dropped in as an Elementor widget, but it is a standard part of WordPress and is driven by a theme template that can be customized in Elementor (through the search functionality cannot be influenced). See Elementor > Templates > Theme Builder > Search Results
 
-## Site search + Help Center results
+### Site search + Help Center results
 
-### Goal
-Make search options and the results more consolidated and intuitive for the user. Users don't realize (nor should they have to) that the Help Center is a separate platform with separate search.
-
-On the home page, the primary search is for library materials and gets passed through to the discovery layer. We'd like to  make this a dual search area instead, with one input for Summon/Primo search and the other for Services and Support. _This is the rough concept, but it won't be fully developed until after UC Library search launches._
-
-![inputs](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/search-input.png)
-
-
-The results from the latter search will display in two columns, one drawn from library.ucsf.edu and one drawn from the Zendesk Help Center.
+Users don't realize (nor should they have to) that the Help Center is a separate platform with separate search. The results from the site search will display in two columns, one drawn from library.ucsf.edu and one drawn from the Zendesk Help Center.
 
 ![search results](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/two-column-search-results.png)
 
@@ -33,7 +19,19 @@ In order to flow results from the Zendesk Help Center into the same results page
 
 A css class _help-center-results_ is also added along with some styling in the custom css sheet
 
-## News search
+## Unifying all searches
+
+### Goal
+Make search options and the results even more consolidated and intuitive for the user. 
+
+On the home page, the primary search is for library materials and gets passed through to the discovery layer. We'd like to  make this a dual search area instead, with one input for Primo VE search and the other for Services and Support. _**This is the rough concept, but it won't be fully developed until after UC Library search launches**._
+
+![inputs](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/search-input.png)
+
+
+***
+
+## News search (no longer working and was removed)
 
 * We want the standard WordPress search form to remain and give results for any/all pages and posts
 * We want another WordPress search form on /news that will only give results for posts. This cannot be done easily except by using a child theme and creating a second search template. 
