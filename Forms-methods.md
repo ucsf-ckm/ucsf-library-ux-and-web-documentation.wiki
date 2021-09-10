@@ -47,7 +47,9 @@ Individual mailing lists on expert pages use an Elementor form which connects to
 
 * When a user is already on a page in a specific area, the news sign-up is also specific
 * We create these using the forms widget in Elementor Pro along with integration of our Campaign Monitor account via MailOptin
-* Form submissions add the email address to the specified Mailchimp list
+* Form submissions add the email address to the specified Campaign Monitor list
+
+![single example](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/newsletter-example.png) <br>
 
 ![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/mailoptin-and-elementor.png) 
 
