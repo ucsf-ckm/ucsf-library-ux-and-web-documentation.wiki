@@ -33,8 +33,8 @@ On the home page, the primary search is for library materials and gets passed th
 
 ## News search (no longer working and was removed)
 
-* We want the standard WordPress search form to remain and give results for any/all pages and posts
-* We want another WordPress search form on /news that will only give results for posts. This cannot be done easily except by using a child theme and creating a second search template. 
+* We wanted the standard WordPress search form to remain and give results for any/all pages and posts
+* We wanted another WordPress search form on /news that will only give results for posts. This cannot be done easily except by using a child theme and creating a second search template. 
 
 How is the search form generated in WordPress?
 By a theme template, in our case:
