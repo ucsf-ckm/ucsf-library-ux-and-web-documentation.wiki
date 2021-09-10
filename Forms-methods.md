@@ -43,29 +43,19 @@ We need a form that will submit a Zendesk ticket to the group UC Library Search 
 
 ## Single area subscribe to newsletters form
 
-Individual mailing lists on expert pages use an Elementor form which connects directly to Mailchimp.
+Individual mailing lists on expert pages use an Elementor form which connects to Campaign Monitor by way of the MailOptin plugin.
 
 * When a user is already on a page in a specific area, the news sign-up is also specific
-* We create these using the forms widget in Elementor Pro along with integration of our Mailchimp account
+* We create these using the forms widget in Elementor Pro along with integration of our Campaign Monitor account via MailOptin
 * Form submissions add the email address to the specified Mailchimp list
 
-![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/elementor-form-mailchimp.png) 
+![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/mailoptin-and-elementor.png) 
 
 ## General subscribe to newsletters form
 
-To offer the option to sign up for multiple different newsletters, we cannot use the same approach as for the single area subscribe above.
-- We have a Mailchimp account that has already defined different mailing lists
-- We have integrated Mailchimp into WPForms using an API key
-- We create the form using the plugin WPForms Plus with Mailchimp Addon and include the checkbox field with six options
-- Under Marketing, set up a separate connection for each choice
-- Within each connection, use conditionals to map the choice(s) to the correct Mailchimp mailing list(s).
-- Settings > Notifications is not needed.
+The same approach is used on https://www.library.ucsf.edu/news-updates/
 
-![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/newsletter-choice.png)
- 
-![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/newsletter-choice-mailchimp.png) 
-
-## WPForms Support docs
+## WPForms Support docs (not currently in use)
 - [How to Install and Use the Mailchimp Addon with WPForms](https://wpforms.com/docs/install-use-mailchimp-addon-wpforms/)
 - [How to Add a Mailchimp Signup Checkbox to Your Contact Form](https://wpforms.com/how-to-add-a-mailchimp-signup-checkbox-to-your-contact-form/)
 
