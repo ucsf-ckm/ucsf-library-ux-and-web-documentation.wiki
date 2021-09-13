@@ -1,3 +1,10 @@
+## Anti-spam measures for Elementor forms
+- all newsletter subscribe forms are Elementor
+- they have Honeypot protection added to each form
+
+## Anti-spam measures for Zendesk forms
+- all have CAPTCHA?
+
 ## Anti-spam measures for WPForms
 
 **All forms created with WPForms are protected**.
