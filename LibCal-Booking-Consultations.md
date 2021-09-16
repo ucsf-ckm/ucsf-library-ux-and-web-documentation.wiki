@@ -31,21 +31,36 @@ Once in the editing screen, the ID number is displayed at the end of the URL
 ![ID in URL](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/libcal-appt-id.png)
 
 
-
-
-
 ## Expert page steps
+
 A new code snippet must be created for the new staff member. Everything is the same as for the others except the ID number which must be inserted in a few places.
-```
-<!-- for Lisa ID 9794 -->
-<script src="https://api3.libcal.com/js/myscheduler.min.js?002"></script>
+
+```html
+<!-- for Scott ID 48953 -->
+
 <script>
 jQuery(function(){
-   jQuery("#mySched9794").LibCalMySched({ iid: 138, uid: 9794, gid: 0,  width: 500, height: 450, title: "Book Office Hours" });
+   let el = jQuery("#mySched48953");
+   if (el.length) {
+     el.LibCalMySched({ iid: 138, uid: 48953, gid: 0,  width: 500, height: 450, title: "Book a Consultation" });
+   }
 });
 </script>
 ```
+
 Those snippets are saved in a [hook](https://torquemag.io/2015/09/complete-newbie-guide-wordpress-hooks/) within the Generate Press theme for WordPress which we are using for the main library site _Dashboard > Appearance > Elements > Legacy Hooks > After Content_
+
+<details>
+
+<summary>Additional details about the hook contents</summary>
+
+In addition to one entry for each staff member, there is a single line at the top of the hook to enable the scheduling code.
+
+```html
+<script src="https://api3.libcal.com/js/myscheduler.min.js?002"></script>
+```
+
+</details>
 
 To get the code snippet to fire, `mySched9794` (using the correct ID number for the individual staff member) has to be added to the Book a Consultation button in the CSS ID field (within the editing interface for the Elementor page builder plugin)
 
