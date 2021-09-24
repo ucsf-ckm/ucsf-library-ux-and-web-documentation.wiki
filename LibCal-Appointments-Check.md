@@ -6,7 +6,7 @@ Here's how you can get the results from the most recent LibCal check from the ho
 
 ![](https://raw.githubusercontent.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/main/images/libcal-check-badge.png)
 
-2. That will take you to a page that lists all the runs of the LibCal check with the most recent one at the top of the list. Select the "LibCal check" label for the most recent run to see its results.
+2. That will take you to a page that lists all the runs of the LibCal check with the most recent one at the top of the list. Select the "LibCal check" label for the most recent run to see its results. Note that there may be multiple failures for the same thing, since it runs once a day (see timestamps).
 
 ![](https://raw.githubusercontent.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/main/images/libcal-check-jobs.png)
 
