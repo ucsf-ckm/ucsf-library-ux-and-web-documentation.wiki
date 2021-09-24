@@ -4,7 +4,7 @@ Here's how you can get the results from the most recent LibCal check from the ho
 
 1. Select the badge.
 
-![](https://files.slack.com/files-pri/T1DE6KUKH-F02FYL5D4M7/screen_shot_2021-09-24_at_12.43.00_pm.png)
+![](https://raw.githubusercontent.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/main/images/libcal-check-badge.png)
 
 2. That will take you to a page that lists all the runs of the LibCal check with the most recent one at the top of the list. Select the "LibCal check" label for the most recent run to see its results.
 
