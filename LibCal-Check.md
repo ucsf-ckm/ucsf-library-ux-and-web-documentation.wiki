@@ -10,6 +10,11 @@ Here's how you can get the results from the most recent LibCal check from the ho
 
 ![](https://raw.githubusercontent.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/main/images/libcal-check-jobs.png)
 
-3. On the results page, there is a button thing in the middle that says "check". (I should probably see if I can configure the job to change that label.) Clicking the check button takes you to the actual results of the check.
+3. On the results page, there is a button thing in the middle that says "check". (I should probably see if I can configure the job to change that label.)
+ 
+![](https://raw.githubusercontent.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/main/images/libcal-check-button.png)
 
-![](https://files.slack.com/files-pri/T1DE6KUKH-F02FH2MEWER/image.png)
+Clicking the check button takes you to the actual results of the check.
+
+![](https://raw.githubusercontent.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/main/images/libcal-check-results.png)
+
