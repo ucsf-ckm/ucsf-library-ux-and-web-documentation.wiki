@@ -1,0 +1,15 @@
+We have a GitHub Action that runs once a day to check that people listed in the `Book Consultations` pull down menu have appointments available. When they do not, it is often a sign that their Exchange connector has stopped working and they need to remove and re-add it.
+
+Here's how you can get the results from the most recent LibCal check from the home page of this repository.
+
+1. Select the badge.
+
+![](https://files.slack.com/files-pri/T1DE6KUKH-F02FYL5D4M7/screen_shot_2021-09-24_at_12.43.00_pm.png)
+
+2. That will take you to a page that lists all the runs of the LibCal check with the most recent one at the top of the list. Select the "LibCal check" label for the most recent run to see its results.
+
+![](https://files.slack.com/files-pri/T1DE6KUKH-F02FL2FJXBL/image.png)
+
+3. On the results page, there is a button thing in the middle that says "check". (I should probably see if I can configure the job to change that label.) Clicking the check button takes you to the actual results of the check.
+
+![](https://files.slack.com/files-pri/T1DE6KUKH-F02FH2MEWER/image.png)
