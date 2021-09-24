@@ -8,7 +8,7 @@ Here's how you can get the results from the most recent LibCal check from the ho
 
 2. That will take you to a page that lists all the runs of the LibCal check with the most recent one at the top of the list. Select the "LibCal check" label for the most recent run to see its results.
 
-![](https://files.slack.com/files-pri/T1DE6KUKH-F02FL2FJXBL/image.png)
+![](https://raw.githubusercontent.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/main/images/libcal-check-jobs.png)
 
 3. On the results page, there is a button thing in the middle that says "check". (I should probably see if I can configure the job to change that label.) Clicking the check button takes you to the actual results of the check.
 
