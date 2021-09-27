@@ -50,7 +50,7 @@ UCSF Library Education and Research
 librarynews@ucsf.edu
 
 Makers Lab - Powered by the UCSF Library
-dylan.romero@ucsf.edu
+librarynews@ucsf.edu
 
 Learning Tech Group
 librarynews@ucsf.edu
