@@ -16,13 +16,6 @@ In most cases, you'll want to edit the snippet to set size to 800x450 pixles.
 ### In Elementor
 * Insert a HTML widget then paste in the edited snippet.
 
-### 360 degree photos/videos
-MomentoPress for Momento360 plugin was installed to allow embeds used by Makers Lab. embed the 360 photos using the shortcode block in your news post. The embed format should look similar to:
-
-```
-[momentopress url=https://momento360.com/e/u/f07d802caeb9499694a0f8cb1e661fde]
-```
-
 ## Help Center in Zendesk
 
 Kaltura (Media@UCSF) is not supported. In order to embed these, go to the share tab under the Kaltura video (must be logged into MyAccess) and copy the **Embed** code after setting player size to 608x402. See [example](https://media.ucsf.edu/media/RefWorks+Migration/0_bua3l0ew).
