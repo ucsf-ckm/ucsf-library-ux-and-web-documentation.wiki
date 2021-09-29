@@ -67,7 +67,7 @@ Polina.Ilieva@ucsf.edu
 
 NEXT<br>
 Edit the template to populate with current content
-1. Add optimized images with links and alt texy
+1. Add optimized images with links and alt text
 1. Add highlights to the Recent news section
 1. Copy the right range of events from the RSS tool and paste into the Upcoming Events section
 1. Preview and check links and layout
