@@ -43,9 +43,6 @@ See [RSS feeds for newsletters](https://github.com/ucsf-ckm/ucsf-library-ux-and-
 1. Who sending: varies and must paste in each time. Choices don't save in a dropdown
 
 ```
-Library Data Science Initiative
-LibraryDataSci@ucsf.edu
-
 UCSF Library Education and Research
 librarynews@ucsf.edu
 
@@ -55,11 +52,14 @@ librarynews@ucsf.edu
 Learning Tech Group
 librarynews@ucsf.edu
 
-UCSF Archives and Special Collections
-Polina.Ilieva@ucsf.edu
-
 UCSF Library
 librarynews@ucsf.edu
+
+Library Data Science Initiative
+LibraryDataSci@ucsf.edu
+
+UCSF Archives and Special Collections
+Polina.Ilieva@ucsf.edu
 ```
 
 ![define](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/define-campaign.png)
