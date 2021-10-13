@@ -5,7 +5,7 @@ Automate sharing news posts in Twitter and Facebook
 ## Solution
 Use Jetpack plugin to integrate the social shares into the news publication step. 
 
-![Later](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/Later.png) 
+![options](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/publicize-share-this-post-options.png) 
 
 
 ## Steps
