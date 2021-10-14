@@ -11,3 +11,7 @@ You can filter to include certain sections, but you can't do a whole category.
 However, custom queries and [dashboards can be created and saved](https://support.zendesk.com/hc/en-us/articles/360022191054-Getting-started-creating-dashboards) for future use.
 
 To see all articles in a category like [Teaching and Course Administration](https://ucsflibrary.zendesk.com/hc/en-us/categories/200423887-Teaching-and-Course-Administration) you would need to build a query that contains all those sections. If you save that query to a dashboard, it can be shared and referenced periodically without creating the complex query again. 
+
+### Steps
+
+TBD
