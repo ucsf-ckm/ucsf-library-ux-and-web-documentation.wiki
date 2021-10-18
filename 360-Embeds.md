@@ -11,17 +11,18 @@ https://momento360.com/e/u/94796eb9494948f686aae672f973dea6?utm_campaign=embed&u
 
 To be pasted into an Elementor html widget
 ```
-<iframe id="MakersLab360"
-    title="Makers Lab 360"
+<iframe
+    title="360 degree view of the Tech Commons computer workstations CL-240"
     width="1200"
     height="600"
-    src="https://momento360.com/e/u/94796eb9494948f686aae672f973dea6?utm_campaign=embed&utm_source=other&heading=0&pitch=0&field-of-view=75&size=medium">
+    allowfullscreen="true"
+    src="https://momento360.com/e/u/3bbbc49381784564aba86fd7e843cbee?utm_campaign=embed&utm_source=other&heading=0&pitch=0&field-of-view=75&size=medium">
 </iframe>
 ```
-A similar snippet could be used in a news post too (Gutenberg block editor html block) but the width parameter might need to be changed.
+Note the descriptive `title` for accessibility and the addition of `allowfullscreen="true"`. A similar snippet could be used in a news post too (Gutenberg block editor html block) but the width parameter might need to be changed.
 
 ## What it looks like
 
-![360 embed](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/360-example.png)
+![360 embed](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/360-embed-example.png)
 
 
