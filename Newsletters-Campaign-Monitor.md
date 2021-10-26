@@ -43,7 +43,7 @@ See [RSS feeds for newsletters](https://github.com/ucsf-ckm/ucsf-library-ux-and-
 1. Who sending: varies and must paste in each time. Choices don't save in a dropdown
 
 ```
-UCSF Library Education and Research
+Literature and Research
 librarynews@ucsf.edu
 
 Makers Lab - Powered by the UCSF Library
