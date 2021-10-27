@@ -43,35 +43,36 @@ See [RSS feeds for newsletters](https://github.com/ucsf-ckm/ucsf-library-ux-and-
 1. Who sending: varies and must paste in each time. Choices don't save in a dropdown
 
 ```
-UCSF Library Literature and Research
-librarynews@ucsf.edu
 Campaign name: 2021 Nov Literature and Research
 Subject line: What's new in Literature and Research 
-
-Makers Lab - Powered by the UCSF Library
+UCSF Library Literature and Research
 librarynews@ucsf.edu
+
 Campaign name: Campaign name: 2021 Nov Makers Lab
 Subject line: What's new in the Makers Lab
-
-UCSF Library Learning Tech Group
+Makers Lab - Powered by the UCSF Library
 librarynews@ucsf.edu
+
 Campaign name: 2021 Nov Learning Tech
 Subject line: What's new in Learning Tech
-
-UCSF Library
+UCSF Library Learning Tech Group
 librarynews@ucsf.edu
+
 Campaign name: 2021 Nov Library Notes
 Subject line: What's new in the UCSF Library
+UCSF Library
+librarynews@ucsf.edu
 
-Library Data Science Initiative
-LibraryDataSci@ucsf.edu
 Campaign name: 2021 Nov Data Science
 Subject line: What's new in Data Science
+Library Data Science Initiative
+LibraryDataSci@ucsf.edu
 
-UCSF Archives and Special Collections
-Polina.Ilieva@ucsf.edu
 Campaign name: 2021 Nov Archives and Special Collections
 Subject line: What's new in Archives and Special Collections
+UCSF Archives and Special Collections
+Polina.Ilieva@ucsf.edu
+
 ```
 
 ![define](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/define-campaign.png)
