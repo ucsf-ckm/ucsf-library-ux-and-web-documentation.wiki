@@ -63,7 +63,7 @@ When the address hits Campaign Monitor (Campaign Monitor > Lists & Subscribers >
 
 ![confirmed](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/cm-thanks-confirmed.png)
 
-These interactions are controlled by these settings for each list
+These interactions are controlled by these settings for each list (which become available after setting Subscription opt-in to Confirmed opt-in (confirmation required)
 
 ![opt-in settings](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/cm-opt-in-email.png)
 
