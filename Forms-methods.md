@@ -59,6 +59,14 @@ When someone subscribes, the form (Elementor form > Additional Options generates
 
 When the address hits Campaign Monitor (Campaign Monitor > Lists & Subscribers > Settings > Confirmed opt-in email), it sends out a confirmation email. 
 
+![email text](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/cm-plain-text-email.png)
+
+![confirmed](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/cm-thanks-confirmed.png)
+
+These interactions are controlled by these settings for each list
+
+![opt-in settings](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/cm-opt-in-email.png)
+
 ## General subscribe to newsletters form
 
 The same approach is used on https://www.library.ucsf.edu/news-updates/
