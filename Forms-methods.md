@@ -53,6 +53,12 @@ Individual mailing lists on expert pages use an Elementor form which connects to
 
 ![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/mailoptin-and-elementor.png) 
 
+### Opt-in confirmation email
+
+When someone subscribes, the form (Elementor form > Additional Options generates a success message: **Thanks for subscribing! Check your email to confirm.**
+
+When the address hits Campaign Monitor (Campaign Monitor > Lists & Subscribers > Settings > Confirmed opt-in email), it sends out a confirmation email. 
+
 ## General subscribe to newsletters form
 
 The same approach is used on https://www.library.ucsf.edu/news-updates/
