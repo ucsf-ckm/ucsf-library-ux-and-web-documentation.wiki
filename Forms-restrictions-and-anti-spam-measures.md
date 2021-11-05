@@ -1,6 +1,7 @@
 ## Anti-spam measures for Elementor forms
 - all newsletter subscribe forms are Elementor
-- they have Honeypot protection added to each form
+- they have [Honeypot](https://elementor.com/help/form-fields/) protection added to each form
+- [CAPTCHA is possible](https://elementor.com/help/recaptcha-elementor-integration/), but would require rethinking our minimal design, since it adds a big section.
 
 ## Anti-spam measures for Zendesk forms
 - all have CAPTCHA?
