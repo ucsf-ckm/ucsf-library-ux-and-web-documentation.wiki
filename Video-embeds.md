@@ -8,7 +8,7 @@ However, videos on Kaltura (Media@UCSF) are not supported. The best bet is to us
 
 Go to the share tab under the Kaltura video (must be logged into MyAccess) and copy the **Embed** code after setting time and player size. See [example](https://media.ucsf.edu/media/RefWorks+Migration/0_bua3l0ew).
 
-In most cases, you'll want to edit the snippet to set size to 800x450 pixles. 
+In most cases, you'll want to edit the snippet to set size to 800x450 pixels. 
 
 ### In Gutenberg
 * Insert a Custom HTML block then paste in the edited snippet. See [example](https://www.library.ucsf.edu/news/refworks-users-time-to-export-your-library/).
