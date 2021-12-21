@@ -98,6 +98,14 @@ This is the whole snippet and not related to Primo
 
 #### The full snippet used in the html widget that powers the [course reserves by name/number](https://www.library.ucsf.edu/course-reserves/) search. 
 
+**NOTES from Rich Trott**
+
+> Here are what the snippets should look like without `onsubmit` and `onclick` so that the WordPress interface doesn't mess with them. You'll also want to make sure the home page one is updated with the current placeholder and any other changes it might not have. [https://gist.github.com/Trott/7966ad0fb4835ac2f7785c1730c703f3](https://gist.github.com/Trott/7966ad0fb4835ac2f7785c1730c703f3)
+
+> One thing I had to do was change the form ID from `simple` to `simpleInstructor` in one case. I don't think the `simple` ID is used for styling or anything like that, but test that form carefully and look closely at it just in case, I guess?
+
+CORRECT the below snippets
+
 ``` html
 <script type="text/javascript">
       function searchPrimo() {
