@@ -2,7 +2,7 @@ Start with the [canned report dashboard for the Help Center](https://ucsflibrary
 
 Once there, you must revise the dates to see the time frame you are interested in, and filter to see just the articles you are interested in. For example, you can set a date range and the number of articles from the top or bottom, and see views per article title.
 
-![top articles](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/help-articles-3-months-top-12-anno.png) 
+![top articles](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/help-articles-3-months-top-12-anno.pdf) 
 
 ## The hierarchy
 You can filter to include certain sections, but you can't do a whole category.
