@@ -42,7 +42,8 @@ These are the UCSF-specific parameters, but note that they are not free-standing
 
 #### The full snippet used in the html widget that powers the [home page](https://www.library.ucsf.edu/) search. 
 
-``` html
+``` 
+html
 <script type="text/javascript">
       function searchPrimo() {
              document.getElementById("primoQuery").value = "any,contains," + document.getElementById("primoQueryTemp").value;
