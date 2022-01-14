@@ -91,27 +91,6 @@ CORRECTED the below snippets
 </script>
 ```
 
-#### Archives and Special Collections Primo search
-Resides within a larger snippet
-``` html
-<form id="simple" name="searchForm" method="get" target="_self" action="https://search.library.ucsf.edu/discovery/search" enctype="application/x-www-form-urlencoded; charset=utf-8" onsubmit="searchPrimo()">
-<input type="hidden" name="vid" value="01UCS_SAF:UCSF">
-<input type="hidden" name="tab" value="ASC">
-<input type="hidden" name="search_scope" value="ASC">
-<input type="hidden" name="lang" value="en">
-<input type="hidden" name="pcAvailability" value="false">
-
-```
-
-#### Archives and Special Collections OAC search
-This is the whole snippet and not related to Primo
-``` html
-<form id="searchArchivesOacForm" action="https://www.oac.cdlib.org/search" target="_self">
-<input id="searchArchivesOacTerm" title="search" name="query" type="text" placeholder="dritz papers" />
-<input id="searchArchivesOacSubmit" type="submit" value="Search OAC" />
-<input name="institution" type="hidden" value="UC San Francisco" /></form>
-```
-
 #### The full snippet used in the html widget that powers the [course reserves by name/number](https://www.library.ucsf.edu/course-reserves/) search. 
 
 
@@ -193,4 +172,25 @@ This is the whole snippet and not related to Primo
 <em>Example: Buss</em>
 
 ```
+NOT YET CORRECTED
 
+#### Archives and Special Collections Primo search
+Resides within a larger snippet
+``` html
+<form id="simple" name="searchForm" method="get" target="_self" action="https://search.library.ucsf.edu/discovery/search" enctype="application/x-www-form-urlencoded; charset=utf-8" onsubmit="searchPrimo()">
+<input type="hidden" name="vid" value="01UCS_SAF:UCSF">
+<input type="hidden" name="tab" value="ASC">
+<input type="hidden" name="search_scope" value="ASC">
+<input type="hidden" name="lang" value="en">
+<input type="hidden" name="pcAvailability" value="false">
+
+```
+
+#### Archives and Special Collections OAC search
+This is the whole snippet and not related to Primo
+``` html
+<form id="searchArchivesOacForm" action="https://www.oac.cdlib.org/search" target="_self">
+<input id="searchArchivesOacTerm" title="search" name="query" type="text" placeholder="dritz papers" />
+<input id="searchArchivesOacSubmit" type="submit" value="Search OAC" />
+<input name="institution" type="hidden" value="UC San Francisco" /></form>
+```
