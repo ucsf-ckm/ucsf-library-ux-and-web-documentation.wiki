@@ -43,11 +43,17 @@ These are the UCSF-specific parameters, but note that they are not free-standing
 <input type="hidden" name="lang" value="en">
 <input type="hidden" name="pcAvailability" value="false">
 ```
+**NOTES from Rich Trott**
+
+> Here are what the snippets should look like without `onsubmit` and `onclick` so that the WordPress interface doesn't mess with them. You'll also want to make sure the home page one is updated with the current placeholder and any other changes it might not have. [https://gist.github.com/Trott/7966ad0fb4835ac2f7785c1730c703f3](https://gist.github.com/Trott/7966ad0fb4835ac2f7785c1730c703f3)
+
+> One thing I had to do was change the form ID from `simple` to `simpleInstructor` in one case. I don't think the `simple` ID is used for styling or anything like that, but test that form carefully and look closely at it just in case, I guess?
+
+CORRECTED the below snippets
 
 #### The full snippet used in the html widget that powers the [home page](https://www.library.ucsf.edu/) search. 
 
 ``` 
-html
 <script type="text/javascript">
       function searchPrimo() {
              document.getElementById("primoQuery").value = "any,contains," + document.getElementById("primoQueryTemp").value;
@@ -64,7 +70,7 @@ html
       }
 </script>
 
-<form id="simple" name="searchForm" method="get" target="_self" action="https://search.library.ucsf.edu/discovery/search" enctype="application/x-www-form-urlencoded; charset=utf-8" onsubmit="searchPrimo()">
+<form id="simple" name="searchForm" method="get" target="_self" action="https://search.library.ucsf.edu/discovery/search" enctype="application/x-www-form-urlencoded; charset=utf-8">
 <input type="hidden" name="vid" value="01UCS_SAF:UCSF">
 <input type="hidden" name="tab" value="Everything">
 <input type="hidden" name="search_scope" value="DN_and_CI">
@@ -76,8 +82,13 @@ html
 <input type="text" placeholder="surgical AND evaluat*" id="primoQueryTemp" value="" size="35">
 
 <!-- Search Button -->
-<input id="go" title="Search" onclick="searchPrimo()" type="button" value="Search" alt="Search" ">
+<input id="go" title="Search" type="button" value="Search" alt="Search">
 </form>
+
+<script>
+      document.getElementById('simple').addEventListener('submit', searchPrimo);
+      document.getElementById('go').addEventListener('click', searchPrimo);
+</script>
 ```
 
 #### Archives and Special Collections Primo search
@@ -103,16 +114,8 @@ This is the whole snippet and not related to Primo
 
 #### The full snippet used in the html widget that powers the [course reserves by name/number](https://www.library.ucsf.edu/course-reserves/) search. 
 
-**NOTES from Rich Trott**
 
-> Here are what the snippets should look like without `onsubmit` and `onclick` so that the WordPress interface doesn't mess with them. You'll also want to make sure the home page one is updated with the current placeholder and any other changes it might not have. [https://gist.github.com/Trott/7966ad0fb4835ac2f7785c1730c703f3](https://gist.github.com/Trott/7966ad0fb4835ac2f7785c1730c703f3)
-
-> One thing I had to do was change the form ID from `simple` to `simpleInstructor` in one case. I don't think the `simple` ID is used for styling or anything like that, but test that form carefully and look closely at it just in case, I guess?
-
-CORRECT the below snippets
-
-``` html
-<script type="text/javascript">
+``` <script type="text/javascript">
       function searchPrimo() {
              document.getElementById("primoQuery").value = "any,contains," + document.getElementById("primoQueryTemp").value;
              document.forms["searchForm"].submit();
@@ -128,7 +131,7 @@ CORRECT the below snippets
       }
 </script>
 
-<form id="simple" action="https://search.library.ucsf.edu/discovery/search" enctype="application/x-www-form-urlencoded; charset=utf-8" method="get" name="searchForm" target="_self" onsubmit="searchPrimo()"><input name="vid" type="hidden" value="01UCS_SAF:UCSF" />
+<form id="simple" action="https://search.library.ucsf.edu/discovery/search" enctype="application/x-www-form-urlencoded; charset=utf-8" method="get" name="searchForm" target="_self"><input name="vid" type="hidden" value="01UCS_SAF:UCSF" />
 <input name="tab" type="hidden" value="CourseReserves" />
 <input name="search_scope" type="hidden" value="CourseReserves" />
 <input name="lang" type="hidden" value="en" />
@@ -139,8 +142,13 @@ CORRECT the below snippets
 <input id="primoQueryTemp" size="35" type="text" value="" placeholder="" />
 
 <!-- Search Button -->
-<input id="go" title="Search" onclick="searchPrimo()" alt="Search" type="button" value="Search" />
+<input id="go" title="Search" alt="Search" type="button" value="Search" />
 </form>
+
+<script>
+      document.getElementById('simple').addEventListener('submit', searchPrimo);
+      document.getElementById('go').addEventListener('click', searchPrimo);
+</script>
 
 <em>Example: N 142</em>
 
@@ -148,8 +156,7 @@ CORRECT the below snippets
 
 #### The full snippet used in the html widget that powers the [course reserves by instructor](https://www.library.ucsf.edu/course-reserves/) search. 
 
-``` html
-<script type="text/javascript">
+``` <script type="text/javascript">
      function searchPrimoInstructor() {
             document.getElementById("primoQueryInstructor").value = "course_instructor,contains," + document.getElementById("primoQueryTempInstructor").value;
             document.forms["searchFormInstructor"].submit();
@@ -164,7 +171,7 @@ CORRECT the below snippets
      }
 </script>
 
-<form id="simple" action="https://search.library.ucsf.edu/discovery/search" enctype="application/x-www-form-urlencoded; charset=utf-8" method="get" name="searchFormInstructor" target="_self" onsubmit="searchPrimoInstructor()"><input name="vid" type="hidden" value="01UCS_SAF:UCSF" />
+<form id="simpleInstructor" action="https://search.library.ucsf.edu/discovery/search" enctype="application/x-www-form-urlencoded; charset=utf-8" method="get" name="searchFormInstructor" target="_self"><input name="vid" type="hidden" value="01UCS_SAF:UCSF" />
 <input name="tab" type="hidden" value="CourseReserves" />
 <input name="search_scope" type="hidden" value="CourseReserves" />
 <input name="lang" type="hidden" value="en" />
@@ -175,8 +182,13 @@ CORRECT the below snippets
 <input id="primoQueryTempInstructor" size="35" type="text" value="" placeholder="" />
 
 <!-- Search Button -->
-<input id="goInstructor" title="Search" onclick="searchPrimoInstructor()" alt="Search" type="button" value="Search" />
+<input id="goInstructor" title="Search" alt="Search" type="button" value="Search" />
 </form>
+
+<script>
+      document.getElementById('simpleInstructor').addEventListener('submit', searchPrimoInstructor);
+      document.getElementById('goInstructor').addEventListener('click', searchPrimoInstructor);
+</script>
 
 <em>Example: Buss</em>
 
