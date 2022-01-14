@@ -20,6 +20,10 @@ Link directly to the Primo VE landing page with the search box drop-down pre-sel
 Link directly to the Primo VE landing page with the search box drop-down pre-selected for the Archives and Special Collections option<br>
 [https://search.library.ucsf.edu/discovery/search?&tab=ASC&search_scope=ASC&vid=01UCS_SAF:UCSF&lang=en&offset=0](https://search.library.ucsf.edu/discovery/search?&tab=ASC&search_scope=ASC&vid=01UCS_SAF:UCSF&lang=en&offset=0)
 
+#### Journals
+Link directly to the Primo VE landing page with the search box drop-down pre-selected for the Journal Search option<br>
+[https://search.library.ucsf.edu/discovery/jsearch?vid=01UCS_SAF:UCSF](https://search.library.ucsf.edu/discovery/jsearch?vid=01UCS_SAF:UCSF)
+
 #### Ebooks
 No solution to link to a pre-filtered search? To find ebooks in Primo you do a keyword search and then set the facets in your results so that _Resource Type_ is **Books** and _Availability_ is **Available online**
 
