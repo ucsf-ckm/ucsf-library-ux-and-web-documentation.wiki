@@ -21,7 +21,8 @@ Link directly to the Primo VE landing page with the search box drop-down pre-sel
 [https://search.library.ucsf.edu/discovery/search?&tab=ASC&search_scope=ASC&vid=01UCS_SAF:UCSF&lang=en&offset=0](https://search.library.ucsf.edu/discovery/search?&tab=ASC&search_scope=ASC&vid=01UCS_SAF:UCSF&lang=en&offset=0)
 
 #### Journals
-Link directly to the Primo VE landing page with the search box drop-down pre-selected for the Journal Search option<br>
+We include an embedded search box on /journals.
+To link directly to the Primo VE landing page with the search box drop-down pre-selected for the Journal Search option<br>
 [https://search.library.ucsf.edu/discovery/jsearch?vid=01UCS_SAF:UCSF](https://search.library.ucsf.edu/discovery/jsearch?vid=01UCS_SAF:UCSF)
 
 #### Ebooks
