@@ -175,14 +175,43 @@ CORRECTED the below snippets
 NOT YET CORRECTED
 
 #### Archives and Special Collections Primo search
-Resides within a larger snippet
+The full snippet used in the html widget that powers the archives filtered search
 ``` html
-<form id="simple" name="searchForm" method="get" target="_self" action="https://search.library.ucsf.edu/discovery/search" enctype="application/x-www-form-urlencoded; charset=utf-8" onsubmit="searchPrimo()">
+<script type="text/javascript">
+      function searchPrimo() {
+             document.getElementById("primoQuery").value = "any,contains," + document.getElementById("primoQueryTemp").value;
+             document.forms["searchForm"].submit();
+      }
+
+      function searchKeyPress(e) {
+            if (typeof e == 'undefined' && window.event) {
+                  e = window.event;
+            }
+            if (e.keyCode == 13) {
+                  document.getElementById('go').click();
+            }
+      }
+</script>
+
+<form id="simple" name="searchForm" method="get" target="_self" action="https://search.library.ucsf.edu/discovery/search" enctype="application/x-www-form-urlencoded; charset=utf-8">
 <input type="hidden" name="vid" value="01UCS_SAF:UCSF">
 <input type="hidden" name="tab" value="ASC">
 <input type="hidden" name="search_scope" value="ASC">
 <input type="hidden" name="lang" value="en">
 <input type="hidden" name="pcAvailability" value="false">
+
+<!-- Fixed parameters -->
+<input type="hidden" name="query" id="primoQuery">
+<input type="text" placeholder="" id="primoQueryTemp" value="" size="35">
+
+<!-- Search Button -->
+<input id="go" title="Search" type="button" value="Search" alt="Search">
+</form>
+
+<script>
+      document.getElementById('simple').addEventListener('submit', searchPrimo);
+      document.getElementById('go').addEventListener('click', searchPrimo);
+</script>
 
 ```
 
