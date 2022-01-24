@@ -13,17 +13,17 @@ Direct link to a blank ILL request<br>
 [https://search.library.ucsf.edu/discovery/blankIll?vid=01UCS_SAF:UCSF](https://search.library.ucsf.edu/discovery/blankIll?vid=01UCS_SAF:UCSF)
 
 #### Course reserves
-Embedded search field links directly to the Primo VE landing page with the search box drop-down pre-selected for the Course Reserves option<br>
+Links directly to the Primo VE landing page with the search box drop-down pre-selected for the Course Reserves option<br>
 [https://search.library.ucsf.edu/discovery/search?vid=01UCS_SAF:UCSF&tab=CourseReserves&search_scope=CourseReserves&lang=en](https://search.library.ucsf.edu/discovery/search?vid=01UCS_SAF:UCSF&tab=CourseReserves&search_scope=CourseReserves&lang=en)
 
 #### Archives and Special Collections
-Embedded search field links directly to the Primo VE landing page with the search box drop-down pre-selected for the Archives and Special Collections option<br>
+Links directly to the Primo VE landing page with the search box drop-down pre-selected for the Archives and Special Collections option<br>
 [https://search.library.ucsf.edu/discovery/search?&tab=ASC&search_scope=ASC&vid=01UCS_SAF:UCSF&lang=en&offset=0](https://search.library.ucsf.edu/discovery/search?&tab=ASC&search_scope=ASC&vid=01UCS_SAF:UCSF&lang=en&offset=0)
 
 #### Journals
-Embedded search field links directly to the Primo VE landing page with the search box drop-down pre-selected for the Journals option
+Links directly to the Primo VE landing page with the search box drop-down pre-selected for the Journals option
 To link directly to the Primo VE landing page with the search box drop-down pre-selected for the Journal Search option<br>
-
+[https://search.library.ucsf.edu/discovery/jsearch?vid=01UCS_SAF:UCSF](https://search.library.ucsf.edu/discovery/jsearch?vid=01UCS_SAF:UCSF)
 
 #### Ebooks
 No solution to link to a pre-filtered search? To find ebooks in Primo you do a keyword search and then set the facets in your results so that _Resource Type_ is **Books** and _Availability_ is **Available online**
