@@ -171,8 +171,19 @@ CORRECTED the below snippets
 </script>
 
 <em>Example: Buss</em>
+```
+
+### Journal search
+
+This is the piece of code with the specific values. It must be dropped into the larger snippet
 
 ```
+<form id="simple" name="searchForm" method="get" target="_self" action="https://search.library.ucsf.edu/discovery/jsearch" enctype="application/x-www-form-urlencoded; charset=utf-8">
+<input type="hidden" name="vid" value="01UCS_SAF:UCSF">
+<input type="hidden" name="tab" value="jsearch_slot">
+<input type="hidden" name="lang" value="en">
+```
+
 NOT YET CORRECTED
 
 #### Archives and Special Collections Primo search
