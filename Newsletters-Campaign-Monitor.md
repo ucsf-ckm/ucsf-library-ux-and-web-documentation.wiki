@@ -43,35 +43,35 @@ See [RSS feeds for newsletters](https://github.com/ucsf-ckm/ucsf-library-ux-and-
 1. Who sending: varies and must paste in each time. Choices don't save in a dropdown
 
 ```
-Campaign name: 2021 Nov Literature and Research
-Subject line: What's new in Literature and Research 
-UCSF Library Literature and Research
-librarynews@ucsf.edu
+campaign name: 2022 Feb Literature and Research
+subject line: What's new in Literature and Research 
+from: UCSF Library Literature and Research
+email: librarynews
 
-Campaign name: Campaign name: 2021 Nov Makers Lab
-Subject line: What's new in the Makers Lab
-Makers Lab - Powered by the UCSF Library
-librarynews@ucsf.edu
+campaign name: Campaign name: 2022 Feb Makers Lab
+subject line: What's new in the Makers Lab
+from: Makers Lab - Powered by the UCSF Library
+email: librarynews
 
-Campaign name: 2021 Nov Learning Tech
-Subject line: What's new in Learning Tech
-UCSF Library Learning Tech Group
-librarynews@ucsf.edu
+campaign name: 2022 Feb Learning Tech
+subject line: What's new in Learning Tech
+from: UCSF Library Learning Tech Group
+email: librarynews
 
-Campaign name: 2021 Nov Library Notes
-Subject line: What's new in the UCSF Library
-UCSF Library
-librarynews@ucsf.edu
+campaign name: 2022 Feb Library Notes
+subject line: What's new in the UCSF Library
+from: UCSF Library
+email: librarynews
 
-Campaign name: 2021 Nov Data Science
-Subject line: What's new in Data Science
-Library Data Science Initiative
-LibraryDataSci@ucsf.edu
+campaign name: 2022 Feb Data Science
+subject line: What's new in Data Science
+from: Library Data Science Initiative
+email: LibraryDataSci
 
-Campaign name: 2021 Nov Archives and Special Collections
-Subject line: What's new in Archives and Special Collections
-UCSF Archives and Special Collections
-Polina.Ilieva@ucsf.edu
+campaign name: 2022 Feb Archives and Special Collections
+subject line: What's new in Archives and Special Collections
+from: UCSF Archives and Special Collections
+email: Polina.Ilieva
 
 ```
 
