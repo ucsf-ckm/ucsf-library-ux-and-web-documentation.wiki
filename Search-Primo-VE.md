@@ -25,6 +25,9 @@ Links directly to the Primo VE landing page with the search box drop-down pre-se
 To link directly to the Primo VE landing page with the search box drop-down pre-selected for the Journal Search option<br>
 [https://search.library.ucsf.edu/discovery/jsearch?vid=01UCS_SAF:UCSF](https://search.library.ucsf.edu/discovery/jsearch?vid=01UCS_SAF:UCSF)
 
+#### Journals via BrowZine
+Direct search of BrowZine: [https://browzine.com/libraries/91/subjects](https://browzine.com/libraries/91/subjects) (not related to Primo)
+
 #### Ebooks
 No solution to link to a pre-filtered search? To find ebooks in Primo you do a keyword search and then set the facets in your results so that _Resource Type_ is **Books** and _Availability_ is **Available online**
 
@@ -54,7 +57,7 @@ CORRECTED the below snippets
 
 #### The full snippet used in the html widget that powers the [home page](https://www.library.ucsf.edu/) search. 
 
-``` 
+``` html
 <script type="text/javascript">
       function searchPrimo() {
              document.getElementById("primoQuery").value = "any,contains," + document.getElementById("primoQueryTemp").value;
@@ -95,7 +98,8 @@ CORRECTED the below snippets
 #### The full snippet used in the html widget that powers the [course reserves by name/number](https://www.library.ucsf.edu/course-reserves/) search. 
 
 
-``` <script type="text/javascript">
+``` html
+ <script type="text/javascript">
       function searchPrimo() {
              document.getElementById("primoQuery").value = "any,contains," + document.getElementById("primoQueryTemp").value;
              document.forms["searchForm"].submit();
@@ -136,7 +140,8 @@ CORRECTED the below snippets
 
 #### The full snippet used in the html widget that powers the [course reserves by instructor](https://www.library.ucsf.edu/course-reserves/) search. 
 
-``` <script type="text/javascript">
+``` html
+<script type="text/javascript">
      function searchPrimoInstructor() {
             document.getElementById("primoQueryInstructor").value = "course_instructor,contains," + document.getElementById("primoQueryTempInstructor").value;
             document.forms["searchFormInstructor"].submit();
@@ -177,14 +182,20 @@ CORRECTED the below snippets
 
 This is the piece of code with the specific values. It must be dropped into the larger snippet
 
-```
+``` html
 <form id="simple" name="searchForm" method="get" target="_self" action="https://search.library.ucsf.edu/discovery/jsearch" enctype="application/x-www-form-urlencoded; charset=utf-8">
 <input type="hidden" name="vid" value="01UCS_SAF:UCSF">
 <input type="hidden" name="tab" value="jsearch_slot">
 <input type="hidden" name="lang" value="en">
 ```
-
-NOT YET CORRECTED
+#### BrowZine journal search
+This is the whole snippet and not related to Primo
+``` html
+<form id="searchBrowzineForm" method="get" action="https://api.thirdiron.com/v2/libraries/91/external-search" target="_self">
+<input id="searchBrowzineTerm" title="search" name="query" type="text" placeholder="" />
+<input id="searchBrowzineSubmit" type="submit" value="Search Browzine" />
+</form>
+```
 
 #### Archives and Special Collections Primo search
 The full snippet used in the html widget that powers the archives filtered search
@@ -205,12 +216,10 @@ The full snippet used in the html widget that powers the archives filtered searc
       }
 </script>
 
-<form id="simple" name="searchForm" method="get" target="_self" action="https://search.library.ucsf.edu/discovery/search" enctype="application/x-www-form-urlencoded; charset=utf-8">
+<form id="simple" name="searchForm" method="get" target="_self" action="https://search.library.ucsf.edu/discovery/jsearch" enctype="application/x-www-form-urlencoded; charset=utf-8">
 <input type="hidden" name="vid" value="01UCS_SAF:UCSF">
-<input type="hidden" name="tab" value="ASC">
-<input type="hidden" name="search_scope" value="ASC">
+<input type="hidden" name="tab" value="jsearch_slot">
 <input type="hidden" name="lang" value="en">
-<input type="hidden" name="pcAvailability" value="false">
 
 <!-- Fixed parameters -->
 <input type="hidden" name="query" id="primoQuery">
