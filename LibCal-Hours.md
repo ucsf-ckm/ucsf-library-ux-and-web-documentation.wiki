@@ -28,6 +28,16 @@ Mon–Wed by appointment
 <strong>Documents and Media Service Center</strong>
 ```
 
+### Adding holiday closures/exceptions
+
+1. Go to LibCal > Admin > Hours
+1. Down to ID 798 Parnassus Library
+1. click Exceptions
+1. add date
+1. in note say "holiday"
+1. copy to all location
+
+
 ### Best practices for using a closed template
 * Save a screen shot of the regular settings, so they can be easily resumed later.
 * Do not set a date range — leave the regular one as is.
