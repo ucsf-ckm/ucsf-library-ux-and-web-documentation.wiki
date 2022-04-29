@@ -11,7 +11,8 @@
 **All forms created with WPForms are currently protected**.
 
 ### [Anti-spam protection option](https://wpforms.com/docs/how-to-prevent-spam-in-wpforms/#anti-spam)
-WPForms own `Enable anti-spam protection` option should be toggled on by default
+* WPForms own `Enable anti-spam protection` option should be toggled on by default
+* Note that anti-spam honeypot was included for any forms created prior to our 1.6.2 release. However, newer forms will only have the anti-spam protection option.
 
 ### [CAPTCHA option](https://wpforms.com/docs/setup-captcha-wpforms/)
 
