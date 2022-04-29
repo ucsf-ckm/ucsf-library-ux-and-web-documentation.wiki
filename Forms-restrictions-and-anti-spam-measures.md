@@ -19,7 +19,7 @@ WPForms own `Enable anti-spam protection` option should be toggled on by default
 1. Then go back to the WordPress dashboard > WPForms > Settings > reCAPTCHA and enter the key
 1. Once reCAPTCHA is activated (previous step) it must be toggled on for each form. Go to Settings > General and check Enable anti-spam honeypot and Enable Google Checkbox v2 reCAPTCHA
 
-![captcha settings](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/wpforms-captcha.png)
+![captcha settings](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/wpforms-spam-options.png)
 
 ## Forms restrict email domain
 
