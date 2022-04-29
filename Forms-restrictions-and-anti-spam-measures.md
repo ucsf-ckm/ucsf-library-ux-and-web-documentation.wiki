@@ -12,7 +12,7 @@
 
 1. First, generate a reCAPTCHA key in Google. See [plugin documentation](https://wpforms.com/docs/setup-captcha-wpforms/) for all details.
 1. Then go back to the WordPress dashboard > WPForms > Settings > reCAPTCHA and enter the key
-1. For each form, go to Settings > General and check Enable anti-spam honeypot and Enable Google Checkbox v2 reCAPTCHA
+1. Once reCAPTCHA is activated (previous step) for each form, go to Settings > General and check Enable anti-spam honeypot and Enable Google Checkbox v2 reCAPTCHA
 
 ![captcha settings](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/wpforms-captcha.png)
 
