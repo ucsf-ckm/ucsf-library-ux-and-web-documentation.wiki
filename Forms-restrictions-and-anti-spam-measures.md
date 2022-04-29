@@ -13,7 +13,7 @@
 ### [Anti-spam protection option](https://wpforms.com/docs/how-to-prevent-spam-in-wpforms/#anti-spam)
 WPForms own `Enable anti-spam protection` option should be toggled on by default
 
-### [CAPTCHA option]https://wpforms.com/docs/setup-captcha-wpforms/(
+### [CAPTCHA option](https://wpforms.com/docs/setup-captcha-wpforms/)
 
 1. First, generate a reCAPTCHA key in Google. See [plugin documentation](https://wpforms.com/docs/setup-captcha-wpforms/) for all details.
 1. Then go back to the WordPress dashboard > WPForms > Settings > reCAPTCHA and enter the key
