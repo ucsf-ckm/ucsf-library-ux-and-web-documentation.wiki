@@ -13,8 +13,11 @@
 ### [Anti-spam protection option](https://wpforms.com/docs/how-to-prevent-spam-in-wpforms/#anti-spam)
 * WPForms own `Enable anti-spam protection` option should be toggled on by default
 * Note that anti-spam honeypot was included for any forms created prior to the 1.6.2 release. However, newer forms will only have the anti-spam protection option.
+* As of May 2022, enabled WPForms spam protection on all forms and turned off the obsolete honeypot setting on older forms.
 
 ### [CAPTCHA option](https://wpforms.com/docs/setup-captcha-wpforms/)
+
+_**Currently not enabled due to accessibility issues**_
 
 1. First, generate a reCAPTCHA key in Google. See [plugin documentation](https://wpforms.com/docs/setup-captcha-wpforms/) for all details.
 1. Then go back to the WordPress dashboard > WPForms > Settings > reCAPTCHA and enter the key
