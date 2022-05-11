@@ -15,7 +15,7 @@
 
 ### [CAPTCHA option](https://wpforms.com/docs/setup-captcha-wpforms/)
 
-_**Currently not enabled due to accessibility issues**_
+_**Currently applied to all forms, but need to review options due to accessibility issues**_
 
 1. First, generate a reCAPTCHA key in Google. See [plugin documentation](https://wpforms.com/docs/setup-captcha-wpforms/) for all details.
 1. Then go back to the WordPress dashboard > WPForms > Settings > reCAPTCHA and enter the key
