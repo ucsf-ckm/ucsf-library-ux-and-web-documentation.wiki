@@ -1,9 +1,9 @@
 ## Goal
 
-In order to share news posts in Instagram (as we do with Twitter and Facebook) we needed a way to include the link to each post.
+In order to share news posts in Instagram (as we do with Twitter and Facebook) we needed a way to include the link to each post, as well as be able to post from the web instead of a phone.
 
 ## Solution
-We have an account in Later.com (free level) that enables us to send readers to the link in our bio (the single URL allowed by Instagram). In turn, this allows us to share a URL with every post. 
+We have an account in Later.com (free level) that enables us to send readers to the link in our bio (the single URL allowed by Instagram). which allows us to share a URL with every post. 
 
 ## Steps
 All Instagram posts must be created through Later
