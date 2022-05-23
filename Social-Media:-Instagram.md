@@ -1,16 +1,15 @@
 ## Goal
 
-In order to share news posts in Instagram (as we do with Twitter and Facebook) we needed a way to include the link to each post, as well as be able to post from the web instead of a phone.
+Share news posts in Instagram including the link to each post. This cannot be automated through WordPress as with Twitter and Facebook.
 
 ## Solution
-We have an account in Later.com (free level) that enables us to send readers to the link in our bio (the single URL allowed by Instagram). which allows us to share a URL with every post. 
+- As of May 2022, we can now post to Instagram through the web instead of mobile device, so we no longer need a third party solution (like Later.com).
+- We have a link in our bio (the single URL allowed by Instagram) which allows us to share a URL with every post. That page is https://www.library.ucsf.edu/linkinbio. 
 
 ## Steps
-All Instagram posts must be created through Later
-1. Upload an image for the post
-2. Add the post caption
-3. Click Saved Captions and add the reminder about visiting the link in bio
-4. Paste the URL associated with the post
-5. Click Save to autopost or set a time.
+1. log into Instagram
+1. create a new post
+1. add at least one image, usually the featured image from the news post
+1. for the caption, use the news post title plus this text: `--> Visit link in bio to read more`
+1. under Accessibility, add alt text for the image before posting
 
-![Later](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/Later.png) 
