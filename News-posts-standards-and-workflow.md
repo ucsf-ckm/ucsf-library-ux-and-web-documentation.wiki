@@ -85,7 +85,7 @@ Now that you have your images ready, it's **time to write** the actual news post
 
 1. Create a **new post** and give it a title
 1. Add a primary **category** from those in the pre-determined list
-1. Add optional **tags** if you want to include some really specific keywords. If post will be shared to Instagram, be sure to include the tag: linkinbio
+1. Add optional **tags** if you want to include some really specific keywords. If post will be shared to Instagram, be sure to include the tag: `linkinbio`
 1. Set a **featured image**
 1. Save as **Draft** in the upper right
 
