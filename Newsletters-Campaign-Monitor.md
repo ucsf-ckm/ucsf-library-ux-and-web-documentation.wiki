@@ -37,10 +37,16 @@ See [RSS feeds for newsletters](https://github.com/ucsf-ckm/ucsf-library-ux-and-
 
 ![create](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/create-campaign.png)
 
-1. Name campaign using date convention: **2021 Sept Makers Lab**
-1. Subject line: **What's new in Data Science**
-1. Preheader text: optional
-1. Who sending: varies and must paste in each time. Choices don't save in a dropdown
+Name campaign using date convention: **2021 Sept Makers Lab**
+
+![name](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/name-campaign.png)
+
+Subject line: **What's new in Data Science**
+Preheader text: optional
+From and Who: varies and must paste in each time. Choices don't save in a dropdown
+
+![name](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/info-campaign.png)
+
 
 ```
 campaign name: 2022 Feb Literature and Research
