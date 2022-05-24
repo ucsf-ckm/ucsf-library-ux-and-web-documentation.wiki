@@ -37,17 +37,18 @@ See [RSS feeds for newsletters](https://github.com/ucsf-ckm/ucsf-library-ux-and-
 
 ![create](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/create-campaign.png)
 
-Name campaign using date convention: **2021 Sept Makers Lab**
+* Name campaign using date convention: **2021 Sept Makers Lab**
 
 ![name](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/name-campaign.png)
 
-Subject line: **What's new in Data Science**
-Preheader text: optional
-From and Who: varies and must paste in each time. Choices don't save in a dropdown
+* Subject line: **What's new in Data Science**
+* Preheader text: optional
+* From and To: varies and must set each time. Choices don't save in a dropdown.
+* Select Recipients and choose the correct mailing list
 
 ![name](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/info-campaign.png)
 
-
+### Outline of information for each newsletter
 ```
 campaign name: 2022 Feb Literature and Research
 subject line: What's new in Literature and Research 
@@ -81,24 +82,17 @@ email: Polina.Ilieva
 
 ```
 
-![define](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/define-campaign.png)
-
-
 NEXT<br>
 Edit the template to populate with current content
 1. Add optimized images with links and alt text
-1. Add highlights to the Recent news section
+1. Copy the right range of events from the RSS tool and paste into the Recent news section
 1. Copy the right range of events from the RSS tool and paste into the Upcoming Events section
 1. Preview and check links and layout
-1. Review and Test > send a test email (first to self and then to the newsletter owner when warranted)
+1. Review and Test > send a test email (first to self and then to the newsletter owner in the case of Makers Lab - Dylan and Data Science - Ariel)
 
 READY<br>
-Send it out!
 
-1. View campaign drafts and open this one to edit
-1. Save and Next
-1. Choose the mailing list and Next
-1. Schedule delivery (send now or schedule)
+Schedule delivery (send now or schedule)
 
 ### social media posting
 - Mailchimp had automated posting, but with CM it's all manual
