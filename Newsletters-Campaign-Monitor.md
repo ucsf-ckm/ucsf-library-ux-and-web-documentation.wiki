@@ -42,7 +42,6 @@ See [RSS feeds for newsletters](https://github.com/ucsf-ckm/ucsf-library-ux-and-
 ![name](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/name-campaign.png)
 
 * Subject line: **What's new in Data Science**
-* Preheader text: optional
 * From and To: varies and must set each time. Choices don't save in a dropdown.
 * Select Recipients and choose the correct mailing list
 
