@@ -102,7 +102,7 @@ Now that you have your images ready, it's **time to write** the actual news post
 
 Try running your content through the [Hemingway Editor](http://www.hemingwayapp.com/) first to get suggestions for simplification and clarity.
 
-For trouble-free formatting, add **links** and **headings** once your text is actually in the WordPress post editing area. That is, if you are writing somewhere else and pasting into WordPress, plain text is best.
+For trouble-free formatting, add **links** and **headings** once your text is actually in the WordPress post editing area. That is, if you are writing somewhere else and pasting into WordPress, plain text is best. As of 2022, pasting from Microsoft Word works pretty well but pasting from UCSF Box brings in a bunch of junk and should be avoided.  
 
 ---
 
