@@ -49,9 +49,9 @@ See [RSS feeds for newsletters](https://github.com/ucsf-ckm/ucsf-library-ux-and-
 
 ### Outline of information for each newsletter
 ```
-campaign name: 2022 Feb Literature and Research
-subject line: What's new in Literature and Research 
-from: UCSF Library Literature and Research
+campaign name: 2022 Feb Education and Research
+subject line: What's new in Education and Research 
+from: UCSF Library Education and Research
 email: librarynews
 
 campaign name: Campaign name: 2022 Feb Makers Lab
