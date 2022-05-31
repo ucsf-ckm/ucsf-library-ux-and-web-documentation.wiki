@@ -48,6 +48,8 @@ See [RSS feeds for newsletters](https://github.com/ucsf-ckm/ucsf-library-ux-and-
 ![name](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/info-campaign.png)
 
 ### Outline of information for each newsletter
+
+Date needs to be updated each month, but the rest of the information is the same each time.
 ```
 campaign name: 2022 Feb Education and Research
 subject line: What's new in Education and Research 
