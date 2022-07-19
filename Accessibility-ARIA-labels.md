@@ -24,6 +24,10 @@ To add such a label
 - _the method adding the attribute to Advanced tab for whole widget (instead of the link) does not pass the Siteimprove accessibility check_
 - _you cannot add a custom attribute to a link created within a Text Editor widget. Custom attributes are only available for widgets that specifically have a link field._
 
+**Notes as of July 2022**
+- Siteimprove now says: Visible label and accessible name do not match
+- that means it doesn't like a button having basic text and the aria being more descriptive
+
 
 ### Helpful Elementor references
 - [Custom Attributes](https://elementor.com/help/custom-attributes-pro/)
