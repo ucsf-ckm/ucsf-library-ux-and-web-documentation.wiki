@@ -1,4 +1,17 @@
-**We are using Springshare's LibCal to allow users to book consultations directly with selected staff experts. This saves a lot time and back-and-forth emailing for both users and staff.** 
+
+## Why use a booking system?
+
+* LibCal allows users to book consultations directly with experts during times allotted by the staff member
+* Provides a uniform experience for users, so they don't have to navigate a different approach when contacting someone new
+* Saves a lot time and back-and-forth emailing for both users and staff
+* A LibCal admin can see and respond to request in an emergency if the staff member is unavailable
+
+### Why not email?
+
+* Dead end for users if staff member is out
+* Requires waiting for a response and multiple interactions — does not respect the time of the user or staff member
+* Exposing email addresses (rather than using a form) is a magnet for spam
+
 
 ## LibCal default approach
 The default approach requires linking to a separate page in LibCal. 
