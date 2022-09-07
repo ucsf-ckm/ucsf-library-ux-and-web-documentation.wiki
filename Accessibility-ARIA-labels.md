@@ -1,6 +1,6 @@
 ## ARIA - Accessible Rich Internet Applications
 - [ARIA](https://webaim.org/techniques/aria/) can enhance accessibility in ways that plain HTML cannot 
-- It can be extra complicated if you're not coding your whole site by hand (e.g. using a CMS like Drupal or WordPress, using plugings like Elementor, etc.) because you will need to determine if/how ARIA roles, properties, and states can be used
+- It can be extra complicated if you're not coding your whole site by hand (e.g. using a CMS like Drupal or WordPress, using plugins like Elementor, etc.) because you will need to determine if/how ARIA roles, properties, and states can be used
 
 ### Adding a label for screen readers
 
