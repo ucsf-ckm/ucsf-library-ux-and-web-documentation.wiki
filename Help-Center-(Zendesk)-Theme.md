@@ -79,23 +79,6 @@ Then edit the CSS to make everything fit without wrapping
 }
 ```
 
-Edit help ratings on **article_page.hbs**
-Comment out the thumbs up/down rating in the footer area. Not that helpful, and it causes accessibility problems.
-
-```
-<!-- <div class="article-vote">
-              <span
-class="article-vote-question">Was this topic helpful?</span>
-              <div class="article-vote-controls">
-                {{vote 'up' class='fa fa-thumbs-up article-vote-controls__item article-vote-controls__item--up' selected_class='article-vote-controls__item--voted' role='button'}}
-                {{vote 'down' class='fa fa-thumbs-down article-vote-controls__item article-vote-controls__item--down' selected_class='article-vote-controls__item--voted' role='button'}}
-              </div>
-              <small class="article-vote-count">
-                {{vote 'label' class='article-vote-label'}}
-              </small>
-            </div>-->
-```
-
 #### Promoted Articles (popular topics?)
 Edit theme file **home_page.hbs**Add background to set them apart. Added this code above other related in the CSS file.
 
