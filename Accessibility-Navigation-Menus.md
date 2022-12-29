@@ -6,7 +6,7 @@ Siteimprove was still dinging our accessibility compliance due to links being re
 
 ## Solution
 
-This has been fixed by adding a title attribute that is slightly different from the navigation label.
+This has been fixed by adding a title attribute that is slightly different from the navigation label and then using a PHP Snippet to copy that title attribute to an aria-label attribute.
 
 This must be done for each menu item under Dashboard > Appearance > Menus
 
