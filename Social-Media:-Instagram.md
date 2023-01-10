@@ -1,6 +1,6 @@
 ## Goal
 
-Share news posts in Instagram including the link to each post. This cannot be automated through WordPress as with Twitter and Facebook.
+**Share news posts in Instagram** including the link to each post. This cannot be automated through WordPress as with Twitter and Facebook.
 
 ## Solution
 - As of May 2022, we can now post to Instagram through the web instead of mobile device, so we no longer need a third party solution (like Later.com).
