@@ -15,13 +15,32 @@
 
 ### [CAPTCHA option](https://wpforms.com/docs/setup-captcha-wpforms/)
 
-_**Currently applied to all forms, but need to review options due to accessibility issues**_
-
 1. First, generate a reCAPTCHA key in Google. See [plugin documentation](https://wpforms.com/docs/setup-captcha-wpforms/) for all details.
-1. Then go back to the WordPress dashboard > WPForms > Settings > reCAPTCHA and enter the key
-1. Once reCAPTCHA is activated (previous step) it must be toggled on for each form. Go to Settings > General and check Enable anti-spam and Enable Google Checkbox v2 reCAPTCHA
+1. Then go back to the WordPress dashboard > WPForms > Settings > reCAPTCHA and enter the key.
+1. Once reCAPTCHA is activated (previous step) it must be toggled on for each form. Go to Settings > General and check Enable anti-spam and Invisible reCAPTCHA v2.
 
 ![captcha settings](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/wpforms-spam-options.png)
+
+We've added CSS to the Simple CSS stylesheet to hide the reCAPTCHA badge:
+
+```css
+/* Hide reCAPTCHA badge. Ref: https://developers.google.com/recaptcha/docs/faq#id-like-to-hide-the-recaptcha-badge.-what-is-allowed */
+div.wpforms-container-full .wpforms-form .grecaptcha-badge,
+div.wpforms-container-full .wpforms-form .grecaptcha-badge * {
+    visibility: hidden;
+}
+.grecaptcha-fineprint {
+    font-size: small;
+}
+```
+
+According to [Google's documentation](https://developers.google.com/recaptcha/docs/faq#id-like-to-hide-the-recaptcha-badge.-what-is-allowed), this is permissible if you add text to the form, which we have done below each form:
+
+```html
+<span class="grecaptcha-fineprint">This site is protected by reCAPTCHA and the Google
+    <a href="https://policies.google.com/privacy">Privacy Policy</a> and
+    <a href="https://policies.google.com/terms">Terms of Service</a> apply.</span>
+```
 
 ## Forms restrict email domain
 
