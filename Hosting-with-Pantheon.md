@@ -28,3 +28,5 @@ see [code vs content](https://pantheon.io/docs/pantheon-workflow#content)
 
 ### Pantheon dashboard
 - Code updates must be done in the **Dev** environment. This includes core, theme, and plugin updates. It does **not** include CSS changes, code snippets in the Snippets plugin, etc. 
+
+### SFTP or Git
