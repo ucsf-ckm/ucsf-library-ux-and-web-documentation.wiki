@@ -21,12 +21,12 @@ see [code vs content](https://pantheon.io/docs/pantheon-workflow#content)
 - Deploying code from Test to Live will immediately update your public website
 
 ## Workflow
-
 ### WordPress dashboard
-- Most day-to-day edits will be done via WordPress login in the **Live** environment. That includes all news posts, page content edits, etc.
-- custom CSS changes can be done via the Simple CSS plugin
-
+- Most day-to-day edits will be done via WordPress login in the Live environment. That includes all news posts, page content edits, etc.
+custom CSS changes can be done via the Simple CSS plugin
 ### Pantheon dashboard
-- Code updates must be done in the **Dev** environment. This includes core, theme, and plugin updates. It does **not** include CSS changes, code snippets in the Snippets plugin, etc. 
+- Code updates must be done in the Dev environment. This includes core, theme, and plugin updates. It does not include CSS changes, code snippets in the Snippets plugin, etc.
+#### Autopilot
+Autopilot automatically detects and applies CMS updates, including modules, plugins, and themes. Visual regression testing (VRT) checks for errors before deploying to your chosen environment.
 
 ### SFTP or Git
