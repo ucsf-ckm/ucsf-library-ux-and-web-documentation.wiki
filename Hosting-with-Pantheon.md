@@ -56,8 +56,8 @@ TBD
 
 ## Key Pantheon documentations
 - [Using WordPress with Pantheon](https://pantheon.io/docs/develop-wordpress)
-- []()
-- []()
-- []()
-- []()
+- [Use the Pantheon WebOps Workflow](https://pantheon.io/docs/pantheon-workflow#commit-code-in-dev)
+- [Install Plugins](https://pantheon.io/docs/guides/wordpress-git/plugins/)
+- [Develop](https://pantheon.io/docs/develop)
+- [Keep Your Sites Up-To-Date Automatically](https://dashboard.pantheon.io/workspace/12cdc6fd-bdc3-4708-b1f5-e74725902744/autopilot/splash)
 
