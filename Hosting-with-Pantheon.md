@@ -54,7 +54,7 @@ Plugin maintenance:
 ## Using Autopilot
 TBD
 
-## Key Pantheon documentations
+## Key Pantheon support documentation
 - [Using WordPress with Pantheon](https://pantheon.io/docs/develop-wordpress)
 - [Use the Pantheon WebOps Workflow](https://pantheon.io/docs/pantheon-workflow#commit-code-in-dev)
 - [Install Plugins](https://pantheon.io/docs/guides/wordpress-git/plugins/)
