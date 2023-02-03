@@ -20,13 +20,36 @@ see [code vs content](https://pantheon.io/docs/pantheon-workflow#content)
 [Deploy Code to Live](https://pantheon.io/docs/pantheon-workflow#deploy-code-to-live).
 - Deploying code from Test to Live will immediately update your public website
 
-## Workflow
+## Workflow methods
 ### WordPress dashboard
 - Most day-to-day edits will be done via WordPress login in the Live environment. That includes all news posts, page content edits, etc.
-custom CSS changes can be done via the Simple CSS plugin
+Custom CSS changes can be done here via the Simple CSS plugin.
 ### Pantheon dashboard
 - Code updates must be done in the Dev environment. This includes core, theme, and plugin updates. It does not include CSS changes, code snippets in the Snippets plugin, etc.
 #### Autopilot
 Autopilot automatically detects and applies CMS updates, including modules, plugins, and themes. Visual regression testing (VRT) checks for errors before deploying to your chosen environment.
 
 ### SFTP or Git
+- changes can also be done via Git, but switch back to SFTP to do app updates
+
+### Multidev
+- how should this be used?
+
+## Updating core and plugins manually
+- WordPress core: Pantheon Dev tab for `There are no updates
+This site is running the latest version of WordPress. When updates are available, they will appear here.`
+- Plugins: Pantheon dashboard for ucsf-library > Dev tab > Site Admin to get to WP dashboard and check updates. Once some are updated, return to Pantheon dashboard and write a good commit comment with list of plugins
+```
+Plugin maintenance:
+- Delete WP Migrate Lite
+- Delete Yoast Test Helper
+- Update Yoast SEO
+- Update Auto Image Attributes From Filename With Bulk Updater
+- Update Disable Comments
+- Update Relevanssi
+```
+- Go to Test tab and deploy what you just pushed including the same commit message. Do any testing before deploying on Live.
+- Go to Live tab and deploy what you just pushed, and it will push only the code to the live site. Same commit message.
+
+## Using Autopilot
+TBD
