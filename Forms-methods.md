@@ -25,7 +25,7 @@ We have a few different types of forms on the main library website.
 ## Single area contact form
 * When a user is already on a page in a specific area, the Contact us link provides a more focused form (fields vary)
 * We create these forms using the plugin WPForms Plus and insert individual forms into our pages with the Elementor Pro widget: WPForms
-* Form submissions usually notify a Zendesk email address that opens a ticket for a specific Zendesk group. In a few exceptions, notifications are just sent to an @ucsf.edu address.
+* Form submissions usually notify a Zendesk email address that opens a ticket for a specific Zendesk group. In a few exceptions, notifications were just sent to an @ucsf.edu address, but that no longer works after campus increased email security.
 
 ![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/tech-form.png) 
 
