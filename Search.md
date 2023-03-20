@@ -22,7 +22,7 @@ A css class _help-center-results_ is also added along with some styling in the c
 ## Unifying all searches
 
 ### Goal
-Make search options and the results even more consolidated and intuitive for the user. 
+Make search options and the results even more consolidated and intuitive for the user. _**Still TBD**_.
 
 On the home page, the primary search is for library materials and gets passed through to the discovery layer. We'd like to  make this a dual search area instead, with one input for Primo VE search and the other for Services and Support. _**This is the rough concept, but it won't be fully developed until after UC Library search launches**._
 
