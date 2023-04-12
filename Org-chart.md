@@ -8,6 +8,8 @@ Published those components to a team library (requires prof team) to make them u
 - min 1:30 shows how to publish a new library
 - min 2:25 when you create a new document, choose which libraries to turn on, those components then become available in that doc
 
+![figma libraries](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/figma-libraries.png)
+
 ### Colors
 Learning #14828C
 
@@ -25,16 +27,21 @@ The actual chart is built in FigJam using its chart connectors with the componen
 ## How to use
 - Add components as needed to build out the org chart in FigJam following steps at [[Use stickers and libraries in FigJam](https://help.figma.com/hc/en-us/articles/1500004290841)](https://help.figma.com/hc/en-us/articles/1500004290841)
 - Replace text with actual names and titles to each component added to page
+![figjam more](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/figjam-more.png)
 
 ### Making changes
 - If any changes need to be made in future to the color, size, font, etc. it can be done in the library within Figma
 - Must then republish the change
 - Go back to the org chart in FigJam and update and the changes will sync!
+![figjam component update](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/figjam-component-update.png)
+
 
 ### Save as PDF
 - In Figjam, Main Menu > File > Export as…
 - That PDF is uploaded to the WordPress media library and linked from the [staff directory page](https://www.library.ucsf.edu/about/staff/)
 
 ### Accessibility
+
+Steps TBD...
 
 
