@@ -42,7 +42,7 @@ The actual chart is built in FigJam using its chart connectors with the componen
 
 ### Accessibility
 
-Use Acrobat Pro to fix for basic accessibility.
+Use Acrobat Pro to [fix for basic accessibility](https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html?trackingid=KACNN#PrimeLang).
 
 #### Add title
 Choose File > Properties > Description
