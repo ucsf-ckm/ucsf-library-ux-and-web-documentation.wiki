@@ -42,6 +42,16 @@ The actual chart is built in FigJam using its chart connectors with the componen
 
 ### Accessibility
 
-Steps TBD...
+Use Acrobat Pro to fix for basic accessibility.
+
+#### Add title
+Choose File > Properties > Description
+Enter a title
+
+#### Set language
+Choose File > Properties > Advanced and then select a language from the drop-down list in the Reading Options section.
+
+#### Set alt text
+Choose set alternate text from the Accessibility sidebar
 
 
