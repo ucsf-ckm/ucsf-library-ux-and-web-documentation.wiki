@@ -21,12 +21,13 @@ Marketing #0F388A
 
 Administration #6C247C
 
-### Chart
-The actual chart is built in FigJam using its chart connectors with the components
+### The org chart
+The actual chart is built in FigJam using its chart connectors with the Figma components
 
 ## How to use
 - Add components as needed to build out the org chart in FigJam following steps at [[Use stickers and libraries in FigJam](https://help.figma.com/hc/en-us/articles/1500004290841)](https://help.figma.com/hc/en-us/articles/1500004290841)
 - Replace text with actual names and titles to each component added to page
+- NOTE: drag from the library each time -- don't drag in just one and duplicate
 ![figjam more](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/figjam-more.png)
 
 ### Making changes
@@ -38,7 +39,7 @@ The actual chart is built in FigJam using its chart connectors with the componen
 
 ### Save as PDF
 - In Figjam, Main Menu > File > Export as…
-- That PDF is uploaded to the WordPress media library and linked from the [staff directory page](https://www.library.ucsf.edu/about/staff/)
+- That PDF will be uploaded to the WordPress media library and linked from the [staff directory page](https://www.library.ucsf.edu/about/staff/) once it has been corrected for basic accessibility.
 
 ### Accessibility
 
