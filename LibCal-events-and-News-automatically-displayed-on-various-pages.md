@@ -1,4 +1,6 @@
-Library events are scheduled using the LibCal platform and assigned a category. By generating a code snippet in LibCal, we can embed upcoming events on various web pages.
+## How the display is filtered
+* Library events are scheduled using the LibCal platform and assigned a category. By generating a code snippet from LibCal based on the category, we can embed upcoming events on various web pages.
+* News posts also have a category, and filtered posts can be embedded on various pages based on that category.
 
 ## Home page
 A set number of upcoming events across all categories are displayed.
@@ -15,6 +17,7 @@ A set number of upcoming events across all categories are displayed.
 | Bioinformatics and Statistics                                                                    | Data Science Initiative                                                    | Data Science Initiative                                |                                                                    |
 | [The Makers Lab at UCSF](https://www.library.ucsf.edu/use/makerslab/)                            | Makers Lab + Artist in Residence                                           | Makers Lab *and* Artist in Residence                   |                                                                    |
 | [Research at ZSFG](https://www.library.ucsf.edu/zsfg/)                                           | Education and Research + Data Science Initiative + Scholarly Communication | ZSFG                                                   | Jill works with other instructors to add “ZSFG" to relevant events |
+| Benioff Children’s Hospital Medical Library | Education and Research | Education and Research |  |
 | [Scholarly Communication](https://www.library.ucsf.edu/ask-an-expert/scholarly-communication/)   | Scholarly Communication                                                    | none                                                   |                                                                    |
 | Getting Published                                                                                | Scholarly Communication                                                    | none                                                   |                                                                    |
 | Research Impact Evaluation                                                                       | Scholarly Communication                                                    | none                                                   |                                                                    |
