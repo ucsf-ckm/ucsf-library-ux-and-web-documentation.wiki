@@ -12,7 +12,7 @@ To make an alert appear at the top of the page, an Amin adds a snippet to **Appe
 * More than one hook can be in a section, but they must all be enabled or disabled at the same time. 
 
 
-![hooks](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/HEAD/images/hooks.png)
+![hooks](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/HEAD/images/alert-hook.png)
 
 
 ## Examples
