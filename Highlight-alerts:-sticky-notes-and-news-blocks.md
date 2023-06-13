@@ -34,3 +34,9 @@ Once the template has been inserted, **edit the text** using the **pane on the l
 ![editing](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/sticky-note-alert.png)
 
 Don't forget to save your changes by clicking **Update** at the bottom of the left editing panel.
+
+## News post
+
+Sometimes there is an update or other reason why a news post needs a highlight alert added to the top. Formatting is a simple paragraph with a standard background color, as indicated in the screenshot. 
+
+![news alert](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/news-highlight-alert.png)
