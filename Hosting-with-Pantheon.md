@@ -38,7 +38,8 @@ Autopilot automatically detects and applies CMS updates, including modules, plug
 ## Updating core and plugins manually
 - WordPress core: Pantheon Dev tab for `There are no updates
 This site is running the latest version of WordPress. When updates are available, they will appear here.`
-- Plugins: Pantheon dashboard for ucsf-library > Dev tab > Site Admin to get to WP dashboard and check updates. Once some are updated, return to Pantheon dashboard and write a good commit comment with list of plugins
+- Plugins: Pantheon dashboard for ucsf-library > Dev tab > Site Admin to get to WP dashboard and check updates. Once some are updated, return to Pantheon dashboard and write a good commit comment with list of plugins.
+
 ```
 Plugin maintenance:
 - Delete WP Migrate Lite
@@ -48,6 +49,14 @@ Plugin maintenance:
 - Update Disable Comments
 - Update Relevanssi
 ```
+
+- For some plugins and our theme, we float patches for accessibility fixes. If you've updated an item below, use the git command line to cherry-pick the relevant patch (`git checkout master && git pull && git cherry-pick <hash value from below>`), and then push the change to Pantheon (`git push`).
+
+  - **Elementor**: 74e7062e1d0a817c255f72925c72839332be38e9 and b6dd4133462c3ecf13c1c6e4edea240b98830e8c
+  - **Elementor Pro**: fefea1fd1532feeb4e09ad25583854ee48935906
+  - **Generate Press**: 8333300fadbc33920ee85865d77b423c9e4d6e74
+  - **WPForms**: 669dfdb93a8105d7dc3d8b67d76a8a7e37ed084b
+
 - Go to Test tab and deploy what you just pushed including the same commit message. Do any testing before deploying on Live.
 - Go to Live tab and deploy what you just pushed, and it will push only the code to the live site. Same commit message.
 
