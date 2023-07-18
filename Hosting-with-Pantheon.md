@@ -55,7 +55,7 @@ Plugin maintenance:
   - **Elementor**: 74e7062e1d0a817c255f72925c72839332be38e9 and b6dd4133462c3ecf13c1c6e4edea240b98830e8c
   - **Elementor Pro**: fefea1fd1532feeb4e09ad25583854ee48935906 and 94ee29acefce5c8691fd0b7c5421377ebe12443f
   - **GeneratePress**: 8333300fadbc33920ee85865d77b423c9e4d6e74
-  - **WPForms**: 669dfdb93a8105d7dc3d8b67d76a8a7e37ed084b
+  - **WPForms**: 669dfdb93a8105d7dc3d8b67d76a8a7e37ed084b and b1f3b8db4a2be2a488b04093e99ee040cea7b74a
 
 - Go to Test tab and deploy what you just pushed including the same commit message. Do any testing before deploying on Live.
 - Go to Live tab and deploy what you just pushed, and it will push only the code to the live site. Same commit message.
