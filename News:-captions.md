@@ -19,7 +19,7 @@ Since the short code blocks don’t have caption fields, this is an alternate so
 ![faux captions](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/faux-caption.png)
 
 ## Other pages on the library site rarely use captions. 
-It should be notes that those pages are layed out using the Elementor Pro page builder plugin and captions can be added under:
+Note that these pages are built using the Elementor Pro page builder plugin and captions can be added under:
 - individual images
 - individual images that are part of a gallery (no overlay)
 
