@@ -5,10 +5,12 @@ Captions in news posts can be added under:
 - individual images that are part of a gallery
 - under an entire gallery
 
-All captions
+The example post [Saffron, Saint of Spices by Pantea Karimi 2021 Artist in Residence](https://www.library.ucsf.edu/news/saffron-saint-of-spices-by-pantea-karimi-2021-artist-in-residence/) shows all three.
+
+## All captions
 - slightly smaller than body text
 - centered
-- overlaid in the case of images that are part of a gallery 
+- overlaid when images are part of a gallery and have individual captions
 
 ![captions](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/captions-in-news)
 
