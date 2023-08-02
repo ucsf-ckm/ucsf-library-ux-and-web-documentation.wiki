@@ -11,5 +11,5 @@ A Give link similar to https://websites.ucsf.edu/blog/new-global-navigation-site
 
 
 ## Styling
-There is a section in our custom style sheet Dashboard > Appearance > Simple CSS under `<!-- UCSF and Library headers -->`
+There is a section in our custom style sheet Dashboard > Appearance > Simple CSS under `<!--+UCSF banner -->`
 
