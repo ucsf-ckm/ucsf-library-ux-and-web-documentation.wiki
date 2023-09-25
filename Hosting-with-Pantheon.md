@@ -53,7 +53,7 @@ Plugin maintenance:
 - For some plugins and our theme, we float patches for accessibility fixes. If you've updated an item below, use the git command line to cherry-pick the relevant patch (`git checkout master && git pull && git cherry-pick <hash value from below>`), and then push the change to Pantheon (`git push`).
 
   - **Elementor**: 74e7062e1d0a817c255f72925c72839332be38e9 and 0a9a33b39f38ff987a81e4bb72be2fd105e9c1a5
-  - **Elementor Pro**: 94ee29acefce5c8691fd0b7c5421377ebe12443f (tentatively fefea1fd1532feeb4e09ad25583854ee48935906 isn't needed anymore)
+  - **Elementor Pro**: 94ee29acefce5c8691fd0b7c5421377ebe12443f and b68927c7a647b75ab366a3a799a0749b88e97c4f
   - **GeneratePress**: 8333300fadbc33920ee85865d77b423c9e4d6e74
   - **WPForms**: 669dfdb93a8105d7dc3d8b67d76a8a7e37ed084b, b1f3b8db4a2be2a488b04093e99ee040cea7b74a, and 763d41002730caaef62269d66325698470aec7e8
 
