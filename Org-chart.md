@@ -43,6 +43,8 @@ The actual chart is built in FigJam using its chart connectors with the Figma co
 
 ### Accessibility
 
+**NOTE: These steps are probably not complete -- the process is confusing, and an org chart is fundamentally challenging.**
+
 Use Acrobat Pro to [fix for basic accessibility](https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html?trackingid=KACNN#PrimeLang) and [use tags to add an H1](https://helpx.adobe.com/acrobat/using/editing-document-structure-content-tags.html)
 
 #### Add title
