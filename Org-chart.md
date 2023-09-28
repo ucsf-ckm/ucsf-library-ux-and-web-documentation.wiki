@@ -39,23 +39,24 @@ The actual chart is built in FigJam using its chart connectors with the Figma co
 
 ### Save as PDF
 - In Figjam, Main Menu > File > Export as…
-- That PDF will be uploaded to [UCSF Box](https://ucsf.app.box.com/file/1266540419052?s=y0s8inic94yjracvfmw2e5k9zmoo3im1) and linked from the [staff directory page](https://www.library.ucsf.edu/about/staff/) once it has been corrected for basic accessibility.
+- **After** making accessibility fixes, that PDF will be uploaded to [UCSF Box](https://ucsf.app.box.com/file/1266540419052?s=y0s8inic94yjracvfmw2e5k9zmoo3im1) and linked from the [staff directory page](https://www.library.ucsf.edu/about/staff/).
 
 ### Accessibility
 
 Use Acrobat Pro to [fix for basic accessibility](https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html?trackingid=KACNN#PrimeLang) and [use tags to add an H1](https://helpx.adobe.com/acrobat/using/editing-document-structure-content-tags.html)
 
 #### Add title
-Choose File > Properties > Description
-Enter a title
-
-#### Add H1 to structure
-- Choose View > Show/Hide > Navigation Panels > Tags
-- Right-click on Tags and choose New Tag
-- Choose Type: Heading Level 1 and add the title
+- file > Document Properties > Description tab > Title field (e.g. UCSF Library Staff Organizational Chart)
+- Initial View tab > Window Options > Show > Document title
+- OK to save
 
 #### Set language
 Choose File > Properties > Advanced and then select a language from the drop-down list in the Reading Options section.
+
+#### Add H1 to structure
+- Choose View > Show/Hide > Side Panels > Accessibility Tags
+- Right-click on Tags and choose New Tag
+- Choose Type: Heading Level 1 and add the title
 
 #### Set alt text
 Choose set alternate text from the Accessibility sidebar
