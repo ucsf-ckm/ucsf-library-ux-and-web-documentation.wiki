@@ -39,7 +39,7 @@ The actual chart is built in FigJam using its chart connectors with the Figma co
 
 ### Save as PDF
 - In Figjam, Main Menu > File > Export as…
-- That PDF will be uploaded to the WordPress media library and linked from the [staff directory page](https://www.library.ucsf.edu/about/staff/) once it has been corrected for basic accessibility.
+- That PDF will be uploaded to [UCSF Box](https://ucsf.app.box.com/file/1266540419052?s=y0s8inic94yjracvfmw2e5k9zmoo3im1) and linked from the [staff directory page](https://www.library.ucsf.edu/about/staff/) once it has been corrected for basic accessibility.
 
 ### Accessibility
 
