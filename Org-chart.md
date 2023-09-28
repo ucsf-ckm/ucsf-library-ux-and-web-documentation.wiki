@@ -43,27 +43,7 @@ The actual chart is built in FigJam using its chart connectors with the Figma co
 
 ### Accessibility
 
-**NOTE: These steps are probably not complete -- the process is confusing, and an org chart is fundamentally challenging.**
+An org chart PDF is fundamentally challenging to make accessible. Since this is primarily an internal document, we will not be spending time on creating an alternate text version of the whole thing or adding tags, etc. that don't truly make the document accessible anyway. 
 
-Use Acrobat Pro to [fix for basic accessibility](https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html?trackingid=KACNN#PrimeLang) and [use tags to add an H1](https://helpx.adobe.com/acrobat/using/editing-document-structure-content-tags.html)
-
-#### Add title
-- file > Document Properties > Description tab > Title field (e.g. UCSF Library Staff Organizational Chart)
-- Initial View tab > Window Options > Show > Document title
-- OK to save
-
-#### Set language
-Choose File > Properties > Advanced and then select a language from the drop-down list in the Reading Options section.
-
-#### Add H1 to structure
-- Choose View > Show/Hide > Side Panels > Accessibility Tags
-- Right-click on Tags and choose New Tag
-- Choose Type: Heading Level 1 and add the title
-
-#### Set alt text
-Choose set alternate text from the Accessibility sidebar
-
-#### Save
-File > Save as to make a new copy with the fixes
 
 
