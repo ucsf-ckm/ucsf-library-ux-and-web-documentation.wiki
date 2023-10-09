@@ -57,6 +57,8 @@ Plugin maintenance:
   - **GeneratePress**: 8333300fadbc33920ee85865d77b423c9e4d6e74
   - **WPForms**: 669dfdb93a8105d7dc3d8b67d76a8a7e37ed084b, b1f3b8db4a2be2a488b04093e99ee040cea7b74a, and 763d41002730caaef62269d66325698470aec7e8
 
+  - If you're unsure of the process for these kinds of patches, you can watch [a 4-minute video running through the process of updating plugins that require these kinds of patches](https://ucsfonline-my.sharepoint.com/:v:/g/personal/richard_trott_ucsf_edu/Efc8flVGwIVNtECC9qckEOIBCiAHJUP1ZZJapY4wXeCjEQ?e=ck4aE3)
+
 - Go to Test tab and deploy what you just pushed including the same commit message. Do any testing before deploying on Live.
 - Go to Live tab and deploy what you just pushed, and it will push only the code to the live site. Same commit message.
 
