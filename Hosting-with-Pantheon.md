@@ -25,7 +25,7 @@ see [code vs content](https://pantheon.io/docs/pantheon-workflow#content)
 - Most day-to-day edits will be done via WordPress login in the Live environment. That includes all news posts, page content edits, etc.
 Custom CSS changes can be done here via the Simple CSS plugin.
 ### Pantheon dashboard
-- Code updates must be done in the Dev environment. This includes core, theme, and plugin updates. It does not include CSS changes, code snippets in the Snippets plugin, etc.
+- Code updates must be done in the Dev environment. This includes core, theme, and plugin updates. It does not include CSS changes, code snippets in the Snippets plugin, etc. [Video](https://ucsfonline-my.sharepoint.com/:v:/g/personal/richard_trott_ucsf_edu/EX8F7V6Wf7hKuaaFrfM4kiYBaxth9Nbt-uXgg7x8Cjeysw?e=H61GCe)
 #### Autopilot
 Autopilot automatically detects and applies CMS updates, including modules, plugins, and themes. Visual regression testing (VRT) checks for errors before deploying to your chosen environment.
 
