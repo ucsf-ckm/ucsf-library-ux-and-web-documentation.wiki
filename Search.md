@@ -19,7 +19,11 @@ In order to flow results from the Zendesk Help Center into the same results page
 
 A css class _help-center-results_ is also added along with some styling in the custom css sheet
 
-## Unifying all searches
+## Integrating LibGuides results in site search (TBD)
+- Zach has documented [two ways to make LibGuides discoverable in UC Library Search](https://wiki.library.ucsf.edu/display/ULAP/LibGuides) in the UCSF Library Alma & Primo VE wiki space
+- TBD whether there's a good way to include LibGuides results in site search
+
+## Unifying all searches (TBD)
 
 ### Goal
 Make search options and the results even more consolidated and intuitive for the user. _**Still TBD**_.
