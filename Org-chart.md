@@ -41,7 +41,10 @@ The actual chart is built in FigJam using its chart connectors with the Figma co
 ### Save as PDF
 - In Figjam, Main Menu > File > Export as…
 - **Rename to ucsf-library-org-chart.pdf** so it will supercede the last version in [UCSF Box](https://ucsf.app.box.com/file/1266540419052?s=y0s8inic94yjracvfmw2e5k9zmoo3im1) That file is linked from the [staff directory page](https://www.library.ucsf.edu/about/staff/).
-- Final step is to upload the file to Box. Click the three dot and choose **Upload New Version**
+- Final step is to upload the file to Box. Click the three dots and choose **Upload New Version**
+
+![Box version](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/replace.png)
+
 
 ### Accessibility
 
