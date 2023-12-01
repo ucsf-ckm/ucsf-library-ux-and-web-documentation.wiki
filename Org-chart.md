@@ -35,11 +35,13 @@ The actual chart is built in FigJam using its chart connectors with the Figma co
 - Must then republish the change
 - Go back to the org chart in FigJam and update and the changes will sync!
 ![figjam component update](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/figjam-component-update.png)
+- update the text at the bottom to reflect the date of last revision
 
 
 ### Save as PDF
 - In Figjam, Main Menu > File > Export as…
-- Rename to ucsf-library-org-chart.pdf so it will supercede the last version in [UCSF Box](https://ucsf.app.box.com/file/1266540419052?s=y0s8inic94yjracvfmw2e5k9zmoo3im1) That file is linked from the [staff directory page](https://www.library.ucsf.edu/about/staff/).
+- **Rename to ucsf-library-org-chart.pdf** so it will supercede the last version in [UCSF Box](https://ucsf.app.box.com/file/1266540419052?s=y0s8inic94yjracvfmw2e5k9zmoo3im1) That file is linked from the [staff directory page](https://www.library.ucsf.edu/about/staff/).
+- Final step is to upload the file to Box. Click the three dot and choose **Upload New Version**
 
 ### Accessibility
 
