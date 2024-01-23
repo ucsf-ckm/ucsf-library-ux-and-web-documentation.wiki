@@ -12,6 +12,19 @@
 * Requires waiting for a response and multiple interactions — does not respect the time of the user or staff member
 * Exposing email addresses (rather than using a form) is a magnet for spam
 
+### UCSF limitations as of Jan 2024
+LibCal allows [Zoom integration](https://ask.springshare.com/libcal/faq/2561), but UCSF disallows it for security reasons.
+- Problematic from a HIPAA perspective
+- Hesitant to approve any JWT integrations as it requires an owner-level generated key for Zoom user accounts and meetings
+
+#### Workaround from Micquel
+Workaround to the Zoom integration issue, what we recommend doing for LibCal Bookings is:
+1. Create a recurring meeting in Zoom or use your personal Zoom link - enable the Waiting Room if you’re comfortable doing so to help back to back consultations not pop in to Zoom on each other if one goes a bit long…
+1. Add the recurring Zoom link to the “Directions” field in your Bookings setup
+1. Edit your email notification messages to also include the Zoom Link, Meeting ID, and Passcode
+
+Also see [video walkthrough](https://ucsflibrary.slack.com/files/UR6TGH3EH/F06DY482RCP/video1428798332.mp4).
+
 
 ## LibCal default approach
 The default approach requires linking to a separate page in LibCal. 
