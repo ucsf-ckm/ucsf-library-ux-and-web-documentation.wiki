@@ -1,4 +1,7 @@
-As of April 2023, the UX Team will be maintaining the staff org chart. Any updates will be based on requests from LLT.
+As of April 2023, the UX Team will be maintaining the staff org chart. 
+**Also update**:
+- the library staff directory table
+- news author bio (if applicable)
 
 ## Background
 
