@@ -1,8 +1,8 @@
 ## Main Site
 
 * The [main library site](https://www.library.ucsf.edu/) runs on WordPress and uses [default permissions](https://thethemefoundry.com/blog/wordpress-user-roles/). See a [visual breakdown](https://getflywheel.com/layout/wordpress-user-roles-understanding-the-differences/) too. The only exception is that the Contributor role cannot upload media, so we created Contributor+ which adds that ability. 
-* Admins are the UX Team, the web host, and a few backup people in the CKM
-* There are just a few **Editors** who can publish, edit, or delete _any page or post_. (For example, Dylan acts as team editor for Makers Lab and reviews and publishes their news posts.) 
+* Admins are the UX Team
+* There are just a few **Editors** who can publish, edit, or delete _any page or post_. (For example, Dylan acts as team editor for Makers Lab and reviews and publishes their news posts.) The primary Editor is the Outreach and Marketing Coordinator.
 * Most staff members are **Contributor+**, so they can write, edit, and delete their own unpublished posts (_but not pages_), but their content must be reviewed and published by an Admin or Editor.
 
 ## LibCal
