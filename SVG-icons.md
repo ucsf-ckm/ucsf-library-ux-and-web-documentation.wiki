@@ -10,4 +10,4 @@ Siteimprove flags pages where icon links do not have a text alternative.
 ## Solution
 Add aria-label to the link in the icon box interface in Elementor. You have to expand the link options by clicking the gear.
 
-![icon aria](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/icon-aria.jpg) 
+![icon aria](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/icon-aria.png) 
