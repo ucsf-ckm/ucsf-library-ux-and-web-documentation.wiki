@@ -63,7 +63,7 @@ Plugin maintenance:
 - Go to Live tab and deploy what you just pushed, and it will push only the code to the live site. Same commit message.
 
 ## Using Autopilot
-Autopilot automatically detects, performs, tests, and deploys updates for WordPress. Here's our configuration/workflow:
+Autopilot automatically detects, performs, tests, and deploys updates for WordPress. Here's our current configuration/workflow:
 - Autopilot checks for updates weekly.
 - Autopilot applies any updates to Multidev environment (autopilot) and runs Visual Regression Testing (VRT).
 - If VRT finds no problems, Autopilot applies updates to Dev environment. If VRT finds problems, Autopilot notifies ucsf-library admin, who reviews the flagged pages manually. Once pages are approved by admin, Autopilot applies updates to Dev environment.
@@ -72,7 +72,7 @@ Autopilot automatically detects, performs, tests, and deploys updates for WordPr
 - UX team spot checks Test.
 - Admin applies updates to Live environment.
 
-Autopilot status/configuration is here:
+Autopilot status and configuration can be reviewed here:
 - [ucsf-library Autopilot Status](https://dashboard.pantheon.io/workspace/12cdc6fd-bdc3-4708-b1f5-e74725902744/site/0b01fa58-8305-4a98-8bf1-2896969b9cb2/autopilot/status)
 
 
