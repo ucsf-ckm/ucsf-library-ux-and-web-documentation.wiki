@@ -71,6 +71,7 @@ Autopilot automatically detects, performs, tests, and deploys updates for WordPr
 - Admin notifies Slack channel #backchannel-marketing-and-ux of new updates on Test.
 - UX team spot checks Test.
 - Admin applies updates to Live environment.
+
 Autopilot status/configuration is here:
 - [ucsf-library Autopilot Status](https://dashboard.pantheon.io/workspace/12cdc6fd-bdc3-4708-b1f5-e74725902744/site/0b01fa58-8305-4a98-8bf1-2896969b9cb2/autopilot/status)
 
