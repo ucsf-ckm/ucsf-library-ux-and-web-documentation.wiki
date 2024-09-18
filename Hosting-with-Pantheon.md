@@ -63,17 +63,26 @@ Plugin maintenance:
 - Go to Live tab and deploy what you just pushed, and it will push only the code to the live site. Same commit message.
 
 ## Using Autopilot
-Autopilot automatically detects, performs, tests, and deploys updates for WordPress. Here's our current configuration/workflow:
-- Autopilot checks for updates weekly.
-- Autopilot applies any updates to Multidev environment (autopilot) and runs Visual Regression Testing (VRT).
-- If VRT finds no problems, Autopilot applies updates to Dev environment. If VRT finds problems, Autopilot notifies ucsf-library admin, who reviews the flagged pages manually. Once pages are approved by admin, Autopilot applies updates to Dev environment.
-- Admin applies updates to Test environment (if updates include Elementor, Elementor Pro, GeneratePress, or WPForms, admin first applies accessibility fixes via process detailed in section above).
-- Admin notifies Slack channel #backchannel-marketing-and-ux of new updates on Test.
-- UX team spot checks Test.
-- Admin applies updates to Live environment.
+Autopilot is a Pantheon feature that can automatically detect, perform, test, and deploy updates for WordPress. We've turned it on for the library website but configured it to deploy updates only as far as the Dev environment. Deployment of updates to the Test and Live environments is still done manually (see workflow below). Managing Autopilot requires the 'Administrator' role in the UCSF IT Web Services workspace. Currently, only Zach Silveira has the admin role.
 
-Autopilot status and configuration can be reviewed here:
-- [ucsf-library Autopilot Status](https://dashboard.pantheon.io/workspace/12cdc6fd-bdc3-4708-b1f5-e74725902744/site/0b01fa58-8305-4a98-8bf1-2896969b9cb2/autopilot/status)
+- [Autopilot Status](https://dashboard.pantheon.io/workspace/12cdc6fd-bdc3-4708-b1f5-e74725902744/site/0b01fa58-8305-4a98-8bf1-2896969b9cb2/autopilot/status)
+- [Autopilot Configuration](https://dashboard.pantheon.io/workspace/d9488304-4456-42ee-bf59-e39969625001/site/0b01fa58-8305-4a98-8bf1-2896969b9cb2/autopilot/settings)
+
+### Autopilot Workflow
+1. Autopilot checks for WordPress core and plugin updates.
+2. Autopilot automatically deploys updates to the Multidev environment (autopilot) and runs Visual Regression Testing (VRT).
+3. If VRT finds no problems, Autopilot automatically deploys updates to the Dev environment. If VRT finds problems, Autopilot sends email to admin, who reviews the flagged pages manually. Once pages are approved by admin, Autopilot automatically deploys updates to the Dev environment. 
+4. If updates include Elementor, Elementor Pro, GeneratePress, or WPForms, admin manually applies accessibility fixes via process detailed in [Updating core and plugins manually](/ucsf-ckm/ucsf-library-ux-and-web-documentation/wiki/Hosting-with-Pantheon#updating-core-and-plugins-manually).
+5. Admin notes updates in log and deploys to Test environment. 
+6. Admin notifies Slack channel #backchannel-marketing-and-ux of new updates to review in Test environment.
+7. UX team spot checks Test environment.
+8. Admin notes updates in log and deploys to Live environment.
+
+### Autopilot Settings
+- Frequency
+- VRT pages
+- VRT thresholds
+
 
 
 ## Key Pantheon support documentation
