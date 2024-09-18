@@ -63,26 +63,25 @@ Plugin maintenance:
 - Go to Live tab and deploy what you just pushed, and it will push only the code to the live site. Same commit message.
 
 ## Using Autopilot
-Autopilot is a Pantheon feature that can automatically detect, perform, test, and deploy updates for WordPress. We've turned it on for the library website but configured it to deploy updates only as far as the Dev environment. Deployment of updates to the Test and Live environments is still done manually (see workflow below). Managing Autopilot (and accessing the status and configuration links below) requires the 'Administrator' role in the UCSF IT Web Services workspace. **Currently, only Zach Silveira has this admin role.**
+Autopilot is a Pantheon feature that can automatically detect, perform, test, and deploy updates for WordPress. We've turned it on for the library website and configured it to automatically deploy the updates to the `Dev` environment. Deployment of the updates to `Test` and `Live` is still done manually by anyone with the 'Team Member' or 'User in Charge' role for the Pantheon site `ucsf-library`. To manage Autopilot and access its status/configuration pages, you must have the 'Administrator' role for the Pantheon workspace `UCSF IT Web Services`. **Currently, only Zach Silveira has this role.**
 
 - [Autopilot Status](https://dashboard.pantheon.io/workspace/12cdc6fd-bdc3-4708-b1f5-e74725902744/site/0b01fa58-8305-4a98-8bf1-2896969b9cb2/autopilot/status)
 - [Autopilot Configuration](https://dashboard.pantheon.io/workspace/d9488304-4456-42ee-bf59-e39969625001/site/0b01fa58-8305-4a98-8bf1-2896969b9cb2/autopilot/settings)
 
 ### Autopilot Workflow
 1. Autopilot checks for WordPress updates.
-2. Autopilot automatically deploys updates to Multidev environment (autopilot) and runs Visual Regression Testing (VRT).
-3. If VRT doesn't find changes above configured acceptable level, Autopilot automatically deploys updates to Dev environment. If VRT finds changes above the configured acceptable level, Autopilot sends email to admin, who reviews the flagged pages. Once pages are approved by admin, Autopilot automatically deploys updates to Dev environment. 
-4. If updates include Elementor, Elementor Pro, GeneratePress, or WPForms, admin manually applies a11y patches via process detailed above in [Updating core and plugins manually](/ucsf-ckm/ucsf-library-ux-and-web-documentation/wiki/Hosting-with-Pantheon#updating-core-and-plugins-manually).
-5. Admin updates Pantheon Deploy Log and deploys to Test environment. 
-6. Admin notifies Slack channel #backchannel-marketing-and-ux of new updates to review in Test environment.
-7. UX team spot-checks Test environment.
-8. Admin updates Pantheon Deploy Log and deploys to Live environment.
+2. Autopilot automatically deploys updates to `Multidev autopilot` and runs Visual Regression Testing (VRT) on the site.
+3. If VRT doesn't find visual changes above the configured acceptable level, Autopilot automatically deploys updates to `Dev`. If VRT finds visual changes above the configured acceptable level, Autopilot sends an email to the Administrator to review the flagged pages. Once the pages have been approved by the Administrator, Autopilot automatically deploys updates to `Dev`.
+4. If updates include Elementor, Elementor Pro, GeneratePress, or WPForms, apply our a11y patches manually (see [Updating core and plugins manually](/ucsf-ckm/ucsf-library-ux-and-web-documentation/wiki/Hosting-with-Pantheon#updating-core-and-plugins-manually)).
+5. Record changes in the Pantheon Deploy Log and deploy updates to `Test`. 
+6. Notify Slack channel `#backchannel-marketing-and-ux` of new updates to review on [test server](https://test-ucsf-library.pantheonsite.io/).
+8. Record changes in the Pantheon Deploy Log and deploy updates to `Live`.
 
 ### Autopilot Settings and Notes
 These are the settings we've configured for our instance of Autopilot. They can be reconfigured if needed.
 - Checks for: Upstream (core), plugin, and theme updates
 - Frequency: Weekly (actually every five days)
-- Final destination for automatic updates: Dev environment
+- Final destination for automatic updates: `Dev`
 - VRT acceptable change: 1%
 - VRT is currently done on 15 pages, but we can add more if desired
 - We are not excluding any elements from VRT based on CSS selectors, but this is also an option
