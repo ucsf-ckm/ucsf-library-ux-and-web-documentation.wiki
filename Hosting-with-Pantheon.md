@@ -68,10 +68,10 @@ Autopilot is a Pantheon feature that can automatically detect, perform, test, an
 - [Autopilot Status](https://dashboard.pantheon.io/workspace/12cdc6fd-bdc3-4708-b1f5-e74725902744/site/0b01fa58-8305-4a98-8bf1-2896969b9cb2/autopilot/status)
 - [Autopilot Configuration](https://dashboard.pantheon.io/workspace/d9488304-4456-42ee-bf59-e39969625001/site/0b01fa58-8305-4a98-8bf1-2896969b9cb2/autopilot/settings)
 
-### Autopilot Workflow
+### Workflow
 1. Autopilot checks for WordPress updates.
 2. Autopilot automatically deploys updates to `Multidev autopilot` and runs Visual Regression Testing (VRT) on the site.
-3. If VRT doesn't find visual changes above the configured acceptable level, Autopilot automatically deploys updates to `Dev`. If VRT finds visual changes above the configured acceptable level, Autopilot sends an email to the Administrator to review the flagged pages. Once the pages have been approved by the Administrator, Autopilot automatically deploys updates to `Dev`.
+3. If visual changes are below the acceptable level, Autopilot automatically deploys updates to `Dev`. If visual changes are above the acceptable level, Autopilot sends an email to the Administrator to review the flagged pages. Once the pages have been approved by the Administrator, Autopilot automatically deploys updates to `Dev`.
 4. If updates include Elementor, Elementor Pro, GeneratePress, or WPForms, apply our a11y patches manually (see [Updating core and plugins manually](/ucsf-ckm/ucsf-library-ux-and-web-documentation/wiki/Hosting-with-Pantheon#updating-core-and-plugins-manually)).
 5. Record changes in the Pantheon Deploy Log and deploy updates to `Test`. 
 6. Notify Slack channel `#backchannel-marketing-and-ux` of new updates to review on [test server](https://test-ucsf-library.pantheonsite.io/).
