@@ -93,7 +93,7 @@ Now that you have your images ready, it's **time to write** the actual news post
 
 ## Main content
 * Once all information *about the post* is complete, it's time to add the main content
-* Write your draft using the best practices in the [Editorial Style Guide for the UCSF Library](https://wiki.library.ucsf.edu/x/YwzPHQ)
+* Write your draft using the best practices in the [Editorial Style Guide for the UCSF Library](https://ucsflibrary.slack.com/docs/T1DE6KUKH/F07FHDQQHQU)
 * Use the basic WordPress editor -- **DO NOT** click the **Edit with Elementor** button
 
 ![no-elementor](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/raw/HEAD/images/elementor-no.png)
