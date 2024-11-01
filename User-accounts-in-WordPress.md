@@ -1,9 +1,7 @@
 ## Adding a new user
 Most accounts are created, so that those people can be displayed as the author of a news post. 
 
-![news author](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/HEAD/images/news-author.png)
-
-![news author display](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/HEAD/images/news-author-display.png)
+![news author](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/HEAD/images/author-set-and-display.png)
 
 
 ### Steps
