@@ -59,7 +59,7 @@ The staff interface is extremely complicated and not intuitive. Springshare offe
 
 ## Library-specific LibCal documentation
 
-- Go to [https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/wiki/](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/wiki/) and search for **libcal**, you will see several articles 
+- Go to [User Experience Team Documentation](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/wiki/) and search for **libcal**, you will see several articles 
 - [2020 events tips compiled by Joanna](https://wiki.library.ucsf.edu/x/PJuMHg) on the Confluence wiki (may be outdated)
 - Calendar/LibCal review documents that Anna put together
 	- running meeting notes for a Micquel/Jessica/Anna meeting on data collection but [LibCal is a focus, especially in November](https://ucsf.app.box.com/notes/1027525192989?s=qrukqw5oz70743d9ubshoco62rpwn4ra)
