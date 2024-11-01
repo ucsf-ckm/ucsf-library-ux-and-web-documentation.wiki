@@ -9,8 +9,8 @@ You must be an Administrator to add a new user.
 1. Add email address, first name, and last name
 1. Generate the username using first initial and last name (all lowercase)
 1. Do not change or save the password
-1. Be sure that Send User Notification is **unchecked**
-1. Confirm that Role is set to **Contributor+**
+1. Be sure that Send User Notification is **unchecked** <---
+1. Confirm that Role is set to **Contributor+** <---
 1. Choose a profile photo from the media (in some cases, one will need to be uploaded first)
 1. Click Add New User Button
 
