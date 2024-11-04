@@ -9,19 +9,16 @@
 ![settings](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/tablepress-options.png) 
 
 
-## Simple tables
+## Examples: simple tables
 There are some of these simple lists around the site:
 
 - https://www.library.ucsf.edu/course-reserves/
 - https://www.library.ucsf.edu/use/borrowing/illforlibraries/
-- https://www.library.ucsf.edu/use/print-scan-copy/
-- https://www.library.ucsf.edu/use/borrowing/laptops/
 
-## Complex tables
+## Examples: complex tables
 
 There are also a few tables that are more complex and include the ability to sort by column.
 
 - https://www.library.ucsf.edu/about/staff/
 - https://www.library.ucsf.edu/archives/about/bibliography/
-/archives/about/bibliography
-- Data Science Portal pages? TBD
+- https://www.library.ucsf.edu/data-science-education-and-training-portal/biological-and-clinical-informatics/
