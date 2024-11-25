@@ -32,3 +32,8 @@ Rarely, there may be a need to add a new Administrator or Editor. In those cases
 - **In practice**, most people submit their text and images through the Outreach and Marketing Coordinator and never log into WordPress. This saves them the cognitive load of learning/remembering a process that they may not use often. It also makes it easier for the small number of editors and admins to maintain quality and consistency.
 - We leave the default strong password in place (even though most won't be logging in) to prevent hacking
 - See [Web Editing Permissions](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/wiki/Web-Editing-Permissions) - Main Site for all the details
+
+## When someone leaves
+- If a staff member leaves UCSF Library, don't delete their account (it could be tied to old posts). Instead select it and set to `no role for this site`.
+
+![no role](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/HEAD/images/no-role.png)
