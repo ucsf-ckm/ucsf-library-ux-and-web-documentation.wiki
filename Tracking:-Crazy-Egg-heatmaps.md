@@ -1,3 +1,5 @@
+**We no longer use CrazyEgg for heatmaps and have moved to what Siteimprove provides instead**
+
 ## Zendesk Help Center
 1. The code snippet must first be added to the site Zendesk Guide > eye icon > customize > Edit code > document_head.hbs
  ```
