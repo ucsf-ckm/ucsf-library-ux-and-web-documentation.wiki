@@ -1,4 +1,4 @@
-## We no longer use Google Analytics as of 2024
+**We no longer use Google Analytics as of 2024**
 
 ## Main Library website
 
