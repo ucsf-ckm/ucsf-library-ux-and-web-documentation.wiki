@@ -1,3 +1,5 @@
+## We no longer use Google Analytics as of 2024
+
 ## Main Library website
 
 Add code snippet using our actual UA number.
