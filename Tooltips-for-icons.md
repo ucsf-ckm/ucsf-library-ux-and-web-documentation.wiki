@@ -7,4 +7,10 @@ The icons for noise level on https://www.library.ucsf.edu/use/student-study-spac
 1. set direction for screen and mobile so it is visible
 1. set to inline
 
-Video walkthrough: https://youtu.be/Qbj3sRqCDwg
+Video walkthrough of the workaround: https://youtu.be/Qbj3sRqCDwg
+
+## How we are using it
+Adjust the offset of the hotspot to better align with the text on the [Study Spaces page](https://www.library.ucsf.edu/use/student-study-spaces/).
+
+![offset](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/offset.png)
+
