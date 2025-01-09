@@ -10,6 +10,6 @@ The icons for noise level on https://www.library.ucsf.edu/use/student-study-spac
 Video walkthrough of the workaround: https://youtu.be/Qbj3sRqCDwg
 
 ## How we are using it
-Adjust the offset of the hotspot to better align with the text on the [Study Spaces page](https://www.library.ucsf.edu/use/student-study-spaces/). An offset of 50 is ideal, but any offset value other than 0 or 100 results in a javascript console warning with Elementor 3.25 and higher, so we use offsets of 100 with the default horizontal orientation (left) and the default vertical orientation (top)
+Adjust the offset of the hotspot to better align with the text on the [Study Spaces page](https://www.library.ucsf.edu/use/student-study-spaces/). Offsets of 50 are ideal, but any offset value other than 0 or 100 results in a javascript console warning with Elementor 3.25 and higher, so we use offsets of 100 with the default horizontal orientation (left) and the default vertical orientation (top)
 
 ![hotspot-offset-100](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/hotspot-offset-100.png)
