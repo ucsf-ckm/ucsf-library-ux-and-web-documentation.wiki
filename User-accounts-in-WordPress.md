@@ -23,9 +23,9 @@ You must be an Administrator to add a new user.
 ![new user screen two](https://github.com/mizejewski/UCSF-Library-UX-and-Web-Documentation/blob/HEAD/images/add-new-user-02.png)
 
 ### Exceptions
-Rarely, there may be a need to add a new Administrator or Editor. In those cases, follow the same steps with these changes: 
+Rarely, there may be a need to add a new Administrator, Editor, or Reviewer. In those cases, follow the same steps with these changes: 
 1. Be sure that Send User Notification **is checked** so they will get an email prompt to create a password
-1. Confirm that Role is set to **Administrator** or **Editor**
+1. Confirm that Role is set to **Administrator** or **Editor** or **Reviewer**
 
 ## Permissions
 - Most staff members are added as Contributor+, allowing them to write, edit, and delete their own unpublished posts (but not pages), however, their content must be reviewed and published by an Admin or Editor. 
