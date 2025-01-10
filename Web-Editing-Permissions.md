@@ -1,9 +1,15 @@
 ## Main Site
 
-* The [main library site](https://www.library.ucsf.edu/) runs on WordPress and uses [default permissions](https://thethemefoundry.com/blog/wordpress-user-roles/). See a [visual breakdown](https://wpengine.com/resources/wordpress-user-roles-understanding-the-differences/) too. The only **exception** is that the standard Contributor role cannot upload media, so we created **Contributor+** which adds that ability. 
-* **Admins** are the UX Team
-* **Editors** can publish, edit, or delete _any page or post_. The primary Editor is the Outreach and Marketing Coordinator.
-* **Contributor+** covers most staff members. They can write, edit, and delete their own unpublished posts, but their content must be reviewed and published by an Editor or Admin. **In practice**, most people submit their text and images through the Outreach and Marketing Coordinator and do not edit directly in WordPress.
+The [main library site](https://www.library.ucsf.edu/) runs on WordPress and uses [default permissions](https://thethemefoundry.com/blog/wordpress-user-roles/) where possible. See a [visual breakdown](https://wpengine.com/resources/wordpress-user-roles-understanding-the-differences/) too. Exceptions:
+-  The default Contributor role cannot upload media, so we created Contributor+ 
+- Contributor+ cannot edit posts written by others, so we created Reviewer
+
+### Permissions levels
+* **Admin** can do everything including serve as backup for the Editor. This is the UX Team.
+* **Editor** can publish, edit, or delete any post or page. The primary Editor is the Outreach and Marketing Coordinator.
+* **Reviewer** can write, edit, and delete their own unpublished posts, as well as posts written by others. Final drafts must be published by an Editor or Admin. 
+* **Contributor+** covers most staff members. Can write, edit, and delete their own unpublished posts. Final drafts must be published by an Editor or Admin. 
+
 
 ## LibCal
 https://ask.springshare.com/libcal/faq/1251#permissions (needs decisions and documentation)
