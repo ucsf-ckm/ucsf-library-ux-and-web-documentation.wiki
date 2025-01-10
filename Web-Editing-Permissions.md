@@ -3,7 +3,7 @@
 * The [main library site](https://www.library.ucsf.edu/) runs on WordPress and uses [default permissions](https://thethemefoundry.com/blog/wordpress-user-roles/). See a [visual breakdown](https://wpengine.com/resources/wordpress-user-roles-understanding-the-differences/) too. The only **exception** is that the standard Contributor role cannot upload media, so we created **Contributor+** which adds that ability. 
 * **Admins** are the UX Team
 * **Editors** can publish, edit, or delete _any page or post_. The primary Editor is the Outreach and Marketing Coordinator.
-* **Contributor+** covers most staff members. They can write, edit, and delete their own unpublished posts (_but not pages_), but their content must be reviewed and published by an Editor or Admin. **In practice**, most people submit their text and images through the Outreach and Marketing Coordinator and do not edit directly in WordPress.
+* **Contributor+** covers most staff members. They can write, edit, and delete their own unpublished posts, but their content must be reviewed and published by an Editor or Admin. **In practice**, most people submit their text and images through the Outreach and Marketing Coordinator and do not edit directly in WordPress.
 
 ## LibCal
 https://ask.springshare.com/libcal/faq/1251#permissions (needs decisions and documentation)
