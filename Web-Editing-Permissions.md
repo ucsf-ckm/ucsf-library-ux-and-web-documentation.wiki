@@ -10,6 +10,8 @@ The [main library site](https://www.library.ucsf.edu/) runs on WordPress and use
 * **Reviewer** can write, edit, and delete their own unpublished posts, as well as posts written by others. Final drafts must be published by an Editor or Admin. 
 * **Contributor+** covers most staff members. Can write, edit, and delete their own unpublished posts. Final drafts must be published by an Editor or Admin. 
 
+NOTE: _In practice, most contributors submit their content directly to the editor, who in turn creates the post in WordPress and assigns the author when publishing._
+
 
 ## LibCal
 https://ask.springshare.com/libcal/faq/1251#permissions (needs decisions and documentation)
