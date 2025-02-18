@@ -1,3 +1,5 @@
+For guidance on creating videos, refer to the [UCSF Video Guidelines](https://ucsf.app.box.com/s/l83df9t3g89lnwdg8k4qqff8tdtb0hj5) presentation.
+
 ## Background
 Static pages on https://www.library.ucsf.edu/ are built using the Elementor page builder plugin while news posts just use the WordPress block editor (aka Gutenberg). 
 
@@ -21,3 +23,6 @@ In most cases, you'll want to edit the snippet to set size to 800x450 pixels.
 Kaltura (Media@UCSF) is not supported. In order to embed these, go to the share tab under the Kaltura video (must be logged into MyAccess) and copy the **Embed** code after setting player size. See [example](https://media.ucsf.edu/media/RefWorks+Migration/0_bua3l0ew).
 
 In the [Help Center](https://ucsflibrary.zendesk.com/hc/en-us/articles/360047408394), paste that snippet in the source code view to make the embedded video display.
+
+## Captions and accessibility
+Refer to the [UCSF Video Guidelines](https://ucsf.app.box.com/s/l83df9t3g89lnwdg8k4qqff8tdtb0hj5) presentation
