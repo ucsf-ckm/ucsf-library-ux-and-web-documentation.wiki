@@ -1,0 +1,24 @@
+To improve the speed and reliability of email delivery from the UCSF Library website, we have implemented a solution using [SendGrid](https://sendgrid.com/en-us) and [WP Mail SMTP](https://wpmailsmtp.com/).
+
+## Implementation steps
+1. Create SendGrid account
+2. Set up domain authentication
+3. Upgrade SendGrid account to paid tier
+4. Install WP Mail SMTP plugin in WordPress
+5. Add SendGrid email API key to WP Mail SMTP
+6. Test in dev environment
+7. Push to live environment
+
+## Configuration notes
+### SendGrid
+* Domain authentication allows emails to be sent from the library website via SendGrid. See [How to Set Up Domain Authentication](https://www.twilio.com/docs/sendgrid/ui/account-and-settings/how-to-set-up-domain-authentication) for configuration instructions. The records added to UCSF's DNS by UCSF IT can be found in the SendGrid account under _Settings > Sender Authentication > Domain Authentication_.
+* The free tier for SendGrid is limited to 100 emails per day, so we upgraded to the [Essentials 50K](https://sendgrid.com/en-us/pricing) tier.
+* To create a SendGrid [API Key](https://www.twilio.com/docs/sendgrid/ui/account-and-settings/api-keys) for WP Mail SMTP, go to _Settings > API Key_.
+### WP Mail SMTP
+* Install the plugin by the usual process in Pantheon. Purchasing a license for the plugin gives access to additional features, but we have determined that we don't need these features.
+* Set the default 'From Email' to LibraryUX@ucsf.edu and the default 'From Name' to UCSF Library.
+* Turn off the 'Force From Email' and 'Force From Name' settings. Turning on these settings would force all emails to be sent from libraryux@ucsf.edu, but many of our forms rely on different 'From Email' and 'From Name' in order to properly create Zendesk tickets from emails.
+* Choose SendGrid as the mailer.
+* Add the API Key created in the SendGrid account.
+### Misc
+* Both SendGrid and WP Mail SMTP have activity tracking features that can be used to determine how many emails are being sent from the library website in a given time period. 
