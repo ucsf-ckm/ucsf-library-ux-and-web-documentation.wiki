@@ -12,5 +12,5 @@ This must be done for each menu item under Dashboard > Appearance > Menus
 
 ![menu title attribute](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/menu-title-attribute.png) 
 
-### PHP Snippet
-The snippet was created within the Snippets plugin as **Add aria-label to main menu**.
+### HTML Snippet
+The snippet was created within the Snippets plugin as **a11y fix for aria-labels on menu headers**.
