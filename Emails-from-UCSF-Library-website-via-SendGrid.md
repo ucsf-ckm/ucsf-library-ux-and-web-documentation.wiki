@@ -17,8 +17,10 @@ To improve the speed and reliability of email delivery from the UCSF Library web
 ### WP Mail SMTP
 * Install the plugin by the usual process in Pantheon. Purchasing a license for the plugin gives access to additional features, but we have determined that we don't need these features.
 * Set the default 'From Email' to LibraryUX@ucsf.edu and the default 'From Name' to UCSF Library.
-* Turn off the 'Force From Email' and 'Force From Name' settings. Turning on these settings would force all emails to be sent from libraryux@ucsf.edu, but many of our forms rely on a different 'From Email' and 'From Name' in order to properly create Zendesk tickets from emails.
+* Turn on the 'Force From Email' setting. In order to accommodate form submissions from non-UCSF email addresses, WP Forms needs to send from an '@ucsf.edu' email address.
 * Choose SendGrid as the mailer.
 * Add the API Key created in the SendGrid account.
+* Add the Sending Domain that has been authenticated in the SendGrid account.
 ### Misc
-* Both SendGrid and WP Mail SMTP have activity tracking features that can be used to determine how many emails are being sent from the library website in a given time period. 
+* When creating/modifying a web form notification in WP Forms, make sure the Reply-To field is populated with an email address (usually the form field where the person who submits the form provides their email address). This ensures that tickets are created properly in Zendesk, with the person who submitted the form becoming the ticket requestor.
+* Both SendGrid and WP Mail SMTP have activity-tracking features that can be used to determine how many emails are being sent from the library website in a given time period. 
