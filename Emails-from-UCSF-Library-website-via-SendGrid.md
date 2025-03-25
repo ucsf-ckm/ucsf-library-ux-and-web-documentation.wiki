@@ -22,5 +22,5 @@ To improve the speed and reliability of email delivery from the UCSF Library web
 * Add the API Key created in the SendGrid account.
 * Add the Sending Domain that has been authenticated in the SendGrid account.
 ### Misc
-* When creating/modifying a web form notification in WP Forms, make sure the Reply-To field is populated with an email address (usually the form field where the person who submits the form provides their email address). This ensures that tickets are created properly in Zendesk, with the person who submitted the form becoming the ticket requestor.
+* When creating/modifying a web form notification in WP Forms, make sure the Reply-To field is populated with the name and email address of the person who submitted the form in this format: "Example Name <Example@email.com>" This ensures that tickets are created properly in Zendesk with the person who submitted the form becoming the ticket requester.
 * Both SendGrid and WP Mail SMTP have activity-tracking features that can be used to determine how many emails are being sent from the library website in a given time period. 
