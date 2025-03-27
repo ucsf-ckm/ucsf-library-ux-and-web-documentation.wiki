@@ -11,9 +11,10 @@ To improve the speed and reliability of email delivery from the UCSF Library web
 
 ## Configuration notes
 ### SendGrid
-* Domain authentication allows emails to be sent from the library website via SendGrid. See [How to Set Up Domain Authentication](https://www.twilio.com/docs/sendgrid/ui/account-and-settings/how-to-set-up-domain-authentication) for configuration instructions. The records added to UCSF's DNS by UCSF IT can be found in the SendGrid account under _Settings > Sender Authentication > Domain Authentication_.
+* Domain authentication allows emails to be sent from a UCSF email address via SendGrid. See [How to Set Up Domain Authentication](https://www.twilio.com/docs/sendgrid/ui/account-and-settings/how-to-set-up-domain-authentication) for configuration instructions. The records added to UCSF's DNS can be found in the SendGrid account under _Settings > Sender Authentication > Domain Authentication_.
 * The free tier for SendGrid is limited to 100 emails per day, so we upgraded to the [Essentials 50K](https://sendgrid.com/en-us/pricing) tier.
 * To create a SendGrid [API Key](https://www.twilio.com/docs/sendgrid/ui/account-and-settings/api-keys) for WP Mail SMTP, go to _Settings > API Key_.
+* Disable the Open Tracking and Click Tracking features under _Settings > Tracking_.
 ### WP Mail SMTP
 * Install the plugin by the usual process in Pantheon. Purchasing a license for the plugin gives access to additional features, but we have determined that we don't need these features.
 * Set the default 'From Email' to LibraryUX@ucsf.edu and the default 'From Name' to UCSF Library.
