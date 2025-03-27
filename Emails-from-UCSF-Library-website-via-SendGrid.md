@@ -1,9 +1,5 @@
 To improve the speed and reliability of email delivery from the UCSF Library website, we have implemented a solution using [SendGrid](https://sendgrid.com/en-us) and [WP Mail SMTP](https://wpmailsmtp.com/).
 
-On this page:
-* [Implementation steps](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/wiki/Emails-from-UCSF-Library-website-via-SendGrid#implementation-steps)
-* [Configuration notes](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/wiki/Emails-from-UCSF-Library-website-via-SendGrid#configuration-notes)
-
 ## Implementation steps
 1. Create SendGrid account
 2. Set up domain authentication
