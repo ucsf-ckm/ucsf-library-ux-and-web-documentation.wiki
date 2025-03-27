@@ -20,12 +20,11 @@ On this page:
 * To create a SendGrid [API Key](https://www.twilio.com/docs/sendgrid/ui/account-and-settings/api-keys) for WP Mail SMTP, go to _Settings > API Key_.
 * Disable the Open Tracking and Click Tracking features under _Settings > Tracking_.
 ### WP Mail SMTP
-* Install the plugin by the usual process in Pantheon. Purchasing a license for the plugin gives access to additional features, but we have determined that we don't need these features.
+* Install the plugin by the usual process in Pantheon. Purchasing a license for the plugin gives access to additional features, but we have determined that we don't need these features at this time.
 * Set the default 'From Email' to LibraryUX@ucsf.edu and the default 'From Name' to UCSF Library.
 * Turn on the 'Force From Email' setting. In order to use SendGrid with our authenticated domain, emails must come from a UCSF email address. If forms used a non-UCSF email address as the 'From Email' then the emails would not be delivered.
 * Choose SendGrid as the mailer.
 * Add the API Key created in the SendGrid account.
 * Add the Sending Domain that has been authenticated in the SendGrid account.
-### Misc
-* When creating/modifying a web form notification in WP Forms, make sure the Reply-To field is populated with the name and email address of the person who submitted the form (in the format "{name_field_id} <{email_field_id}>") so tickets are created properly in Zendesk with the person who submitted the form becoming the ticket requester.
-* Both SendGrid and WP Mail SMTP have activity-tracking features that can be used to determine how many emails are being sent from the library website in a given time period. 
+### WP Forms
+* When creating/modifying a web form notification, make sure the Reply-To field is populated with the name and email address of the person who submitted the form (in the format "{name_field_id} <{email_field_id}>") so tickets are created properly in Zendesk with the person who submitted the form becoming the ticket requester.
