@@ -2,11 +2,10 @@
 Figma is a cloud-based design tool primarily used for creating UI/UX designs, prototyping, and collaboration. It's known for its real-time collaboration features, allowing multiple users to work on the same design file simultaneously.
 
 ## Permissions
-As of early 2025, there are four levels with [what's included](https://help.figma.com/hc/en-us/articles/27468498501527-Updates-to-Figma-s-pricing-seats-and-billing-experience#h_01JCPBM8X2MBEXTABDM92HWZG4)and pricing explained in Figma documentation. Only View is free.
-1. Full 
-1. Dev
-1. Collab
-1. View
+As of early 2025, there are four levels with [included features](https://help.figma.com/hc/en-us/articles/27468498501527-Updates-to-Figma-s-pricing-seats-and-billing-experience#h_01JCPBM8X2MBEXTABDM92HWZG4) and pricing explained in Figma documentation. Only View is free.
+
+![figma-levels](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/figma-levels.png)
+
 
 ### Floating seats
 Depending on collaboration needs, if we periodically need someone to have more access than View provides, we could consider adding a small number of floating Collab seats to be reassigned as needed.
