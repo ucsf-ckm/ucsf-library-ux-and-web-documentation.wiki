@@ -50,7 +50,7 @@ Plugin maintenance:
 - Update Relevanssi
 ```
 
-- For some plugins and our theme, we float patches for accessibility fixes. If you've updated an item below, use the git command line to cherry-pick the relevant patch (`git checkout master && git pull && git cherry-pick <hash value from below>`), and then push the change to Pantheon (`git push`).
+- For some plugins, we float patches for accessibility fixes. If you've updated an item below, use the git command line to cherry-pick the relevant patch (`git checkout master && git pull && git cherry-pick <hash value from below>`), and then push the change to Pantheon (`git push`).
 
   - **Elementor**: 74e7062e1d0a817c255f72925c72839332be38e9, 0a9a33b39f38ff987a81e4bb72be2fd105e9c1a5, 91874cf51a557a56982994030353f310bb12445f, and eb2df19e05b5280644d3a5bc010e336becda349c
   - **Elementor Pro**: 8c482f9e4962d8d583463e6bb17a63ccae90e5d0, b68927c7a647b75ab366a3a799a0749b88e97c4f, and 49425dd5cc99b3a11607119c5c48d86a8e543e83
