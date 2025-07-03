@@ -29,4 +29,5 @@ In the [Help Center](https://ucsflibrary.zendesk.com/hc/en-us/articles/360047408
 In LibGuides, use Add/Reorder > Media/Widget and paste that snippet in the source code view to make the embedded video display. See more details in [Springshare documentation](https://ask.springshare.com/libguides/faq/939). This applies whether the embed is from Kaltura, YouTube, et al.
 
 ## Captions and keyboard controls for accessibility
-Refer to the [UCSF Video Guidelines](https://ucsf.app.box.com/s/l83df9t3g89lnwdg8k4qqff8tdtb0hj5) presentation, and the guidance from the Digital Accessibility Compliance Project regarding [Audio and Video Accessibility](https://it.ucsf.edu/digital-accessibility-compliance-project/videos-accessibility).
+- See [UCSF Video Guidelines](https://ucsf.app.box.com/s/l83df9t3g89lnwdg8k4qqff8tdtb0hj5) presentation
+- Guidance from the Digital Accessibility Compliance Project regarding [Audio and Video Accessibility](https://it.ucsf.edu/digital-accessibility-compliance-project/videos-accessibility)
