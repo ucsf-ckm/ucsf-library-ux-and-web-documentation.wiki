@@ -30,4 +30,4 @@ In LibGuides, use Add/Reorder > Media/Widget and paste that snippet in the sourc
 
 ## Captions and keyboard controls for accessibility
 - See [UCSF Video Guidelines](https://ucsf.app.box.com/s/l83df9t3g89lnwdg8k4qqff8tdtb0hj5) presentation
-- Guidance from the Digital Accessibility Compliance Project regarding [Audio and Video Accessibility](https://it.ucsf.edu/digital-accessibility-compliance-project/videos-accessibility)
+- See guidance from the Digital Accessibility Compliance Project regarding [Audio and Video Accessibility](https://it.ucsf.edu/digital-accessibility-compliance-project/videos-accessibility)
