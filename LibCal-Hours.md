@@ -18,15 +18,8 @@
 1. copy to all location
 
 
-### Best practices for using a closed template
+### Best practices for temporarily using a closed template
 * Save a screen shot of the regular settings, so they can be easily resumed later.
 * Do not set a date range — leave the regular one as is.
 * When it's time to switch back to regular hours, you should only need to change the dropdown choice for each. 
 
-### Top level hours
-
-![top level hours by location](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/top%20level%20hours%20by%20location.png)
-
-### Parnassus sub-level hours
-
-![sub level hours](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/sub%20level%20hours.png)
