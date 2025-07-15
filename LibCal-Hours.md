@@ -3,30 +3,10 @@
 * All library hours are entered into LibCal and pulled in and displayed on various pages and reservation bookings. This is made possible by a [custom plugin developed by Stefan](https://github.com/ucsf-ckm/wplibcalhours). 
 * For holidays or other closures, exceptions can be set one day at a time, or a closed template can be applied, for example **Closed (COVID_19)**. 
 * To assign hours templates, go to **LibCal > Admin > Hours**.
-* There are also some places that require manual updates in the top level hours.
+* Parnassus also has some specific notes that require manual updating (not connected to LibCal).
 
-Manual edits on right of pages for **Parnassus** page and **Hours** page
-```
-<strong>Service Desk</strong>
-Regular building hours
+![hours](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/hours-manual.png)
 
-<a href="/about/parnassus/floor-plans/3rd-floor/"><strong>Hearst Reading Room</strong></a>
-24/7 with UCSF Student ID
-
-<a href="/technology/"><strong>Tech Commons Help Desk</strong></a>
-Mon–Fri 8am to 4:30pm
-
-<a href="/use/makerslab/"><strong>Makers Lab</strong></a>
-Mon–Fri 10am to 6pm
-
-<strong>Caffé Central</strong>
-Mon–Fri 8am to 6pm
-
-<a href="/archives/ask-an-archivist/"><strong>Archives and Special Collections</strong></a>
-Mon–Wed by appointment
-
-<strong>Documents and Media Service Center</strong>
-```
 
 ### Adding holiday closures/exceptions
 
