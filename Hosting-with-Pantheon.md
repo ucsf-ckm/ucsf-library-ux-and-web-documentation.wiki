@@ -61,7 +61,7 @@ Plugin maintenance:
 - Go to Test tab and deploy what you just pushed including the same commit message. Do any testing before deploying on Live.
 - Go to Live tab and deploy what you just pushed, and it will push only the code to the live site. Same commit message.
 
-## Using Autopilot
+## Using Autopilot to update plugins
 Autopilot is a Pantheon feature that can automatically detect, perform, test, and deploy updates for WordPress. We've turned it on for the library website and configured it to automatically deploy the updates to the `Dev` environment. Deployment of the updates to `Test` and `Live` is still done manually by anyone with the 'Team Member' or 'User in Charge' role for the Pantheon site `ucsf-library`. To manage Autopilot and access its status/configuration pages, you must have the 'Administrator' role for the Pantheon workspace `UCSF IT Web Services`. **On our library team, only Zach Silveira has this role.**
 
 - [Autopilot Status](https://dashboard.pantheon.io/workspace/12cdc6fd-bdc3-4708-b1f5-e74725902744/site/0b01fa58-8305-4a98-8bf1-2896969b9cb2/autopilot/status)
