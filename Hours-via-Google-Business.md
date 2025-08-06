@@ -15,7 +15,7 @@ Also see [Manage your Business Profile owners & managers](https://support.google
 
 
 ## Hours
-* We are able to set regular hours and exceptions. 
-* Google will also attempt to just be scrape hours info from our web pages. 
+* Google will attempt to just scrape hours info from our web pages. 
+* We are also able to manually set regular hours and exceptions. 
 
 _All of this is separate from our hours entered in LibCal, though they should be entered to match._
