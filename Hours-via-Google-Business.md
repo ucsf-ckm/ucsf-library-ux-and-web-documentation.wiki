@@ -6,6 +6,7 @@ When searching Google for the UCSF library, users are presented with a sidebar s
 
 To make edits, you must be logged into a Google account that is set as an owner or manager. 
 * rtrott@gmail.com
+* Richard.Trott@ucsf.edu
 * Jessica.Crosby@ucsf.edu
 * michele.mizejewski@ucsf.edu
 
