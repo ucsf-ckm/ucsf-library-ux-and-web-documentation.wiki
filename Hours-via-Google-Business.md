@@ -15,7 +15,7 @@ Also see [Manage your Business Profile owners & managers](https://support.google
 
 
 ## Hours
-* We are able to set regular hours and exceptions. However, there is usually no way to make all our regular hours CLOSED. 
+* We are able to set regular hours and exceptions. 
 * Google will also attempt to just be scrape hours info from our web pages. 
 
 _All of this is separate from our hours entered in LibCal, though they should be entered to match._
