@@ -159,10 +159,11 @@ There is an embed block that works for YouTube and Vimeo, but videos on Kaltura 
 
 ## SEO settings
 The Yoast SEO plugin lets you add a description that appears when the news post is displayed in search results or shared through a Slack channel. If you've cloned a post and the original post had a description, you must change or remove this information in the new post.
-1. While editing the post, click the Yoast SEO button at upper right to show the menu
-2. Click the 'Search Appearance' menu option
-3. Add a description in the 'Meta description' box and click the 'Return to your post' button
-4. Save the post
+1. While editing the post, click the Yoast SEO button at upper right and then click the 'Search Appearance' menu option
+<img width="283" height="929" alt="yoast menu" src="https://github.com/user-attachments/assets/40d37f38-ea7e-4e2d-894f-f75a6e2cd595" />
+2. Add a description in the 'Meta description' box and click the 'Return to your post' button
+<img width="882" height="864" alt="yoast search appearance" src="https://github.com/user-attachments/assets/a21b575e-ad6f-4285-907b-93ad9005328e" />
+3. Save the post
 
 ## Preview the post
 At any point after saving a draft, you can preview what the post will look like. Here's a preview of this finished post. The layout and addition of category, tags, author, etc. is all automatic. If you view a live post and resize your window, you can see how the featured image changes to fit the screen size. 
