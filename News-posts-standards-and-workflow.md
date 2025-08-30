@@ -155,7 +155,7 @@ There is an embed block that works for YouTube and Vimeo, but videos on Kaltura 
 1. Go to the share tab under the Kaltura video (must be logged into MyAccess) and copy the Embed code after setting time and player size to 800x450
 2. Use a custom html block in WP and paste in the long embed code
 
-## Search Engine Optimization (SEO) settings
+## SEO settings
 The Yoast SEO plugin lets us add a description that appears when the news post is displayed in search results or shared through a Slack channel. If you've cloned a post and the original post had a description, you must change or remove this information in the new post.
 1. While editing the post, click the Yoast SEO button at upper right to show the menu
 2. Click the 'Search Appearance' menu option
