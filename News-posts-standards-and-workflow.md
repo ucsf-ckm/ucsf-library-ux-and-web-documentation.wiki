@@ -26,6 +26,8 @@ Only the Editor can publish new content. The primary Editor is the **Outreach an
 
 [Images in the main content](#images-in-the-main-content)
 
+[SEO settings](#seo-settings)
+
 [Preview the post](#preview-the-post)
 
 [Save the final draft and publish](#save-the-final-draft-and-publish)
