@@ -23,8 +23,8 @@ The staff interface is extremely complicated and not intuitive. Springshare offe
 - Individual staff members enter own events here
 - Sometimes they consult with Jessica, especially if there is a related news post? 
 - Standardization is lacking and process might be easier with template and/or content guidelines
-- What are the pain points for staff?
-- User view needs improvement in many ways: accessibility, use of categories, calendar view and filtering, use of images, display on kiosk, etc.
+- **What are the pain points for staff?**
+- **User view needs improvement in many ways: accessibility, use of categories, calendar view and filtering, use of images, display on kiosk, etc.**
 - In addition to going to News and Events > Events and Classes, user will also see upcoming events integrated into various pages based on their category ([example](https://www.library.ucsf.edu/use/makerslab/))
 
 ### Appointment scheduler
@@ -32,14 +32,14 @@ The staff interface is extremely complicated and not intuitive. Springshare offe
 - Several experts across the library use this to allow users to book consultations ([example](https://www.library.ucsf.edu/ask-an-expert/literature/))
 - Individuals set up their availability, then UX Team integrates a consultation button for them
 - Standardization is lacking and process might be easier with template and/or content guidelines?
-- What are the pain points for staff?
+- **What are the pain points for staff?**
 - How is the flow for users including confirmations, cancellations, etc.?
 
 ### Lending equipment
 
 - Makers Lab and Sean McClelland primarily use this ([example](https://www.library.ucsf.edu/ask-an-expert/multimedia/))
 - Does it need improvements in the way the information is presented?
-- What are the pain points for staff?
+- **What are the pain points for staff?**
 - How is the flow for users including confirmations, cancellations, etc.?
 
 ### Booking spaces
@@ -48,14 +48,14 @@ The staff interface is extremely complicated and not intuitive. Springshare offe
 - There are several reservable spaces at Parnassus ([some examples](https://www.library.ucsf.edu/use/student-study-spaces/#reservation))
 - Should this be used at other library locations?
 - Standardization is lacking and user-facing information could be better
-- What are the pain points for staff?
+- **What are the pain points for staff?**
 - How is the flow for users including confirmations, cancellations, etc.?
 
 ### Hours
 
 - All hours and exceptions managed within LibCal, and they are automatically pulled into various places on library.ucsf.edu ([example](https://www.library.ucsf.edu/missionbay/))
 - Was managed by Access Services (Aira and Micquel) but shifted to UX Team (Zach and Michele) in late 2025
-- What are the pain points for staff?
+- **What are the pain points for staff?**
 
 ## Library-specific LibCal documentation
 
