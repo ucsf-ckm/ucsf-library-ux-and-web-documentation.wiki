@@ -54,7 +54,7 @@ The staff interface is extremely complicated and not intuitive. Springshare offe
 ### Hours
 
 - All hours and exceptions managed within LibCal, and they are automatically pulled into various places on library.ucsf.edu ([example](https://www.library.ucsf.edu/missionbay/))
-- Managed by Access Services (Aira and Micquel?)
+- Was managed by Access Services (Aira and Micquel) but shifted to UX Team (Zach and Michele) in late 2025
 - What are the pain points for staff?
 
 ## Library-specific LibCal documentation
