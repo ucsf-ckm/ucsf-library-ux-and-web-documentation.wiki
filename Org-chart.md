@@ -6,7 +6,7 @@ As of April 2023, the UX Team will be maintaining the staff org chart.
 
 ## Display guidelines
 - Under each manager, the list of direct reports should be in alphabetical order
-- Use the established color scheme below
+- Use the established color scheme described below
 
 ## Background
 
