@@ -1,8 +1,12 @@
 As of April 2023, the UX Team will be maintaining the staff org chart. 
 
-**Also update**:
+**When updating the org chart, you must also update**:
 - the library staff directory table
 - news author bio (if applicable)
+
+## Display guidelines
+- Under each manager, the list of direct reports should be in alphabetical order
+- Use the established color scheme below
 
 ## Background
 
@@ -14,16 +18,10 @@ Published those components to a team library (requires prof team) to make them u
 
 ![figma libraries](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/figma-libraries.png)
 
-### Colors
-Learning #14828C
-
-Technology #007242
-
-Archives #443E8C
-
-Marketing #0F388A
-
-Administration #6C247C
+### Color scheme
+* Reports to Deputy University Librarian #14828C
+* Reports to AUL for Collections and Archives #443E8C
+* Administration reports to UL #6C247C
 
 ### The org chart
 The actual chart is built in FigJam using its chart connectors with the Figma components
