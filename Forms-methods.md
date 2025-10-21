@@ -43,22 +43,13 @@ We need a form that will submit a Zendesk ticket to the group UC Library Search 
 2. Create a new address in Zendesk uclibrarysearch@ucsflibrary.zendesk.com and use triggers to that assign any tickets to group UC Library Search
 3. Create a form on the library website using WPForms that submits to uclibrarysearch@ucsflibrary.zendesk.com
 
+## Subscribe to newsletter(s) form
 
-## Single area subscribe to newsletters form
-
-Individual mailing lists on expert pages use an Elementor form which connects to Campaign Monitor by way of the MailOptin plugin.
-
-* When a user is already on a page in a specific area, the news sign-up is also specific
-* We create these using the forms widget in Elementor Pro along with integration of our Campaign Monitor account via MailOptin
-* Form submissions add the email address to the specified Campaign Monitor list
-
-![single example](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/newsletter-example.png) <br>
-
-![single](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/mailoptin-and-elementor.png) 
+Users can subscribe to [library newsletters](Newsletters-Campaign-Monitor) by entering their name and email into a WPForms form on a library web page. The [WPForms Campaign Monitor addon](https://wpforms.com/features/campaign-monitor-addon/) enables this direct connection, which can be configured in WordPress by going to WPForms > Settings > Integrations. It requires an API key generated in Campaign Monitor. The connection between a specific WPForms form and a specific Campaign Monitor newsletter is configured in the form's Marketing tab. A single form can allow subscription to multiple newsletters if conditional logic is configured, but our current setup has an individual form for each newsletter.
 
 ### Opt-in confirmation email
 
-When someone subscribes, the form (Elementor form > Additional Options generates a success message: **Thanks for subscribing! Check your email to confirm.**
+When someone subscribes, the form generates a success message: **Thanks for subscribing! You will get an email shortly to confirm.** This message can be modified in the form's Settings > Confirmations.
 
 When the address hits Campaign Monitor (Campaign Monitor > Lists & Subscribers > Settings > Confirmed opt-in email), it sends out a confirmation email. 
 
@@ -69,14 +60,3 @@ When the address hits Campaign Monitor (Campaign Monitor > Lists & Subscribers >
 These interactions are controlled by these settings for each list (which become available after setting Subscription opt-in to Confirmed opt-in (confirmation required)
 
 ![opt-in settings](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/cm-opt-in-email.png)
-
-## General subscribe to newsletters form
-
-The same approach is used on https://www.library.ucsf.edu/news-updates/
-
-## WPForms Support docs 
-- [How to Connect Campaign Monitor to Your WordPress Site](https://wpforms.com/how-to-create-a-campaign-monitor-subscribe-form-in-wordpress/)
-
-
-
-
