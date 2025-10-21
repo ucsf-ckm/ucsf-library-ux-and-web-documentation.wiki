@@ -3,8 +3,7 @@ We have a few different types of forms on the main library website.
 1. help center form (Zendesk)
 1. general contact form (Zendesk)
 1. single area contact forms (WPForms)
-1. single area subscribe to newsletters form (Elementor form)
-1. general subscribe to newsletters form (Elementor form)
+1. subscribe to newsletters forms (WPForms)
 
 ## Help Center widget
 * There is a Help widget on every page. When the user does not find an answer right away, it offers a general contact form with 5 choices for _I need help with_.
@@ -43,7 +42,7 @@ We need a form that will submit a Zendesk ticket to the group UC Library Search 
 2. Create a new address in Zendesk uclibrarysearch@ucsflibrary.zendesk.com and use triggers to that assign any tickets to group UC Library Search
 3. Create a form on the library website using WPForms that submits to uclibrarysearch@ucsflibrary.zendesk.com
 
-## Subscribe to newsletter(s) form
+## Subscribe to newsletters form
 
 Users can subscribe to [library newsletters](Newsletters-Campaign-Monitor) by entering their name and email into a WPForms form on a library web page. The [WPForms Campaign Monitor addon](https://wpforms.com/features/campaign-monitor-addon/) enables this direct connection, which can be configured in WordPress by going to WPForms > Settings > Integrations. It requires an API key generated in Campaign Monitor. The connection between a specific WPForms form and a specific Campaign Monitor newsletter is configured in the form's Marketing tab. A single form can allow subscription to multiple newsletters if conditional logic is configured, but our current setup has an individual form for each newsletter.
 
