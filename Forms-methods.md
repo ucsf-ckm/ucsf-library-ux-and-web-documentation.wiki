@@ -44,7 +44,7 @@ We need a form that will submit a Zendesk ticket to the group UC Library Search 
 
 ## Subscribe to newsletters form
 
-Users can subscribe to [library newsletters](Newsletters-Campaign-Monitor) by entering their name and email into a WPForms form on a library web page. The [WPForms Campaign Monitor addon](https://wpforms.com/features/campaign-monitor-addon/) enables this direct connection, which can be configured in WordPress by going to WPForms > Settings > Integrations. It requires an API key from Campaign Monitor. The connection between a specific WPForms form and a specific Campaign Monitor newsletter is configured in the form's Marketing tab. A single form can allow subscription to multiple newsletters, but our current setup has an individual form for each newsletter.
+Users can subscribe to [library newsletters](Newsletters-Campaign-Monitor) by entering their name and email into a WPForms form on a library web page. The [WPForms Campaign Monitor addon](https://wpforms.com/features/campaign-monitor-addon/) enables this direct connection, which can be configured in WordPress by going to WPForms > Settings > Integrations. It requires an API key from Campaign Monitor. The connection between a specific WPForms form and a specific Campaign Monitor newsletter is configured in the form's Marketing tab. A single form can allow subscription to multiple newsletters, but our current setup has a separate form for each newsletter.
 
 ### Opt-in confirmation email
 
