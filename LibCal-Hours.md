@@ -15,7 +15,8 @@
 1. click Exceptions
 1. add date
 1. in note say "holiday"
-1. copy to all location
+1. copy to all locations and departments
+1. Go back at the end and remove all exception from Mission Bay Hub since it is 24/7
 
 
 ### Best practices for temporarily using a closed template
