@@ -1,4 +1,5 @@
-Background: We are using the [Flatrock theme](https://flatrocktheme.zendesk.com/hc/en-us) from Lotus Themes to provide easier editing and much improved user interface. 
+Background: We are using the [Flatrock theme](https://flatrocktheme.zendesk.com/hc/en-us) from Lotus Themes to provide easier editing and much improved user interface. Changes to the theme subsequent to those documented below can be found at 
+<https://github.com/ucsf-ckm/zendesk-help-center-theme>.
 
 ## Documentation
 
