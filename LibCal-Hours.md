@@ -9,6 +9,7 @@
 
 
 ### Adding holiday closures/exceptions
+Must be done at beginning of every Jan, as soon as the [campus holiday calendar](https://ucsf.app.box.com/s/21hgsah829n3hswwp3u9y7l8e6cp7skl) is shared
 
 1. Go to LibCal > Admin > Hours
 1. Down to ID 798 Parnassus Library
