@@ -12,10 +12,10 @@
 
 1. Go to LibCal > Admin > Hours
 1. Down to ID 798 Parnassus Library
-1. click Exceptions
-1. add date
-1. in note say "holiday"
-1. copy to all locations and departments
+1. Click Exceptions
+1. Add date
+1. In note say "holiday"
+1. Copy to all locations and departments
 1. Go back at the end and remove all exception from Mission Bay Hub since it is 24/7
 
 
