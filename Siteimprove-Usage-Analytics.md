@@ -1,3 +1,10 @@
+## Checking usage for a single page
+
+```
+SiteImprove -> Marketing Analytics -> All pages -> URL field
+```
+
+## Outbound link tracking
 Outbound link tracking in SiteImprove Analytics can be found at:
 
 ```
