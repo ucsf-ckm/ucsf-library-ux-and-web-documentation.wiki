@@ -12,15 +12,30 @@
 * Requires waiting for a response and multiple interactions — does not respect the time of the user or staff member
 * Exposing email addresses (rather than using a form) is a magnet for spam
 
-### Setting up Zoom integration
-As of Dec. 2025, UCSF finally allows this integration. Set it up by going to 
-LibCal > Cog icon > Accounts > locate your name > Edit Account pencil icon > Integrations tab
+## Individual set-up
 
 ### Setting up appointments capability
 1. LibCal admin must enable appointments for the individual staff member LibCal > Admin > Accounts
 1. That staff member must then [set up their personal availability](https://ask.springshare.com/springboards/faq/1967) and enable sync with Outlook
 
-## LibCal default approach
+### Setting up Zoom integration
+- As of Dec. 2025, UCSF finally allows this integration. 
+- Set it up by going to 
+_LibCal > Cog icon > Accounts > locate your name > Edit Account pencil icon > Integrations tab_
+
+![default](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/libcal-manage-account.png)
+
+- Follow the steps
+
+![default](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/step01.png)
+
+![default](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/step02.png)
+
+![default](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/step03.png)
+
+
+
+## LibCal default interface approach
 The default approach requires linking to a separate page in LibCal. 
 
 NOTE: If someone want to share the default LibCal pages, they are organized by location (Online is a location). [Each location must have groups assigned to it and individuals manually added to those groups](https://ask.springshare.com/libcal/faq/1511). _This is clunky and can get out of date easily_. To edit these areas: LibCal > Admin > Appointments > Manage Locations
@@ -33,7 +48,7 @@ NOTE: If someone want to share the default LibCal pages, they are organized by l
 
 ![default](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/libcal-appt-default.png)
 
-## Better approach: full integration
+## Better interface approach: full integration
 
 We have adapted the LibCal widgets code snippet to present a more elegant appointment pop-up right on the expert page when the user clicks **Book a Consultation**. This allows the user to see all the relevant context and information.
 
