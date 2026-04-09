@@ -28,7 +28,7 @@ These addition links from Springshare might be helpful for individuals to set up
 ### Setting up Zoom integration
 - As of Dec. 2025, UCSF finally allows this integration. 
 - Set it up by going to 
-_LibCal  > click your email or person icon in the top right corner > Integrations tab_
+_LibCal  > click your email in the top right corner > Integrations tab_
 
 ![default](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/libcal-manage-account.png)
 
