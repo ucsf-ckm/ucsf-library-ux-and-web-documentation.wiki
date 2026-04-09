@@ -39,3 +39,28 @@ _LibCal > Cog icon > Accounts > locate your name > Edit Account pencil icon > In
 ![default](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/step02.png)
 
 ![default](https://github.com/ucsf-ckm/ucsf-library-ux-and-web-documentation/blob/HEAD/images/step03.png)
+
+***
+
+
+### Including Zoom link in your appointments
+
+After setting up Zoom integration, **you must update the automated emails**, so that they include the placeholder for the zoom link URL. Otherwise, the confirmation and reminder emails won't include the zoom link.
+
+1. In LibCal, go to Appointments, then My Settings tab
+1. In Confirmation Email to Patron section, for Template, choose system default, or add {{{ONLINE_JOIN_URL}}} in custom template
+1. In Confirmation Email to Admin section, for Template, choose system default, or add {{{ONLINE_START_URL}}} in custom template
+1. In all other Email to Patron sections (such as Reminder Email to Patron, Follow up Email to Patron), make sure you {{{ONLINE_JOIN_URL}}} is included. 
+
+**Example**
+```Hi {{NAME}},
+
+This email confirms your appointment:
+
+When: {{TIME_DATE}} 
+With: {{MY_NAME}} ({{MY_EMAIL}})  
+
+Zoom link: {{{ONLINE_JOIN_URL}}}
+Zoom password: {{ONLINE_JOIN_PASSWORD}} 
+
+To cancel this appointment visit:  {{{CANCEL_URL}}}```
