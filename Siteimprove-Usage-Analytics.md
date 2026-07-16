@@ -1,7 +1,7 @@
 ## Checking usage for a single page
 
 ```
-SiteImprove -> Marketing Analytics -> All pages -> URL field
+SiteImprove -> Marketing Analytics -> Content -> All pages -> URL field
 ```
 
 ## Outbound link tracking
