@@ -16,7 +16,9 @@
 
 ### Setting up appointments capability
 1. LibCal admin must enable appointments for the individual staff member LibCal > Admin > Accounts
-1. That staff member must then [set up their personal availability](https://ask.springshare.com/springboards/faq/1967). See walkthrough [video](https://springyu.springshare.com/courses/libcal/managing-appointments/appointment-availability). 
+1. That staff member must then [set up their personal availability](https://ask.springshare.com/springboards/faq/1967). 
+    * See walkthrough [video](https://springyu.springshare.com/courses/libcal/managing-appointments/appointment-availability).
+    * This covers how to set up availability for more than one location
 1. Final step is for staff member to enable sync with Outlook (as of July 2026, there are some campus barriers to this)
 
 These addition links from Springshare might be helpful for individuals to set up their availability and calendar syncing.
