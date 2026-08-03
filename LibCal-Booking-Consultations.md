@@ -1,4 +1,3 @@
-
 ## Why use a booking system?
 
 * LibCal allows users to book consultations directly with experts during times allotted by the staff member
