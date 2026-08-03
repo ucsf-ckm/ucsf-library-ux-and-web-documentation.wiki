@@ -18,9 +18,11 @@
 1. That staff member must then [set up their personal availability](https://ask.springshare.com/springboards/faq/1967). 
     * <mark>See walkthrough [video](https://springyu.springshare.com/courses/libcal/managing-appointments/appointment-availability).</mark>
     * This covers how to set up availability for more than one location
-1. Final step is for staff member to enable sync with Outlook (as of July 2026, there are some campus barriers to this)
+1. Final step is for staff member to enable sync with Outlook
 
-These addition links from Springshare might be helpful for individuals to set up their availability and calendar syncing.
+<mark>July 2026 - **UCSF IT has put new roadblocks in the path of this integration**. See [ticket](https://ucsflibrary.zendesk.com/agent/tickets/59556?brand_id=399748).</mark>
+
+### These addition links from Springshare might be helpful for individuals to set up their availability and calendar syncing.
 
 - [Appointments 101: setting up your schedule and managing appointments](https://ask.springshare.com/springboards/faq/1967)
 - [Appointments: Add and delete availability times from your appointment schedule](https://ask.springshare.com/libcal/faq/1516)
@@ -28,7 +30,7 @@ These addition links from Springshare might be helpful for individuals to set up
 
 
 ### Setting up Zoom integration
-- <mark>**As of Dec. 2025, UCSF finally allows this integration**</mark>. 
+- **As of Dec. 2025, UCSF finally allows this integration**. 
 - Set it up by going to 
 _LibCal  > click your email in the top right corner > Integrations tab_
 
