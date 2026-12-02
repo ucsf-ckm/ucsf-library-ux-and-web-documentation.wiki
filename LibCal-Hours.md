@@ -16,8 +16,8 @@ Must be done at beginning of every Jan, as soon as the [campus holiday calendar]
 1. Click Exceptions
 1. Add date
 1. In note say "holiday"
-1. Copy to all locations and departments
-1. Go back at the end and remove all exception from Mission Bay Hub since it is 24/7
+1. Copy to all locations and departments (easiest approach)
+1. The only outliers are the 24 hour locations (Hearst Room and Mission Bay Hub). Go to those at the end and remove all the exceptions.
 
 
 ### Best practices for temporarily using a closed template
